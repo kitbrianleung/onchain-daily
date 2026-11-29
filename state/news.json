@@ -2,34 +2,34 @@
   "date": "29 NOV 2026",
   "items": [
     {
-      "headline": "$WLFI Chaos: Binance Force-Closes Futures Bets",
-      "summary": "World Liberty says traders saw profitable $WLFI futures positions settled at a loss after Binance closed the bets. Binance hasn't confirmed how exits were priced.",
-      "url": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
-      "token": "$WLFI"
+      "headline": "$POTS Pool Drained of $5.72M in Two Trades",
+      "summary": "A PancakeSwap pool tied to $POTS was left with about 76 USDT after two sales. Blockaid blamed a privileged governance account for the initial mint.",
+      "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
+      "token": "$POTS"
     },
     {
-      "headline": "$USD1 Depegs as Jump Crypto Pulls $43M in an Hour",
-      "summary": "Trump-linked stablecoin $USD1 slipped to $0.9967 on Coinbase after a $WLFI selloff, while Jump Crypto withdrew 43.26M $USD1 in a single hour.",
-      "url": "https://en.cryptonomist.ch/jump-crypto-withdraws-43-26m-usd1-in-an-hour-amid-usd1-stablecoin-depegging",
-      "token": "$USD1"
+      "headline": "$UNIBTC Reported TVL Halves on DefiLlama",
+      "summary": "Bedrock's $UNIBTC saw its reported TVL cut in half, with Ethereum driving ~88% of the decline. An onchain vault token burn doesn't confirm lost Bitcoin backing.",
+      "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
+      "token": "$UNIBTC"
     },
     {
-      "headline": "$CELO Launches FX Alliance With 35 Stablecoins",
-      "summary": "Celo's new FX alliance opens with 35 stablecoins across 20 currencies, pushing $CELO deeper into onchain forex and payments.",
-      "url": "https://blockchainreporter.net/celo-fx-alliance-opens-with-35-stablecoins-across-20-currencies",
-      "token": "$CELO"
-    },
-    {
-      "headline": "$SKY Rebounds 16% as Rest of Crypto Slips",
-      "summary": "$SKY bounced 16% while Bitcoin and the broader market dipped, though the token remains 19% below its Nov. 4 level after a delayed one-off buyback.",
-      "url": "https://thedefiant.io/news/tokens/sky-rebounds-16-as-bitcoin-and-crypto-market-slip",
+      "headline": "$SKY Erases Three-Hour Rally, Drops 11%",
+      "summary": "$SKY fell about 11% in 24 hours on Coinbase, underperforming Ethena's token and bitcoin. Sky's lending app still shows no cash available for direct withdrawals.",
+      "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
       "token": "$SKY"
     },
     {
-      "headline": "$BIO Shifts to Milestone-Based Research Funding",
-      "summary": "Bio Protocol plans a major overhaul of its DeSci model, moving $BIO toward milestone-based funding for research projects.",
-      "url": "https://coinedition.com/bio-protocol-plans-major-shift-to-milestone-based-research-funding",
-      "token": "$BIO"
+      "headline": "Russian Investor's Multibillion $USDT Stake Revealed",
+      "summary": "Vitaly Bezrodnykh invested in Tether, the group behind $USDT, around 2017, per the FT. The stake is now reportedly worth billions.",
+      "url": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
+      "token": "$USDT"
+    },
+    {
+      "headline": "Five US Exchanges Eye Dec. 6 Overnight Trading",
+      "summary": "Five US exchanges target Dec. 6 for overnight stock trading on the consolidated tape, a shift that could pressure 24/7 onchain and tokenized markets.",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
+      "token": "$USDT"
     }
   ]
 }
