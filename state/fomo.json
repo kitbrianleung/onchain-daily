@@ -1,121 +1,121 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16894006.726725493,
-      "pct": -4.0662
+      "mcap": 16797652.42543963,
+      "pct": -0.4843
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 23916829.07476478,
-      "pct": -8.2994
+      "mcap": 24533961.82727513,
+      "pct": 4.2242
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 15767027.345680134,
-      "pct": -8.916
+      "mcap": 18152739.185854103,
+      "pct": 15.3646
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 66305408.69955553,
-      "pct": -8.5418
+      "mcap": 70670315.87030008,
+      "pct": 5.9435
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 15959056.478136908,
-      "pct": -4.057
+      "mcap": 16943293.383060824,
+      "pct": 6.6343
     },
     {
       "name": "Solana",
       "symbol": "SOL",
       "label": "SOL",
       "full": "Solana (SOL)",
-      "mcap": 40181051164.94585,
-      "pct": -3.3699
+      "mcap": 40650543166.61403,
+      "pct": 1.3283
     },
     {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 71864314.32867189,
-      "pct": -6.516
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 7423171.665802442,
+      "pct": 16.0196
     }
   ],
   "trending": [
     {
-      "name": "We Literally Fuck Investors",
-      "symbol": "WLFI",
-      "label": "WLFI",
-      "full": "We Literally Fuck Investors (WLFI)",
-      "mcap": 302501.8068420864,
-      "pct": 11771.3344
+      "name": "Wojak",
+      "symbol": "WOJAK",
+      "label": "WOJAK",
+      "full": "Wojak",
+      "mcap": 1762165.8468026668,
+      "pct": 88.6893
+    },
+    {
+      "name": "",
+      "symbol": "",
+      "label": "?",
+      "full": "?",
+      "mcap": 1901167.779580657,
+      "pct": 37.0498
+    },
+    {
+      "name": "Chief Executive Cat",
+      "symbol": "CEO",
+      "label": "CEO",
+      "full": "Chief Executive Cat (CEO)",
+      "mcap": 425824.8009741791,
+      "pct": 773.3841
+    },
+    {
+      "name": "Steady",
+      "symbol": "STEADY",
+      "label": "STEADY",
+      "full": "Steady",
+      "mcap": 416329.00233796786,
+      "pct": 601.9991
     },
     {
       "name": "MoonBoy",
       "symbol": "MoonBoy",
       "label": "MoonBoy",
       "full": "MoonBoy",
-      "mcap": 829568.1999061154,
-      "pct": 27038.5442
+      "mcap": 907751.6445777947,
+      "pct": 14.7846
     },
     {
-      "name": "Anon",
-      "symbol": "ANON",
-      "label": "ANON",
-      "full": "Anon",
-      "mcap": 236297.19866325802,
-      "pct": 826.8168
-    },
-    {
-      "name": "Fiona the Hippo",
-      "symbol": "FIONA",
-      "label": "FIONA",
-      "full": "Fiona the Hippo (FIONA)",
-      "mcap": 1361510.9033135222,
-      "pct": 20.3833
-    },
-    {
-      "name": "Jimmy Rustles",
-      "symbol": "JIMMY",
-      "label": "JIMMY",
-      "full": "Jimmy Rustles (JIMMY)",
-      "mcap": 862653.8886405295,
-      "pct": 83.2169
+      "name": "ni hao cat",
+      "symbol": "mihao",
+      "label": "mihao",
+      "full": "ni hao cat (mihao)",
+      "mcap": 5657697.622903346,
+      "pct": 8.0185
     },
     {
       "name": "SpaceXCoin",
       "symbol": "SpaceXCoin",
       "label": "SpaceXCoin",
       "full": "SpaceXCoin",
-      "mcap": 749020.9439474534,
-      "pct": -21.5316
-    },
-    {
-      "name": "Cate",
-      "symbol": "CATE",
-      "label": "CATE",
-      "full": "Cate",
-      "mcap": 16910395.89086806,
-      "pct": -3.4782
+      "mcap": 293632.59231022827,
+      "pct": -63.7445
     }
   ],
-  "story_image": "fomo/2026-11-28-story.jpg",
-  "post_image": "fomo/2026-11-28-post.jpg"
+  "story_image": "fomo/2026-11-29-story.jpg",
+  "post_image": "fomo/2026-11-29-post.jpg"
 }
