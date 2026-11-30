@@ -2,34 +2,34 @@
   "date": "30 NOV 2026",
   "items": [
     {
-      "headline": "$WLFI Hits Record Low as Loan Rescue Backfires",
-      "summary": "Trump-backed World Liberty's $WLFI plunged to all-time lows after massive Binance sales, despite the project repaying debt on Dolomite to lower its liquidation price to ~$0.0063.",
-      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-      "token": "$WLFI"
+      "headline": "Upbit & Bithumb to Delist $BLUR in South Korea",
+      "summary": "South Korea's two biggest exchanges will halt $BLUR trading, canceling open orders while keeping withdrawals open until late December.",
+      "url": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+      "token": "$BLUR"
     },
     {
-      "headline": "$DOLO Crunch: USD1 Liquidity Thins After $24.6M Exit",
-      "summary": "Dolomite's Ethereum lending contract was left holding just ~45,500 USD1 after $24.6M was withdrawn, pushing borrow rates near 35% APY. Stress test for the $DOLO ecosystem.",
-      "url": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn",
-      "token": "$DOLO"
+      "headline": "Liquid Peg-Outs Slash $LBTC Supply by 43%",
+      "summary": "Large withdrawals from the Bitcoin sidechain cut $LBTC supply 43%, leaving reserves of 2,443.55 BTC just above circulating supply.",
+      "url": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+      "token": "$LBTC"
     },
     {
-      "headline": "$FLUID Restores Swaps on All Smart Collateral Pools",
-      "summary": "Fluid has re-enabled swaps across all Smart Collateral pools after its security pause, though Smart Debt swaps remain frozen, leaving borrowers without offsetting trading fees.",
-      "url": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
-      "token": "$FLUID"
+      "headline": "$BTC Posts 8th Straight Weekly Loss Below $60K",
+      "summary": "$BTC is down 30.7% from its Oct. 4 close, with only a nine-week 2022 slide lasting longer in Bitfinex data since 2014.",
+      "url": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
+      "token": "$BTC"
     },
     {
-      "headline": "$BABY Shock: Babylon's Bitcoin Stake Falls 31% in a Day",
-      "summary": "Babylon's tracked BTC stake dropped 31% in 24 hours, a $735M fall in dollar value despite a rising implied valuation per BTC. Big outflow signal for the $BABY restaking protocol.",
-      "url": "https://thedefiant.io/news/defi/babylon-s-reported-bitcoin-stake-falls-31-in-a-day",
-      "token": "$BABY"
+      "headline": "BoJ Rate Hike Signal Puts $ETH Carry Trades on Edge",
+      "summary": "BoJ's Ueda hinted at a December hike from ~1.25%, which could make yen-funded trades pricier and spill over into $ETH and wider crypto.",
+      "url": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
+      "token": "$ETH"
     },
     {
-      "headline": "$BNB Chain Taps Woori Bank for Stablecoin Pilot",
-      "summary": "BNB Chain named South Korea's Woori Bank in a planned stablecoin pilot targeting Brazil–Korea and Hong Kong–Korea payment corridors. Another bank-grade push for $BNB.",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
-      "token": "$BNB"
+      "headline": "Sakana AI's Defense Unit Could Boost $TAO AI Narrative",
+      "summary": "Tokyo-based Sakana AI launched a defense and intelligence subsidiary with Japan's Ministry of Defense ties, fueling the AI-crypto narrative around $TAO.",
+      "url": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+      "token": "$TAO"
     }
   ]
 }
