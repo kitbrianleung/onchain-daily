@@ -1,35 +1,35 @@
 {
-  "date": "30 NOV 2026",
+  "date": "01 DEC 2026",
   "items": [
     {
-      "headline": "Upbit & Bithumb to Delist $BLUR in South Korea",
-      "summary": "South Korea's two biggest exchanges will halt $BLUR trading, canceling open orders while keeping withdrawals open until late December.",
-      "url": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
-      "token": "$BLUR"
+      "headline": "$XTEN Debuts Near 13 Cents in Extended Spot Launch",
+      "summary": "Extended's new $XTEN token traded near 13.6 cents an hour after launch, implying a ~$136M FDV. Note: unstaking takes seven days.",
+      "url": "https://thedefiant.io/news/tokens/extended-s-xten-debuts-near-13-cents-in-spot-trading",
+      "token": "$XTEN"
     },
     {
-      "headline": "Liquid Peg-Outs Slash $LBTC Supply by 43%",
-      "summary": "Large withdrawals from the Bitcoin sidechain cut $LBTC supply 43%, leaving reserves of 2,443.55 BTC just above circulating supply.",
-      "url": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
-      "token": "$LBTC"
+      "headline": "LayerZero's Zero Chain Goes Live on 10 Venues, $ZRO",
+      "summary": "LayerZero set 10 trading venues for Zero's debut, with first ATLAS venues live Nov. 30. Based access starts invite-only as $ZRO staking looms.",
+      "url": "https://thedefiant.io/news/blockchains/layerzero-sets-10-trading-venues-for-zero-s-debut",
+      "token": "$ZRO"
     },
     {
-      "headline": "$BTC Posts 8th Straight Weekly Loss Below $60K",
-      "summary": "$BTC is down 30.7% from its Oct. 4 close, with only a nine-week 2022 slide lasting longer in Bitfinex data since 2014.",
-      "url": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
-      "token": "$BTC"
+      "headline": "Paradigm Reveals $156M Stake in $HYPE Treasury Firm",
+      "summary": "Paradigm disclosed a 7.3% stake in Hyperliquid Strategies, about 20.1M shares worth ~$156M — a big institutional bet on the $HYPE ecosystem.",
+      "url": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
+      "token": "$HYPE"
     },
     {
-      "headline": "BoJ Rate Hike Signal Puts $ETH Carry Trades on Edge",
-      "summary": "BoJ's Ueda hinted at a December hike from ~1.25%, which could make yen-funded trades pricier and spill over into $ETH and wider crypto.",
-      "url": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
-      "token": "$ETH"
+      "headline": "$ATOM Halted as Cosmos Hub Rushes Security Patch",
+      "summary": "Cosmos Hub validators stopped the chain to patch a security flaw; the team says it wasn't exploited. Validators with 67% of voting power must upgrade before $ATOM blocks resume.",
+      "url": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
+      "token": "$ATOM"
     },
     {
-      "headline": "Sakana AI's Defense Unit Could Boost $TAO AI Narrative",
-      "summary": "Tokyo-based Sakana AI launched a defense and intelligence subsidiary with Japan's Ministry of Defense ties, fueling the AI-crypto narrative around $TAO.",
-      "url": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
-      "token": "$TAO"
+      "headline": "$FLUID Details Pricing Flaw Behind DEX v1 Pause",
+      "summary": "Fluid explained the pricing flaw that paused Smart Debt swaps on DEX v1. $FLUID expects swaps back in ~4 days if the fix proposal passes and clears the timelock.",
+      "url": "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause",
+      "token": "$FLUID"
     }
   ]
 }
