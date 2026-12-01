@@ -1,121 +1,121 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16571923.321668014,
-      "pct": -5.9472
-    },
-    {
-      "name": "Artificial Inu",
-      "symbol": "AI",
-      "label": "AI",
-      "full": "Artificial Inu (AI)",
-      "mcap": 19127108.759320363,
-      "pct": 3.1215
-    },
-    {
-      "name": "Pons",
-      "symbol": "PONS",
-      "label": "PONS",
-      "full": "Pons",
-      "mcap": 78321155.86460252,
-      "pct": 9.4947
+      "mcap": 17501581.799297057,
+      "pct": 3.9636
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 23799421.806204285,
-      "pct": -5.1775
+      "mcap": 28797342.666202646,
+      "pct": 22.1769
+    },
+    {
+      "name": "Pons",
+      "symbol": "PONS",
+      "label": "PONS",
+      "full": "Pons",
+      "mcap": 78302512.06201074,
+      "pct": 3.1962
+    },
+    {
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "label": "AI",
+      "full": "Artificial Inu (AI)",
+      "mcap": 18618714.650709603,
+      "pct": 0.7591
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 9193674.65811503,
-      "pct": 11.7397
+      "mcap": 12342352.559670873,
+      "pct": 31.2125
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 16896090.903216925,
-      "pct": -1.2543
+      "mcap": 21319774.744200546,
+      "pct": 24.278
     },
     {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 40199688424.88917,
-      "pct": -1.8847
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 92625387.21839304,
+      "pct": 21.8574
     }
   ],
   "trending": [
     {
-      "name": "fish + duck",
-      "symbol": "fuck",
-      "label": "fuck",
-      "full": "fish + duck (fuck)",
-      "mcap": 279283.5165344385,
-      "pct": 14802.8173
+      "name": "FORTNITE INFINITE",
+      "symbol": "INFINITE",
+      "label": "INFINITE",
+      "full": "FORTNITE INFINITE (INFINITE)",
+      "mcap": 610069.7165602781,
+      "pct": 141.5631
     },
     {
       "name": "Pois",
       "symbol": "Pois",
       "label": "Pois",
       "full": "Pois",
-      "mcap": 707212.8264516646,
-      "pct": 43.558
+      "mcap": 1212084.2201853977,
+      "pct": 103.8518
     },
     {
-      "name": "Iceberg",
-      "symbol": "ICE",
-      "label": "ICE",
-      "full": "Iceberg (ICE)",
-      "mcap": 2490048.8456685217,
-      "pct": 102.8098
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 12276677.13346286,
+      "pct": 33.4743
     },
     {
-      "name": "Steady",
-      "symbol": "STEADY",
-      "label": "STEADY",
-      "full": "Steady",
-      "mcap": 580437.964818517,
-      "pct": 59.5475
-    },
-    {
-      "name": "Montra",
-      "symbol": "MONTRA",
-      "label": "MONTRA",
-      "full": "Montra",
-      "mcap": 25927103.107974313,
-      "pct": 36.257
-    },
-    {
-      "name": "",
-      "symbol": "",
-      "label": "?",
-      "full": "?",
-      "mcap": 2450938.5896924576,
-      "pct": 44.7345
+      "name": "ni hao cat",
+      "symbol": "mihao",
+      "label": "mihao",
+      "full": "ni hao cat (mihao)",
+      "mcap": 4973048.133734911,
+      "pct": 5.257
     },
     {
       "name": "Just a jacket",
       "symbol": "Jacket",
       "label": "Jacket",
       "full": "Just a jacket (Jacket)",
-      "mcap": 1542230.9090561091,
-      "pct": 20.2258
+      "mcap": 1759745.0938289373,
+      "pct": 18.8716
+    },
+    {
+      "name": "Chief Executive Cat",
+      "symbol": "CEO",
+      "label": "CEO",
+      "full": "Chief Executive Cat (CEO)",
+      "mcap": 251460.99826771277,
+      "pct": -35.5385
+    },
+    {
+      "name": "SpaceXCoin",
+      "symbol": "SpaceXCoin",
+      "label": "SpaceXCoin",
+      "full": "SpaceXCoin",
+      "mcap": 465638.88266668335,
+      "pct": 22.4254
     }
   ],
-  "story_image": "fomo/2026-11-30-story.jpg",
-  "post_image": "fomo/2026-11-30-post.jpg"
+  "story_image": "fomo/2026-12-01-story.jpg",
+  "post_image": "fomo/2026-12-01-post.jpg"
 }
