@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://coingape.com/",
-  "https://thedefiant.io/news/defi/ethena-starts-equity-basis-rollout-for-usde-with-binance",
-  "https://www.theblock.co/news/regulation/2026-09-25-kelpdao-sues-layerzero-claims-it-endorsed-setup-used-in-292-million-rseth-exploit-416361",
-  "https://thedefiant.io/converge/tradfi-and-fintech/ondo-launches-tokenized-portfolios-built-on-blackrock-strategies",
-  "https://thedefiant.io/news/hacks/legacy-magic-eden-approvals-exploited-as-white-hats-rescue-nfts",
   "https://thedefiant.io/news/defi/alphafi-winds-down-after-oracle-error-with-sui-foundation-support",
   "https://thecryptobasic.com",
   "https://cryptopotato.com",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/layerzero-sets-10-trading-venues-for-zero-s-debut",
   "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
   "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
-  "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause"
+  "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause",
+  "https://thedefiant.io/news/hacks/unlock-dao-vote-hands-over-upgrade-control-on-base",
+  "https://thedefiant.io/news/blockchains/zilliqa-begins-preparing-to-move-zil-to-ethereum",
+  "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
+  "https://thedefiant.io/news/blockchains/polygon-sets-salvador-testnet-fork-for-pol-recovery",
+  "https://thedefiant.io/news/defi/aave-raises-etherfi-s-weth-cap-but-liquidity-lags"
  ]
 }
