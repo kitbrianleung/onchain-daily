@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/cefi/bitget-disables-withdrawals-165-million-one-address-four-chains",
-  "https://thedefiant.io/news/tokens/paxos-labs-launches-paxgy-adding-lending-yield-to-tokenized-gold",
-  "https://thedefiant.io/news/regulation/evercrest-files-bc-civil-claim-against-layerzero-and-pellegrino-ceo-says",
-  "https://coinfomania.com/",
-  "https://thedefiant.io/news/defi/kamino-opens-gpu-loan-linked-susdai-collateral-market-on-solana",
   "https://coingape.com/",
   "https://thedefiant.io/news/defi/ethena-starts-equity-basis-rollout-for-usde-with-binance",
   "https://www.theblock.co/news/regulation/2026-09-25-kelpdao-sues-layerzero-claims-it-endorsed-setup-used-in-292-million-rseth-exploit-416361",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
   "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
   "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
-  "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary"
+  "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+  "https://thedefiant.io/news/tokens/extended-s-xten-debuts-near-13-cents-in-spot-trading",
+  "https://thedefiant.io/news/blockchains/layerzero-sets-10-trading-venues-for-zero-s-debut",
+  "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
+  "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
+  "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause"
  ]
 }
