@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/defi/morpho-blames-ai-marketing-tool-for-deleted-post-saying-its-own-curator-business-model-is-broken",
-  "https://www.theblock.co/news/web3",
-  "https://www.theblock.co/post/aave-v4-base-coinbase-tokenized-stocks-usdc-loans",
-  "https://thedefiant.io/news/blockchains/solana-s-alpenglow-goes-live-on-devnet-ahead-of-mainnet-migration",
-  "https://www.theblock.co/news/regulation/2026-09-26-kalshi-loses-appeal-over-ohio-and-tennessee-sports-betting-laws-widening-circuit-split-416937",
   "https://newsbtc.com",
   "https://coinpaper.com",
   "https://cryptoticker.io",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/defi/dolomite-announces-a-halt-to-new-wlfi-deposits",
   "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
   "https://thedefiant.io/news/blockchains/zcash-groups-back-lockbox-to-redirect-grants-funding",
-  "https://thedefiant.io/news/regulation/usd1-s-october-reserves-show-a-gap-with-genius-act"
+  "https://thedefiant.io/news/regulation/usd1-s-october-reserves-show-a-gap-with-genius-act",
+  "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge",
+  "https://thedefiant.io/news/tokens/binance-opens-spot-trading-for-monad-with-seed-tag",
+  "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+  "https://thedefiant.io/news/hacks/chainflip-proposes-validator-whitelist-after-12-6m-hack",
+  "https://thedefiant.io/news/infrastructure/polygon-launches-fast-confirmations-for-onchain-apps"
  ]
 }
