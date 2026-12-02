@@ -1,35 +1,35 @@
 {
-  "date": "01 DEC 2026",
+  "date": "02 DEC 2026",
   "items": [
     {
-      "headline": "Unlock DAO Hijacked: $UDT Treasury Drained on Base",
-      "summary": "A proposal billed as an AI initiative handed its author control of key Unlock Protocol contracts on Base. Within minutes, the same wallet began moving assets out of the $UDT DAO treasury.",
-      "url": "https://thedefiant.io/news/hacks/unlock-dao-vote-hands-over-upgrade-control-on-base",
-      "token": "$UDT"
+      "headline": "$RITUAL Explodes 778% Ahead of Upbit Debut",
+      "summary": "$RITUAL surged 778% as Upbit prepared to open KRW, BTC and USDT pairs, delaying the listing start by an hour. A classic pre-listing frenzy for the AI-chain token.",
+      "url": "https://thedefiant.io/news/markets/ritual-surges-778-ahead-of-scheduled-upbit-debut",
+      "token": "$RITUAL"
     },
     {
-      "headline": "$ZIL Ditches Its Own Chain for Ethereum Migration",
-      "summary": "Zilliqa is preparing to move $ZIL to Ethereum, with a final hard fork set for Dec. 18. Tokens in smart contracts must be moved before the snapshot, with Ethereum claims expected around Jan. 4.",
-      "url": "https://thedefiant.io/news/blockchains/zilliqa-begins-preparing-to-move-zil-to-ethereum",
-      "token": "$ZIL"
+      "headline": "Dolomite Halts New $WLFI Deposits Amid Crunch",
+      "summary": "Dolomite paused new $WLFI deposits after USD1 liquidity ran dry against ~79.65M supplied on Ethereum. Existing positions can still be unwound as the Trump-linked token stays under pressure.",
+      "url": "https://thedefiant.io/news/defi/dolomite-announces-a-halt-to-new-wlfi-deposits",
+      "token": "$WLFI"
     },
     {
-      "headline": "210M $ZRO Staked on Zero Ahead of Launch",
-      "summary": "LayerZero's CEO says nearly 210 million $ZRO — about 52% of estimated circulating supply — is now staked on Zero. The new chain is set to debut across 10 trading venues.",
-      "url": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
-      "token": "$ZRO"
+      "headline": "Fidelity Confirms Hyperliquid Fund Trust — $HYPE",
+      "summary": "Fidelity confirmed a Hyperliquid Fund trust filing, a big TradFi nod for $HYPE even as Bitcoin ETFs posted record $6.2B November outflows.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "token": "$HYPE"
     },
     {
-      "headline": "Polygon Fork to Recover Stuck $POL From Blocked Addresses",
-      "summary": "Polygon's Salvador testnet fork targets a Dec. 10 mainnet date, letting anyone trigger the return of native $POL from five blocked addresses. A rare onchain recovery mechanism.",
-      "url": "https://thedefiant.io/news/blockchains/polygon-sets-salvador-testnet-fork-for-pol-recovery",
-      "token": "$POL"
+      "headline": "$ZEC Backs Lockbox to Redirect Grants Funding",
+      "summary": "Zcash community groups backed a lockbox plan to keep grants running while redirecting new issuance, drawing 99.2% support by $ZEC voting weight in an advisory poll.",
+      "url": "https://thedefiant.io/news/blockchains/zcash-groups-back-lockbox-to-redirect-grants-funding",
+      "token": "$ZEC"
     },
     {
-      "headline": "Aave Raises $ETHFI WETH Cap but Liquidity Lags",
-      "summary": "Aave lifted EtherFi's WETH borrowing cap, but the shared pool could cover only about 31% of the $ETHFI market's unused borrowing room at the latest reading.",
-      "url": "https://thedefiant.io/news/defi/aave-raises-etherfi-s-weth-cap-but-liquidity-lags",
-      "token": "$ETHFI"
+      "headline": "$USD1 Reserves Show Gap With GENIUS Act Rules",
+      "summary": "World Liberty's $USD1 October reserves held $2.79B in a Fidelity fund containing agency debt — a mismatch with new US reserve rules taking effect Jan. 18 after the recent depeg scare.",
+      "url": "https://thedefiant.io/news/regulation/usd1-s-october-reserves-show-a-gap-with-genius-act",
+      "token": "$USD1"
     }
   ]
 }
