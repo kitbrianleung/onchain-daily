@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "most_held": [
-    {
-      "name": "Cate",
-      "symbol": "CATE",
-      "label": "CATE",
-      "full": "Cate",
-      "mcap": 17501581.799297057,
-      "pct": 3.9636
-    },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 28797342.666202646,
-      "pct": 22.1769
+      "mcap": 55151236.88050884,
+      "pct": 79.4429
+    },
+    {
+      "name": "Cate",
+      "symbol": "CATE",
+      "label": "CATE",
+      "full": "Cate",
+      "mcap": 21598272.582270253,
+      "pct": 8.2212
+    },
+    {
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 17719178.17265791,
+      "pct": 8.1248
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 78302512.06201074,
-      "pct": 3.1962
-    },
-    {
-      "name": "Artificial Inu",
-      "symbol": "AI",
-      "label": "AI",
-      "full": "Artificial Inu (AI)",
-      "mcap": 18618714.650709603,
-      "pct": 0.7591
-    },
-    {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 12342352.559670873,
-      "pct": 31.2125
+      "mcap": 81551550.84971115,
+      "pct": 7.3593
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 21319774.744200546,
-      "pct": 24.278
+      "mcap": 25647346.8448049,
+      "pct": 27.0374
     },
     {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 92625387.21839304,
-      "pct": 21.8574
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "label": "AI",
+      "full": "Artificial Inu (AI)",
+      "mcap": 20193208.265927967,
+      "pct": 11.5576
+    },
+    {
+      "name": "MarsCoin",
+      "symbol": "MARSCOIN",
+      "label": "MARSCOIN",
+      "full": "MarsCoin",
+      "mcap": 45229955.92432607,
+      "pct": 34.4612
     }
   ],
   "trending": [
     {
-      "name": "FORTNITE INFINITE",
-      "symbol": "INFINITE",
-      "label": "INFINITE",
-      "full": "FORTNITE INFINITE (INFINITE)",
-      "mcap": 610069.7165602781,
-      "pct": 141.5631
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 56346804.257437125,
+      "pct": 79.5392
     },
     {
-      "name": "Pois",
-      "symbol": "Pois",
-      "label": "Pois",
-      "full": "Pois",
-      "mcap": 1212084.2201853977,
-      "pct": 103.8518
+      "name": "TERMINUSCOIN",
+      "symbol": "TERMINUS",
+      "label": "TERMINUS",
+      "full": "TERMINUSCOIN (TERMINUS)",
+      "mcap": 565760.313485144,
+      "pct": 21998.2823
+    },
+    {
+      "name": "Jellykit",
+      "symbol": "Jellykit",
+      "label": "Jellykit",
+      "full": "Jellykit",
+      "mcap": 591216.2398550861,
+      "pct": 27512.1454
+    },
+    {
+      "name": "Basket",
+      "symbol": "BASKET",
+      "label": "BASKET",
+      "full": "Basket",
+      "mcap": 163939.22317055205,
+      "pct": 22.1606
+    },
+    {
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "label": "CLAUDIA",
+      "full": "Claudia",
+      "mcap": 12115447.712114478,
+      "pct": -13.9712
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 12276677.13346286,
-      "pct": 33.4743
+      "mcap": 17732760.26560105,
+      "pct": 8.4476
     },
     {
-      "name": "ni hao cat",
-      "symbol": "mihao",
-      "label": "mihao",
-      "full": "ni hao cat (mihao)",
-      "mcap": 4973048.133734911,
-      "pct": 5.257
-    },
-    {
-      "name": "Just a jacket",
-      "symbol": "Jacket",
-      "label": "Jacket",
-      "full": "Just a jacket (Jacket)",
-      "mcap": 1759745.0938289373,
-      "pct": 18.8716
-    },
-    {
-      "name": "Chief Executive Cat",
-      "symbol": "CEO",
-      "label": "CEO",
-      "full": "Chief Executive Cat (CEO)",
-      "mcap": 251460.99826771277,
-      "pct": -35.5385
-    },
-    {
-      "name": "SpaceXCoin",
-      "symbol": "SpaceXCoin",
-      "label": "SpaceXCoin",
-      "full": "SpaceXCoin",
-      "mcap": 465638.88266668335,
-      "pct": 22.4254
+      "name": "Warren Currency",
+      "symbol": "Warren",
+      "label": "Warren",
+      "full": "Warren Currency (Warren)",
+      "mcap": 578366.3347778058,
+      "pct": -67.4097
     }
   ],
-  "story_image": "fomo/2026-12-01-story.jpg",
-  "post_image": "fomo/2026-12-01-post.jpg"
+  "story_image": "fomo/2026-12-03-story.jpg",
+  "post_image": "fomo/2026-12-03-post.jpg"
 }
