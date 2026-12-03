@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://newsbtc.com",
-  "https://coinpaper.com",
-  "https://cryptoticker.io",
-  "https://cryptonews.net",
-  "https://www.theblock.co/news/web3/2026-09-25-magic-eden-legacy-approvals-leave-5-7-million-in-nfts-exposed-to-exploit-before-rescue-416874",
   "https://thedefiant.io/news/defi/thorchain-pushes-back-on-bitget-s-demand-to-block-hacker-addresses",
   "https://beincrypto.com/",
   "https://www.theblock.co/news/ecosystems/2026-09-27-its-really-not-just-a-blockchain-anymore-vitalik-buterin-maps-ethereums-path-to-2030-416953",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/tokens/binance-opens-spot-trading-for-monad-with-seed-tag",
   "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
   "https://thedefiant.io/news/hacks/chainflip-proposes-validator-whitelist-after-12-6m-hack",
-  "https://thedefiant.io/news/infrastructure/polygon-launches-fast-confirmations-for-onchain-apps"
+  "https://thedefiant.io/news/infrastructure/polygon-launches-fast-confirmations-for-onchain-apps",
+  "https://thedefiant.io/news/markets/zcash-developers-propose-quantum-resistant-signatures",
+  "https://thedefiant.io/news/hacks/hydration-reports-2-23-million-outflow-after-exploit",
+  "https://thedefiant.io/news/defi/lido-launches-lending-market-that-screens-collateral-for-stolen-funds",
+  "https://cryptobriefing.com/galaxy-sky-stusds-loan/",
+  "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides"
  ]
 }
