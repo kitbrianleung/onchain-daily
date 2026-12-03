@@ -1,35 +1,35 @@
 {
-  "date": "03 DEC 2026",
+  "date": "04 DEC 2026",
   "items": [
     {
-      "headline": "$ZEC Jumps 13% on Quantum-Resistant Plan",
-      "summary": "$ZEC rose 13.1% after developers floated quantum-resistant signatures, outperforming as $BTC slid. Traders are rotating into privacy-plus-post-quantum narratives.",
-      "url": "https://thedefiant.io/news/markets/zcash-developers-propose-quantum-resistant-signatures",
-      "token": "$ZEC"
+      "headline": "$STRK to Power StarkWare's New Quantum-Resistant Chain",
+      "summary": "StarkWare proposed a quantum-resistant base chain to replace Ethereum as Starknet's settlement layer, with $STRK as the only token across both layers. Testnet is targeted for January, mainnet for early 2027.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+      "token": "$STRK"
     },
     {
-      "headline": "$HDX DeFi Chain Hit by $2.23M Exploit",
-      "summary": "Hydration reported a $2.23M outflow and paused affected operations, offering a 160 ETH bounty for returns. $HDX is now a high-risk exploit watch.",
-      "url": "https://thedefiant.io/news/hacks/hydration-reports-2-23-million-outflow-after-exploit",
-      "token": "$HDX"
+      "headline": "$AXL: Axelar Moves to Drop Support for 23 Blockchains",
+      "summary": "Axelar is proposing to cut support for 23 blockchains, with voting on the $AXL network closing Dec. 6. Users are urged to move Axelar-bridged assets off affected chains before Jan. 14.",
+      "url": "https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains",
+      "token": "$AXL"
     },
     {
-      "headline": "$LDO Launches Lending With Stolen-Fund Checks",
-      "summary": "Lido opened a lending market that screens collateral for stolen funds, starting with one ETH pool and a 5,000 WETH cap. $LDO holders approved the framework in November.",
-      "url": "https://thedefiant.io/news/defi/lido-launches-lending-market-that-screens-collateral-for-stolen-funds",
+      "headline": "$PYTH: RWA Perps Hit First $1 Trillion Month",
+      "summary": "RWA perpetuals trading notched its first $1 trillion month in $PYTH's tally, rising 48%, with 53% of volume in the top single-stock perps coming outside regular market hours.",
+      "url": "https://thedefiant.io/converge/markets/rwa-perps-hit-first-1-trillion-month-in-pyth-s-tally",
+      "token": "$PYTH"
+    },
+    {
+      "headline": "$LDO: Lido Launches Lending With Stolen-Collateral Checks",
+      "summary": "Lido launched a lending market that screens collateral for stolen funds, lending wrapped ether against wstETH. The move expands the $LDO ecosystem beyond liquid staking into DeFi credit.",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
       "token": "$LDO"
     },
     {
-      "headline": "Whale Group Buys 14% of $SKY to Unlock $77M Loan",
-      "summary": "A Galaxy-led group acquired 14% of $SKY to unfreeze a $77M loan, a rare whale-sized governance rescue. Watch for follow-through in Sky ecosystem liquidity.",
-      "url": "https://cryptobriefing.com/galaxy-sky-stusds-loan/",
-      "token": "$SKY"
-    },
-    {
-      "headline": "$QRL Leads Quantum Rally as Bitcoin Slides",
-      "summary": "$QRL posted the biggest gain among quantum-themed alts as $BTC slid, despite under $450K in 24h volume. Thin liquidity makes the move explosive but risky.",
-      "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
-      "token": "$QRL"
+      "headline": "$AAVE Whales on Edge as Four Loans Near Liquidation",
+      "summary": "Ether's selloff pushed four large $AAVE loans toward liquidation near $1,400 ETH, and one borrower also has a SparkLend loan that becomes eligible for liquidation at a higher price.",
+      "url": "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether",
+      "token": "$AAVE"
     }
   ]
 }
