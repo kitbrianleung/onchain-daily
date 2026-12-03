@@ -2,34 +2,34 @@
   "date": "03 DEC 2026",
   "items": [
     {
-      "headline": "$APE Bridge Exploit Drains 138M Tokens",
-      "summary": "An attacker pulled 138 million $APE from ApeCoin Staking through the LayerZero bridge's Ethereum contract, valued near $9.9M. One of the biggest bridge exploits this quarter.",
-      "url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge",
-      "token": "$APE"
+      "headline": "$ZEC Jumps 13% on Quantum-Resistant Plan",
+      "summary": "$ZEC rose 13.1% after developers floated quantum-resistant signatures, outperforming as $BTC slid. Traders are rotating into privacy-plus-post-quantum narratives.",
+      "url": "https://thedefiant.io/news/markets/zcash-developers-propose-quantum-resistant-signatures",
+      "token": "$ZEC"
     },
     {
-      "headline": "$MON Lands on Binance Spot With Seed Tag",
-      "summary": "Binance opened spot trading for Monad's $MON with three pairs and a Seed Tag. Traders must pass a risk quiz every 90 days to keep access.",
-      "url": "https://thedefiant.io/news/tokens/binance-opens-spot-trading-for-monad-with-seed-tag",
-      "token": "$MON"
+      "headline": "$HDX DeFi Chain Hit by $2.23M Exploit",
+      "summary": "Hydration reported a $2.23M outflow and paused affected operations, offering a 160 ETH bounty for returns. $HDX is now a high-risk exploit watch.",
+      "url": "https://thedefiant.io/news/hacks/hydration-reports-2-23-million-outflow-after-exploit",
+      "token": "$HDX"
     },
     {
-      "headline": "$GRAM Staking Arrives in Telegram Overhaul",
-      "summary": "Telegram added $GRAM staking and an AI agent while backing a TON prediction market in its 'new era' onchain push. Big utility upgrade for the TON ecosystem.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-      "token": "$GRAM"
+      "headline": "$LDO Launches Lending With Stolen-Fund Checks",
+      "summary": "Lido opened a lending market that screens collateral for stolen funds, starting with one ETH pool and a 5,000 WETH cap. $LDO holders approved the framework in November.",
+      "url": "https://thedefiant.io/news/defi/lido-launches-lending-market-that-screens-collateral-for-stolen-funds",
+      "token": "$LDO"
     },
     {
-      "headline": "$FLIP Proposes Validator Whitelist Post-Hack",
-      "summary": "After the $12.6M vault theft, Chainflip wants a validator whitelist, blaming a messaging flaw that leaked key shares. $FLIP holders face a major governance shift.",
-      "url": "https://thedefiant.io/news/hacks/chainflip-proposes-validator-whitelist-after-12-6m-hack",
-      "token": "$FLIP"
+      "headline": "Whale Group Buys 14% of $SKY to Unlock $77M Loan",
+      "summary": "A Galaxy-led group acquired 14% of $SKY to unfreeze a $77M loan, a rare whale-sized governance rescue. Watch for follow-through in Sky ecosystem liquidity.",
+      "url": "https://cryptobriefing.com/galaxy-sky-stusds-loan/",
+      "token": "$SKY"
     },
     {
-      "headline": "$POL Gets 200ms Fast Confirmations",
-      "summary": "Polygon launched a fast-confirmation service targeting ~200ms responses for onchain apps. Checkout and payout apps still need finality before settling funds.",
-      "url": "https://thedefiant.io/news/infrastructure/polygon-launches-fast-confirmations-for-onchain-apps",
-      "token": "$POL"
+      "headline": "$QRL Leads Quantum Rally as Bitcoin Slides",
+      "summary": "$QRL posted the biggest gain among quantum-themed alts as $BTC slid, despite under $450K in 24h volume. Thin liquidity makes the move explosive but risky.",
+      "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
+      "token": "$QRL"
     }
   ]
 }
