@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/defi/thorchain-pushes-back-on-bitget-s-demand-to-block-hacker-addresses",
-  "https://beincrypto.com/",
-  "https://www.theblock.co/news/ecosystems/2026-09-27-its-really-not-just-a-blockchain-anymore-vitalik-buterin-maps-ethereums-path-to-2030-416953",
-  "https://thedefiant.io/",
-  "https://cryptobriefing.com/",
   "https://www.theblock.co/news/defi/2026-09-27-onchain-analyst-links-18-4-million-in-robinhood-chain-memecoin-extractions-to-single-rug-pull-operation-416960",
   "https://cryptoslate.com/aaves-live-stock-token-loans-expose-usdc-lenders-to-a-weekend-price-gap/",
   "https://coinfomania.com/jupiter-exchange-kash-dhanda-defi-interview/",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/hacks/hydration-reports-2-23-million-outflow-after-exploit",
   "https://thedefiant.io/news/defi/lido-launches-lending-market-that-screens-collateral-for-stolen-funds",
   "https://cryptobriefing.com/galaxy-sky-stusds-loan/",
-  "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides"
+  "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
+  "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+  "https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains",
+  "https://thedefiant.io/converge/markets/rwa-perps-hit-first-1-trillion-month-in-pyth-s-tally",
+  "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+  "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether"
  ]
 }
