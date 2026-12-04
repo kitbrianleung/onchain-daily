@@ -1,35 +1,35 @@
 {
-  "date": "04 DEC 2026",
+  "date": "05 DEC 2026",
   "items": [
     {
-      "headline": "1win Kicks Off Daily Burns After First Token Burn",
-      "summary": "1win completed its first $1WIN token burn and says daily burns have now begun, a supply-cut move that could put the small-cap token on traders' radar.",
-      "url": "https://finbold.com/",
-      "token": "$1WIN"
+      "headline": "Starknet Sets Mid-January L1 Testnet, $STRK Eyes New Chain",
+      "summary": "StarkWare is targeting mid-January for a Starknet Layer 1 testnet that would hold assets and settle L2 transactions, with mainnet eyed for Q1 2027. A big new-chain milestone for $STRK.",
+      "url": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
+      "token": "$STRK"
     },
     {
-      "headline": "Musk: $BTC Future Is 'Good,' No AI Risk to Crypto",
-      "summary": "Elon Musk praised bitcoin's 'excellent design' at Tesla's annual meeting, saying $BTC's long-term future looks good and AI poses no immediate threat to crypto.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-      "token": "$BTC"
+      "headline": "$AAVE Savings App Goes Live on iOS and Android",
+      "summary": "Aave opened its mobile savings app to eligible users, ending the waitlist and letting people earn from lending markets without a separate wallet. A fresh consumer DeFi use case for $AAVE.",
+      "url": "https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android",
+      "token": "$AAVE"
     },
     {
-      "headline": "Record $4B in Realized Losses Hits $BTC Holders",
-      "summary": "Glassnode reports a record $4B in realized losses on $BTC, with coins bought in the past two years accounting for nearly all of Thursday's capitulation.",
-      "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
-      "token": "$GLASSNODE"
+      "headline": "$HYPE Backs CFTC in Perpetual Futures Court Fight",
+      "summary": "The Hyperliquid Policy Center filed a second amicus brief arguing perpetuals are futures, not swaps, in the CFTC's case against CME. Keeps $HYPE at the center of the perps regulatory battle.",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+      "token": "$HYPE"
     },
     {
-      "headline": "3,700 Early-Mined $BTC Move to SegWit Wallet",
-      "summary": "Roughly $195M in $BTC from early mining rewards moved to a SegWit address not labeled as an exchange, sparking whale-watch speculation.",
-      "url": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
-      "token": "$SEGWIT"
+      "headline": "$ATOM Issuance Cut Vote Opens on Cosmos Hub",
+      "summary": "Cosmos Hub opened an onchain vote (Proposal 1063) to slow annualized $ATOM issuance from about 12.8% toward 10%, tightening staking rewards. A key tokenomics shift to watch.",
+      "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+      "token": "$ATOM"
     },
     {
-      "headline": "Metaplanet May Sell 15% of Its $BTC Stack",
-      "summary": "Metaplanet scrapped its 100,000 $BTC year-end target and opened the door to selling 15% of holdings, a notable shift for the treasury firm.",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-      "token": "$MTPLF"
+      "headline": "$OSMO Taps Diffusion to Lead Protocol Development",
+      "summary": "Osmosis named Diffusion to lead protocol development, with founders moving to adviser roles after October's vote to end new $OSMO issuance and pause dev unlocks. A reset for the DEX ecosystem.",
+      "url": "https://thedefiant.io/news/defi/osmosis-names-diffusion-to-lead-protocol-development",
+      "token": "$OSMO"
     }
   ]
 }
