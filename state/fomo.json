@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "most_held": [
-    {
-      "name": "STONK",
-      "symbol": "STONK",
-      "label": "STONK",
-      "full": "STONK",
-      "mcap": 55151236.88050884,
-      "pct": 79.4429
-    },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 21598272.582270253,
-      "pct": 8.2212
+      "mcap": 18004958.753964912,
+      "pct": -11.7948
+    },
+    {
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 40109001.77629664,
+      "pct": -22.0159
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 17719178.17265791,
-      "pct": 8.1248
+      "mcap": 16159470.306462388,
+      "pct": -2.0508
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 81551550.84971115,
-      "pct": 7.3593
+      "mcap": 69718679.11381869,
+      "pct": -13.2988
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 25647346.8448049,
-      "pct": 27.0374
+      "mcap": 20871471.720995195,
+      "pct": -12.4523
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 20193208.265927967,
-      "pct": 11.5576
+      "mcap": 16661007.942473307,
+      "pct": -22.5845
     },
     {
-      "name": "MarsCoin",
-      "symbol": "MARSCOIN",
-      "label": "MARSCOIN",
-      "full": "MarsCoin",
-      "mcap": 45229955.92432607,
-      "pct": 34.4612
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 38179575627.45997,
+      "pct": -4.2449
     }
   ],
   "trending": [
+    {
+      "name": "Quantum Inu",
+      "symbol": "QI",
+      "label": "QI",
+      "full": "Quantum Inu (QI)",
+      "mcap": 1718385.7495105616,
+      "pct": 265.3011
+    },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 56346804.257437125,
-      "pct": 79.5392
+      "mcap": 40191231.20139306,
+      "pct": -21.9308
     },
     {
-      "name": "TERMINUSCOIN",
-      "symbol": "TERMINUS",
-      "label": "TERMINUS",
-      "full": "TERMINUSCOIN (TERMINUS)",
-      "mcap": 565760.313485144,
-      "pct": 21998.2823
+      "name": "Pois",
+      "symbol": "Pois",
+      "label": "Pois",
+      "full": "Pois",
+      "mcap": 1448257.6121543793,
+      "pct": 67.639
     },
     {
-      "name": "Jellykit",
-      "symbol": "Jellykit",
-      "label": "Jellykit",
-      "full": "Jellykit",
-      "mcap": 591216.2398550861,
-      "pct": 27512.1454
-    },
-    {
-      "name": "Basket",
-      "symbol": "BASKET",
-      "label": "BASKET",
-      "full": "Basket",
-      "mcap": 163939.22317055205,
-      "pct": 22.1606
+      "name": "pqc.market",
+      "symbol": "PQC",
+      "label": "PQC",
+      "full": "pqc.market (PQC)",
+      "mcap": 401218.04452249344,
+      "pct": 7.4932
     },
     {
       "name": "Claudia",
       "symbol": "CLAUDIA",
       "label": "CLAUDIA",
       "full": "Claudia",
-      "mcap": 12115447.712114478,
-      "pct": -13.9712
+      "mcap": 9142751.87523043,
+      "pct": -24.0562
     },
     {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 17732760.26560105,
-      "pct": 8.4476
+      "name": "Nigga Its Over",
+      "symbol": "NIO",
+      "label": "NIO",
+      "full": "Nigga Its Over (NIO)",
+      "mcap": 942271.8154174384,
+      "pct": 64.0194
     },
     {
-      "name": "Warren Currency",
-      "symbol": "Warren",
-      "label": "Warren",
-      "full": "Warren Currency (Warren)",
-      "mcap": 578366.3347778058,
-      "pct": -67.4097
+      "name": "The Black Bull",
+      "symbol": "ANSEM",
+      "label": "ANSEM",
+      "full": "The Black Bull (ANSEM)",
+      "mcap": 16908963.29057347,
+      "pct": -12.1345
     }
   ],
-  "story_image": "fomo/2026-12-03-story.jpg",
-  "post_image": "fomo/2026-12-03-post.jpg"
+  "story_image": "fomo/2026-12-04-story.jpg",
+  "post_image": "fomo/2026-12-04-post.jpg"
 }
