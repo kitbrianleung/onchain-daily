@@ -2,34 +2,34 @@
   "date": "04 DEC 2026",
   "items": [
     {
-      "headline": "$STRK to Power StarkWare's New Quantum-Resistant Chain",
-      "summary": "StarkWare proposed a quantum-resistant base chain to replace Ethereum as Starknet's settlement layer, with $STRK as the only token across both layers. Testnet is targeted for January, mainnet for early 2027.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-      "token": "$STRK"
+      "headline": "1win Kicks Off Daily Burns After First Token Burn",
+      "summary": "1win completed its first $1WIN token burn and says daily burns have now begun, a supply-cut move that could put the small-cap token on traders' radar.",
+      "url": "https://finbold.com/",
+      "token": "$1WIN"
     },
     {
-      "headline": "$AXL: Axelar Moves to Drop Support for 23 Blockchains",
-      "summary": "Axelar is proposing to cut support for 23 blockchains, with voting on the $AXL network closing Dec. 6. Users are urged to move Axelar-bridged assets off affected chains before Jan. 14.",
-      "url": "https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains",
-      "token": "$AXL"
+      "headline": "Musk: $BTC Future Is 'Good,' No AI Risk to Crypto",
+      "summary": "Elon Musk praised bitcoin's 'excellent design' at Tesla's annual meeting, saying $BTC's long-term future looks good and AI poses no immediate threat to crypto.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "token": "$BTC"
     },
     {
-      "headline": "$PYTH: RWA Perps Hit First $1 Trillion Month",
-      "summary": "RWA perpetuals trading notched its first $1 trillion month in $PYTH's tally, rising 48%, with 53% of volume in the top single-stock perps coming outside regular market hours.",
-      "url": "https://thedefiant.io/converge/markets/rwa-perps-hit-first-1-trillion-month-in-pyth-s-tally",
-      "token": "$PYTH"
+      "headline": "Record $4B in Realized Losses Hits $BTC Holders",
+      "summary": "Glassnode reports a record $4B in realized losses on $BTC, with coins bought in the past two years accounting for nearly all of Thursday's capitulation.",
+      "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
+      "token": "$GLASSNODE"
     },
     {
-      "headline": "$LDO: Lido Launches Lending With Stolen-Collateral Checks",
-      "summary": "Lido launched a lending market that screens collateral for stolen funds, lending wrapped ether against wstETH. The move expands the $LDO ecosystem beyond liquid staking into DeFi credit.",
-      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-      "token": "$LDO"
+      "headline": "3,700 Early-Mined $BTC Move to SegWit Wallet",
+      "summary": "Roughly $195M in $BTC from early mining rewards moved to a SegWit address not labeled as an exchange, sparking whale-watch speculation.",
+      "url": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
+      "token": "$SEGWIT"
     },
     {
-      "headline": "$AAVE Whales on Edge as Four Loans Near Liquidation",
-      "summary": "Ether's selloff pushed four large $AAVE loans toward liquidation near $1,400 ETH, and one borrower also has a SparkLend loan that becomes eligible for liquidation at a higher price.",
-      "url": "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether",
-      "token": "$AAVE"
+      "headline": "Metaplanet May Sell 15% of Its $BTC Stack",
+      "summary": "Metaplanet scrapped its 100,000 $BTC year-end target and opened the door to selling 15% of holdings, a notable shift for the treasury firm.",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "token": "$MTPLF"
     }
   ]
 }
