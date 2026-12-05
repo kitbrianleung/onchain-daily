@@ -2,34 +2,34 @@
   "date": "05 DEC 2026",
   "items": [
     {
-      "headline": "Starknet Sets Mid-January L1 Testnet, $STRK Eyes New Chain",
-      "summary": "StarkWare is targeting mid-January for a Starknet Layer 1 testnet that would hold assets and settle L2 transactions, with mainnet eyed for Q1 2027. A big new-chain milestone for $STRK.",
-      "url": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
-      "token": "$STRK"
-    },
-    {
-      "headline": "$AAVE Savings App Goes Live on iOS and Android",
-      "summary": "Aave opened its mobile savings app to eligible users, ending the waitlist and letting people earn from lending markets without a separate wallet. A fresh consumer DeFi use case for $AAVE.",
-      "url": "https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android",
+      "headline": "$AAVE Whales Hit: Liquidators Seize 40K $WETH",
+      "summary": "Two giant $AAVE loans got partially liquidated, with liquidators receiving ~40,287 $WETH. The wallets still owe 158.2M $USDT against 140K $WETH collateral.",
+      "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
       "token": "$AAVE"
     },
     {
-      "headline": "$HYPE Backs CFTC in Perpetual Futures Court Fight",
-      "summary": "The Hyperliquid Policy Center filed a second amicus brief arguing perpetuals are futures, not swaps, in the CFTC's case against CME. Keeps $HYPE at the center of the perps regulatory battle.",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-      "token": "$HYPE"
+      "headline": "$ETH Craters 13% as Market Sheds $257B",
+      "summary": "The crypto market lost $257B in a day as $ETH fell 13.4% and bitcoin dropped 17%. The market now sits ~62% below its October 2025 high.",
+      "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+      "token": "$ETH"
     },
     {
-      "headline": "$ATOM Issuance Cut Vote Opens on Cosmos Hub",
-      "summary": "Cosmos Hub opened an onchain vote (Proposal 1063) to slow annualized $ATOM issuance from about 12.8% toward 10%, tightening staking rewards. A key tokenomics shift to watch.",
-      "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
-      "token": "$ATOM"
+      "headline": "$OKB's OKX Pledges $10M+ for Quantum Defense Fund",
+      "summary": "OKX founder Star Xu offered $10M+ toward a quantum-resistance fund and called on Coinbase, Kraken and Binance to join. The fund would back devs upgrading major chains.",
+      "url": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
+      "token": "$OKB"
     },
     {
-      "headline": "$OSMO Taps Diffusion to Lead Protocol Development",
-      "summary": "Osmosis named Diffusion to lead protocol development, with founders moving to adviser roles after October's vote to end new $OSMO issuance and pause dev unlocks. A reset for the DEX ecosystem.",
-      "url": "https://thedefiant.io/news/defi/osmosis-names-diffusion-to-lead-protocol-development",
-      "token": "$OSMO"
+      "headline": "$BTC Volatility Gauge Smashes FTX-Era Record",
+      "summary": "Volmex's BVIV index spiked to 146.56 during the selloff, topping its FTX-collapse high of 111.89. It later cooled to around 105.",
+      "url": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
+      "token": "$BTC"
+    },
+    {
+      "headline": "Trump Media Wallet Shifts 1,000+ $BTC Amid Margin Call",
+      "summary": "A Trump Media-linked wallet moved over 1,000 $BTC, with 150 $BTC sent to a Binance deposit address per Arkham. It follows a reported $25M margin call payment.",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
+      "token": "$BTC"
     }
   ]
 }
