@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18004958.753964912,
-      "pct": -11.7948
+      "mcap": 15681328.726509254,
+      "pct": -10.1774
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 40109001.77629664,
-      "pct": -22.0159
+      "mcap": 31896826.622725133,
+      "pct": -15.7051
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 16159470.306462388,
-      "pct": -2.0508
-    },
-    {
-      "name": "Pons",
-      "symbol": "PONS",
-      "label": "PONS",
-      "full": "Pons",
-      "mcap": 69718679.11381869,
-      "pct": -13.2988
-    },
-    {
-      "name": "Anonymous Cat",
-      "symbol": "ZCAT",
-      "label": "ZCAT",
-      "full": "Anonymous Cat (ZCAT)",
-      "mcap": 20871471.720995195,
-      "pct": -12.4523
+      "mcap": 11411337.754404379,
+      "pct": -16.6788
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 16661007.942473307,
-      "pct": -22.5845
+      "mcap": 13034344.887927784,
+      "pct": -17.6363
+    },
+    {
+      "name": "Pons",
+      "symbol": "PONS",
+      "label": "PONS",
+      "full": "Pons",
+      "mcap": 50481719.77321064,
+      "pct": -27.06
+    },
+    {
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "label": "ZCAT",
+      "full": "Anonymous Cat (ZCAT)",
+      "mcap": 14921367.64343502,
+      "pct": -10.4381
     },
     {
       "name": "Solana",
       "symbol": "SOL",
       "label": "SOL",
       "full": "Solana (SOL)",
-      "mcap": 38179575627.45997,
-      "pct": -4.2449
+      "mcap": 30760425211.472015,
+      "pct": -15.8344
     }
   ],
   "trending": [
     {
-      "name": "Quantum Inu",
-      "symbol": "QI",
-      "label": "QI",
-      "full": "Quantum Inu (QI)",
-      "mcap": 1718385.7495105616,
-      "pct": 265.3011
+      "name": "p=nis",
+      "symbol": "P=NIS",
+      "label": "P=NIS",
+      "full": "p=nis",
+      "mcap": 1011983.1109564846,
+      "pct": 35997.8882
     },
     {
-      "name": "STONK",
-      "symbol": "STONK",
-      "label": "STONK",
-      "full": "STONK",
-      "mcap": 40191231.20139306,
-      "pct": -21.9308
-    },
-    {
-      "name": "Pois",
-      "symbol": "Pois",
-      "label": "Pois",
-      "full": "Pois",
-      "mcap": 1448257.6121543793,
-      "pct": 67.639
-    },
-    {
-      "name": "pqc.market",
-      "symbol": "PQC",
-      "label": "PQC",
-      "full": "pqc.market (PQC)",
-      "mcap": 401218.04452249344,
-      "pct": 7.4932
+      "name": "Fistbump",
+      "symbol": "FIST",
+      "label": "FIST",
+      "full": "Fistbump (FIST)",
+      "mcap": 42976893.9045805,
+      "pct": -2.113
     },
     {
       "name": "Claudia",
       "symbol": "CLAUDIA",
       "label": "CLAUDIA",
       "full": "Claudia",
-      "mcap": 9142751.87523043,
-      "pct": -24.0562
+      "mcap": 8374941.063417781,
+      "pct": -12.5822
     },
     {
       "name": "Nigga Its Over",
       "symbol": "NIO",
       "label": "NIO",
       "full": "Nigga Its Over (NIO)",
-      "mcap": 942271.8154174384,
-      "pct": 64.0194
+      "mcap": 1026032.354717669,
+      "pct": -5.045
     },
     {
-      "name": "The Black Bull",
-      "symbol": "ANSEM",
-      "label": "ANSEM",
-      "full": "The Black Bull (ANSEM)",
-      "mcap": 16908963.29057347,
-      "pct": -12.1345
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 12333871.51824014,
+      "pct": -17.9244
+    },
+    {
+      "name": "Pois",
+      "symbol": "Pois",
+      "label": "Pois",
+      "full": "Pois",
+      "mcap": 1518182.624486409,
+      "pct": -38.3611
+    },
+    {
+      "name": "Quantum Inu",
+      "symbol": "QI",
+      "label": "QI",
+      "full": "Quantum Inu (QI)",
+      "mcap": 502393.8634057552,
+      "pct": -62.9238
     }
   ],
-  "story_image": "fomo/2026-12-04-story.jpg",
-  "post_image": "fomo/2026-12-04-post.jpg"
+  "story_image": "fomo/2026-12-05-story.jpg",
+  "post_image": "fomo/2026-12-05-post.jpg"
 }
