@@ -1,35 +1,35 @@
 {
-  "date": "06 DEC 2026",
+  "date": "07 DEC 2026",
   "items": [
     {
-      "headline": "$MORPHO Hit by $118M Liquidation Wave",
-      "summary": "Liquidations hit 5,750 $MORPHO borrower wallets on Base as $BTC slid; 326 wallets drove most seizures a day earlier.",
-      "url": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
-      "token": "$MORPHO"
+      "headline": "$DORY Exploit Hits Arbitrum, $2.31M Drained",
+      "summary": "Blockaid estimates the attacker pulled $DORY from about 2,250 wallets and minted another 1 million tokens via Dory's rewards distributor.",
+      "url": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+      "token": "$DORY"
     },
     {
-      "headline": "$ZEC Community Fast-Tracks Post-Quantum Vote",
-      "summary": "$ZEC holders are rushing a vote on post-quantum defenses as quantum-risk chatter grips privacy coins.",
-      "url": "https://cryptobriefing.com/zcash-post-quantum-vote/",
-      "token": "$ZEC"
+      "headline": "$STRK Jumps 67% as Majors Slide",
+      "summary": "$STRK traded 19% above its Dec. 3 high on Binance, extending a sharp rebound while the broader market slid.",
+      "url": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+      "token": "$STRK"
     },
     {
-      "headline": "$TON Wallets to Get Quantum-Resistant Keys Soon",
-      "summary": "$TON Core plans quantum-resistant keys for major wallets within two weeks, pushing ecosystem security forward.",
-      "url": "https://coinedition.com/ton-core-quantum-resistant-keys-wallets/",
-      "token": "$TON"
-    },
-    {
-      "headline": "$ALGO Eyes Breakout as Quantum Narrative Heats Up",
-      "summary": "$ALGO is nearing a breakout as post-quantum positioning draws fresh attention to smaller L1s.",
-      "url": "https://coinpedia.org/price-analysis/algorand-price-breakout-quantum-narrative/",
+      "headline": "$ALGO Rally Hits 71% in a Week as Market Sinks",
+      "summary": "$ALGO rose 39% in 24 hours on Coinbase and stretched its weekly gain to 71%, bucking the market-wide selloff.",
+      "url": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
       "token": "$ALGO"
     },
     {
-      "headline": "$BNB Chain Sets Dec. 8 Token Standard Upgrade",
-      "summary": "$BNB Chain targets Dec. 8 for a major token standard upgrade, a key date for new launches and app tooling.",
-      "url": "https://u.today/bnb-chain-targets-december-8-for-major-token-standard-upgrade-what-to-know",
-      "token": "$BNB"
+      "headline": "$UNI Clears $20B in Weekly Protocol Volume",
+      "summary": "Uniswap reported more than $20B in weekly protocol trading volume, a fresh DEX activity milestone for $UNI.",
+      "url": "https://cryptobriefing.com/uniswap-protocol-volume-milestone/",
+      "token": "$UNI"
+    },
+    {
+      "headline": "$TAO Post-Quantum Wallets Go Live Before Upgrade",
+      "summary": "$TAO holders can opt into three signing schemes for native transactions ahead of Bittensor's network-wide migration.",
+      "url": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+      "token": "$TAO"
     }
   ]
 }
