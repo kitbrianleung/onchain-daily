@@ -2,34 +2,34 @@
   "date": "06 DEC 2026",
   "items": [
     {
-      "headline": "Fidelity Files for $NEAR and Hyperliquid ETFs",
-      "summary": "Wall Street giant Fidelity filed with the SEC for two new ETFs tracking $NEAR and Hyperliquid's $HYPE, a major institutional nod for both altcoin ecosystems.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-      "token": "$NEAR"
+      "headline": "$MORPHO Hit by $118M Liquidation Wave",
+      "summary": "Liquidations hit 5,750 $MORPHO borrower wallets on Base as $BTC slid; 326 wallets drove most seizures a day earlier.",
+      "url": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
+      "token": "$MORPHO"
     },
     {
-      "headline": "$CRO Holders Vote on Burning 50 Billion Tokens",
-      "summary": "Cronos is voting on a plan to burn 50 billion $CRO from its Strategic Reserve, a massive supply cut — though early turnout is far below quorum.",
-      "url": "https://thedefiant.io/news/tokens/cronos-holders-vote-on-plan-to-burn-50-billion-cro",
-      "token": "$CRO"
+      "headline": "$ZEC Community Fast-Tracks Post-Quantum Vote",
+      "summary": "$ZEC holders are rushing a vote on post-quantum defenses as quantum-risk chatter grips privacy coins.",
+      "url": "https://cryptobriefing.com/zcash-post-quantum-vote/",
+      "token": "$ZEC"
     },
     {
-      "headline": "$XMR Crashes 24% to 2026 Low in Market Selloff",
-      "summary": "$XMR touched a 2026 low of $261 on Kraken as privacy coins got hit hard, with $ZEC also sliding in the broad crypto rout.",
-      "url": "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide",
-      "token": "$XMR"
+      "headline": "$TON Wallets to Get Quantum-Resistant Keys Soon",
+      "summary": "$TON Core plans quantum-resistant keys for major wallets within two weeks, pushing ecosystem security forward.",
+      "url": "https://coinedition.com/ton-core-quantum-resistant-keys-wallets/",
+      "token": "$TON"
     },
     {
-      "headline": "$T Plan Would Fund tBTC Security, Change Signing",
-      "summary": "Threshold's new proposal funds tBTC security with grants of up to 10 million $T per month and shifts wallet signing while keeping the same Bitcoin address types.",
-      "url": "https://thedefiant.io/news/defi/threshold-plan-would-fund-tbtc-security-change-signing",
-      "token": "$T"
+      "headline": "$ALGO Eyes Breakout as Quantum Narrative Heats Up",
+      "summary": "$ALGO is nearing a breakout as post-quantum positioning draws fresh attention to smaller L1s.",
+      "url": "https://coinpedia.org/price-analysis/algorand-price-breakout-quantum-narrative/",
+      "token": "$ALGO"
     },
     {
-      "headline": "$AAVE Founder: $511M in Collateral Seized in Crash",
-      "summary": "Stani Kulechov said liquidators repaid $488M in debt across 14 networks during the selloff, with $AAVE's V3 and V4 seeing under $1 in new bad debt.",
-      "url": "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
-      "token": "$AAVE"
+      "headline": "$BNB Chain Sets Dec. 8 Token Standard Upgrade",
+      "summary": "$BNB Chain targets Dec. 8 for a major token standard upgrade, a key date for new launches and app tooling.",
+      "url": "https://u.today/bnb-chain-targets-december-8-for-major-token-standard-upgrade-what-to-know",
+      "token": "$BNB"
     }
   ]
 }
