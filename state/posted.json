@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/defi/standard-chartered-initiates-ena-coverage-2-target",
-  "https://thedefiant.io/news/defi/lighter-token-drops-after-robinhood-perps-plan",
-  "https://thedefiant.io/news/cefi/gate-ben-market-logs-92-liquidations-after-scheduled-dividend-adjustment",
-  "https://thedefiant.io/news/hacks/near-intents-says-it-froze-503-000-in-bitget-hack-funds",
-  "https://thedefiant.io/news/defi/balancer-sets-shutdown-dates-after-bal-holders-approve-wind-down",
   "https://coinfomania.com/jumper-sale-launches-75m-fdv/",
   "https://thedefiant.io/news/security/metamask-staking-exits-lido-validators-after-infrastructure-compromise",
   "https://coinfomania.com/solana-defi-tvl-surges-6-5b-drift-hack-recovery/",
@@ -599,6 +594,11 @@
   "https://cryptobriefing.com/zcash-post-quantum-vote/",
   "https://coinedition.com/ton-core-quantum-resistant-keys-wallets/",
   "https://coinpedia.org/price-analysis/algorand-price-breakout-quantum-narrative/",
-  "https://u.today/bnb-chain-targets-december-8-for-major-token-standard-upgrade-what-to-know"
+  "https://u.today/bnb-chain-targets-december-8-for-major-token-standard-upgrade-what-to-know",
+  "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+  "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+  "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
+  "https://cryptobriefing.com/uniswap-protocol-volume-milestone/",
+  "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade"
  ]
 }
