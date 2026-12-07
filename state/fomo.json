@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 15817689.030838264,
-      "pct": -15.938
+      "mcap": 17830371.50887011,
+      "pct": 0.3857
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 32533060.121732373,
-      "pct": -25.3536
+      "mcap": 37146657.51210471,
+      "pct": -11.8645
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 12591084.015654046,
-      "pct": -31.9977
-    },
-    {
-      "name": "Anonymous Cat",
-      "symbol": "ZCAT",
-      "label": "ZCAT",
-      "full": "Anonymous Cat (ZCAT)",
-      "mcap": 15492653.47385887,
-      "pct": -25.477
-    },
-    {
-      "name": "Artificial Inu",
-      "symbol": "AI",
-      "label": "AI",
-      "full": "Artificial Inu (AI)",
-      "mcap": 13170387.390095772,
-      "pct": -19.5558
+      "mcap": 15778798.679919003,
+      "pct": -4.3228
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 50233198.39101113,
-      "pct": -27.4638
+      "mcap": 69866977.3411293,
+      "pct": 6.8473
+    },
+    {
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "label": "AI",
+      "full": "Artificial Inu (AI)",
+      "mcap": 15060571.076288782,
+      "pct": -4.0138
+    },
+    {
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "label": "ZCAT",
+      "full": "Anonymous Cat (ZCAT)",
+      "mcap": 16303742.51632864,
+      "pct": -16.8493
     },
     {
       "name": "Solana",
       "symbol": "SOL",
       "label": "SOL",
       "full": "Solana (SOL)",
-      "mcap": 30755125699.076344,
-      "pct": -19.1397
+      "mcap": 34940996740.21034,
+      "pct": 0.3332
     }
   ],
   "trending": [
     {
-      "name": "p=nis",
-      "symbol": "P=NIS",
-      "label": "P=NIS",
-      "full": "p=nis",
-      "mcap": 836975.765320543,
-      "pct": 37064.1584
+      "name": "Blip",
+      "symbol": "Blip",
+      "label": "Blip",
+      "full": "Blip",
+      "mcap": 408382.63627028646,
+      "pct": 178.295
     },
     {
-      "name": "FORTNITE INFINITE",
-      "symbol": "INFINITE",
-      "label": "INFINITE",
-      "full": "FORTNITE INFINITE (INFINITE)",
-      "mcap": 222401.3541266182,
-      "pct": 84.1025
-    },
-    {
-      "name": "Strategy Inc.",
-      "symbol": "MSTRc",
-      "label": "MSTRc",
-      "full": "Strategy Inc. (MSTRc)",
-      "mcap": 1512389.087072496,
-      "pct": -16.2152
-    },
-    {
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "label": "CLAUDIA",
-      "full": "Claudia",
-      "mcap": 8594179.097487673,
-      "pct": -6.0293
+      "name": "Fistbump",
+      "symbol": "FIST",
+      "label": "FIST",
+      "full": "Fistbump (FIST)",
+      "mcap": 47258633.82167638,
+      "pct": 7.0538
     },
     {
       "name": "Pois",
       "symbol": "Pois",
       "label": "Pois",
       "full": "Pois",
-      "mcap": 1635625.058231237,
-      "pct": -38.4453
+      "mcap": 2190507.9643973894,
+      "pct": 41.9344
     },
     {
-      "name": "FistToken",
-      "symbol": "FIST",
-      "label": "FIST",
-      "full": "FistToken (FIST)",
-      "mcap": 43621047.83962031,
-      "pct": -4.1488
+      "name": "A Meme Coin",
+      "symbol": "AMC",
+      "label": "AMC",
+      "full": "A Meme Coin (AMC)",
+      "mcap": 8482539.751407087,
+      "pct": 107.5351
     },
     {
-      "name": "Coinbase Wrapped Staked ETH",
-      "symbol": "cbETH",
-      "label": "cbETH",
-      "full": "Coinbase Wrapped Staked ETH (cbETH)",
-      "mcap": 265277487.241758,
-      "pct": -16.7048
+      "name": "Trading Card Coin",
+      "symbol": "TCC",
+      "label": "TCC",
+      "full": "Trading Card Coin (TCC)",
+      "mcap": 646415.3204392168,
+      "pct": -5.5572
+    },
+    {
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "label": "CLAUDIA",
+      "full": "Claudia",
+      "mcap": 10268271.341734832,
+      "pct": 1.5122
+    },
+    {
+      "name": "Laura Sats",
+      "symbol": "LAURA",
+      "label": "LAURA",
+      "full": "Laura Sats (LAURA)",
+      "mcap": 265897.82885184634,
+      "pct": 10268.5208
     }
   ],
-  "story_image": "fomo/2026-12-06-story.jpg",
-  "post_image": "fomo/2026-12-06-post.jpg"
+  "story_image": "fomo/2026-12-07-story.jpg",
+  "post_image": "fomo/2026-12-07-post.jpg"
 }
