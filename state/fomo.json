@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 17830371.50887011,
-      "pct": 0.3857
+      "mcap": 18414138.06991448,
+      "pct": 2.4399
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 37146657.51210471,
-      "pct": -11.8645
+      "mcap": 40856573.42472027,
+      "pct": 10.3997
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 15778798.679919003,
-      "pct": -4.3228
+      "mcap": 15407960.096984304,
+      "pct": -3.742
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 69866977.3411293,
-      "pct": 6.8473
+      "mcap": 72347083.67039323,
+      "pct": 6.3296
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 15060571.076288782,
-      "pct": -4.0138
+      "mcap": 15332145.397645557,
+      "pct": 0.6349
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 16303742.51632864,
-      "pct": -16.8493
+      "mcap": 15296894.674464157,
+      "pct": -6.4949
     },
     {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 34940996740.21034,
-      "pct": 0.3332
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 80678452.91935267,
+      "pct": 1.3829
     }
   ],
   "trending": [
     {
-      "name": "Blip",
-      "symbol": "Blip",
-      "label": "Blip",
-      "full": "Blip",
-      "mcap": 408382.63627028646,
-      "pct": 178.295
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "label": "ALM",
+      "full": "Asian Lives Matter (ALM)",
+      "mcap": 2638640.241597792,
+      "pct": 4442.3353
     },
     {
-      "name": "Fistbump",
-      "symbol": "FIST",
-      "label": "FIST",
-      "full": "Fistbump (FIST)",
-      "mcap": 47258633.82167638,
-      "pct": 7.0538
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "label": "ALM",
+      "full": "Asian Lives Matter (ALM)",
+      "mcap": 473545.4660396703,
+      "pct": 14427.5789
     },
     {
-      "name": "Pois",
-      "symbol": "Pois",
-      "label": "Pois",
-      "full": "Pois",
-      "mcap": 2190507.9643973894,
-      "pct": 41.9344
+      "name": "VEIL Token",
+      "symbol": "VEIL",
+      "label": "VEIL",
+      "full": "VEIL Token (VEIL)",
+      "mcap": 214230.2780594717,
+      "pct": 45.6909
     },
     {
-      "name": "A Meme Coin",
-      "symbol": "AMC",
-      "label": "AMC",
-      "full": "A Meme Coin (AMC)",
-      "mcap": 8482539.751407087,
-      "pct": 107.5351
+      "name": "Justice for Liang Jie Cai",
+      "symbol": "LIANG",
+      "label": "LIANG",
+      "full": "Justice for Liang Jie Cai (LIANG)",
+      "mcap": 411651.417487981,
+      "pct": 328.0472
     },
     {
-      "name": "Trading Card Coin",
-      "symbol": "TCC",
-      "label": "TCC",
-      "full": "Trading Card Coin (TCC)",
-      "mcap": 646415.3204392168,
-      "pct": -5.5572
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 40578570.364471056,
+      "pct": 10.4196
+    },
+    {
+      "name": "Pino",
+      "symbol": "PINO",
+      "label": "PINO",
+      "full": "Pino",
+      "mcap": 773756.0261691303,
+      "pct": 115.5958
     },
     {
       "name": "Claudia",
       "symbol": "CLAUDIA",
       "label": "CLAUDIA",
       "full": "Claudia",
-      "mcap": 10268271.341734832,
-      "pct": 1.5122
-    },
-    {
-      "name": "Laura Sats",
-      "symbol": "LAURA",
-      "label": "LAURA",
-      "full": "Laura Sats (LAURA)",
-      "mcap": 265897.82885184634,
-      "pct": 10268.5208
+      "mcap": 11621022.07843822,
+      "pct": 14.041
     }
   ],
-  "story_image": "fomo/2026-12-07-story.jpg",
-  "post_image": "fomo/2026-12-07-post.jpg"
+  "story_image": "fomo/2026-12-08-story.jpg",
+  "post_image": "fomo/2026-12-08-post.jpg"
 }
