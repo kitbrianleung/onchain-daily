@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "most_held": [
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18414138.06991448,
-      "pct": 2.4399
+      "mcap": 19799095.920267146,
+      "pct": 3.4204
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 40856573.42472027,
-      "pct": 10.3997
+      "mcap": 46492664.472253345,
+      "pct": 9.1834
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 15407960.096984304,
-      "pct": -3.742
+      "mcap": 16384989.821142454,
+      "pct": 5.4634
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 72347083.67039323,
-      "pct": 6.3296
+      "mcap": 86050262.20624368,
+      "pct": 16.6498
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 15332145.397645557,
-      "pct": 0.6349
-    },
-    {
-      "name": "Anonymous Cat",
-      "symbol": "ZCAT",
-      "label": "ZCAT",
-      "full": "Anonymous Cat (ZCAT)",
-      "mcap": 15296894.674464157,
-      "pct": -6.4949
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 80678452.91935267,
-      "pct": 1.3829
-    }
-  ],
-  "trending": [
-    {
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "label": "ALM",
-      "full": "Asian Lives Matter (ALM)",
-      "mcap": 2638640.241597792,
-      "pct": 4442.3353
-    },
-    {
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "label": "ALM",
-      "full": "Asian Lives Matter (ALM)",
-      "mcap": 473545.4660396703,
-      "pct": 14427.5789
-    },
-    {
-      "name": "VEIL Token",
-      "symbol": "VEIL",
-      "label": "VEIL",
-      "full": "VEIL Token (VEIL)",
-      "mcap": 214230.2780594717,
-      "pct": 45.6909
-    },
-    {
-      "name": "Justice for Liang Jie Cai",
-      "symbol": "LIANG",
-      "label": "LIANG",
-      "full": "Justice for Liang Jie Cai (LIANG)",
-      "mcap": 411651.417487981,
-      "pct": 328.0472
-    },
-    {
-      "name": "STONK",
-      "symbol": "STONK",
-      "label": "STONK",
-      "full": "STONK",
-      "mcap": 40578570.364471056,
-      "pct": 10.4196
-    },
-    {
-      "name": "Pino",
-      "symbol": "PINO",
-      "label": "PINO",
-      "full": "Pino",
-      "mcap": 773756.0261691303,
-      "pct": 115.5958
+      "mcap": 17587196.61414065,
+      "pct": 13.2214
     },
     {
       "name": "Claudia",
       "symbol": "CLAUDIA",
       "label": "CLAUDIA",
       "full": "Claudia",
-      "mcap": 11621022.07843822,
-      "pct": 14.041
+      "mcap": 13581435.414192135,
+      "pct": -1.215
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 35311114461.94454,
+      "pct": 3.0581
     }
   ],
-  "story_image": "fomo/2026-12-08-story.jpg",
-  "post_image": "fomo/2026-12-08-post.jpg"
+  "trending": [
+    {
+      "name": "Memecoin",
+      "symbol": "MEMECOIN",
+      "label": "MEMECOIN",
+      "full": "Memecoin",
+      "mcap": 889256.4869832601,
+      "pct": 21760.0775
+    },
+    {
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "label": "ALM",
+      "full": "Asian Lives Matter (ALM)",
+      "mcap": 1257440.8952673334,
+      "pct": 164.8244
+    },
+    {
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "label": "ALM",
+      "full": "Asian Lives Matter (ALM)",
+      "mcap": 847518.111208665,
+      "pct": -50.408
+    },
+    {
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "label": "CLAUDIA",
+      "full": "Claudia",
+      "mcap": 13555231.07534802,
+      "pct": -1.1931
+    },
+    {
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 46490981.28367414,
+      "pct": 9.4284
+    },
+    {
+      "name": "CLAWDE",
+      "symbol": "CLAWDE",
+      "label": "CLAWDE",
+      "full": "CLAWDE",
+      "mcap": 1439490.2164993288,
+      "pct": 7474.1277
+    },
+    {
+      "name": "Avengers Doomsday",
+      "symbol": "DOOMSDAY",
+      "label": "DOOMSDAY",
+      "full": "Avengers Doomsday (DOOMSDAY)",
+      "mcap": 810807.2264171516,
+      "pct": 19.1386
+    }
+  ],
+  "story_image": "fomo/2026-12-09-story.jpg",
+  "post_image": "fomo/2026-12-09-post.jpg"
 }
