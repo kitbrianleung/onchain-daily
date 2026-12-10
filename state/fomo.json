@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "most_held": [
-    {
-      "name": "Cate",
-      "symbol": "CATE",
-      "label": "CATE",
-      "full": "Cate",
-      "mcap": 19799095.920267146,
-      "pct": 3.4204
-    },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 46492664.472253345,
-      "pct": 9.1834
+      "mcap": 45498445.83198743,
+      "pct": -0.5261
+    },
+    {
+      "name": "Cate",
+      "symbol": "CATE",
+      "label": "CATE",
+      "full": "Cate",
+      "mcap": 18410228.695560623,
+      "pct": -5.2305
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 16384989.821142454,
-      "pct": 5.4634
+      "mcap": 14199699.99616096,
+      "pct": -13.6257
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 86050262.20624368,
-      "pct": 16.6498
+      "mcap": 73163083.60335404,
+      "pct": -14.723
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 17587196.61414065,
-      "pct": 13.2214
+      "mcap": 16243281.37916559,
+      "pct": -10.7876
+    },
+    {
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "label": "ZCAT",
+      "full": "Anonymous Cat (ZCAT)",
+      "mcap": 15995624.525735702,
+      "pct": 2.5646
     },
     {
       "name": "Claudia",
       "symbol": "CLAUDIA",
       "label": "CLAUDIA",
       "full": "Claudia",
-      "mcap": 13581435.414192135,
-      "pct": -1.215
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 35311114461.94454,
-      "pct": 3.0581
+      "mcap": 12466842.226807136,
+      "pct": -12.9541
     }
   ],
   "trending": [
     {
-      "name": "Memecoin",
-      "symbol": "MEMECOIN",
-      "label": "MEMECOIN",
-      "full": "Memecoin",
-      "mcap": 889256.4869832601,
-      "pct": 21760.0775
+      "name": "Asian Lives Matter",
+      "symbol": "ALM",
+      "label": "ALM",
+      "full": "Asian Lives Matter (ALM)",
+      "mcap": 793468.1056093362,
+      "pct": -1.8116
     },
     {
       "name": "Asian Lives Matter",
       "symbol": "ALM",
       "label": "ALM",
       "full": "Asian Lives Matter (ALM)",
-      "mcap": 1257440.8952673334,
-      "pct": 164.8244
+      "mcap": 1444978.5177592414,
+      "pct": 57.8349
     },
     {
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "label": "ALM",
-      "full": "Asian Lives Matter (ALM)",
-      "mcap": 847518.111208665,
-      "pct": -50.408
+      "name": "Cate",
+      "symbol": "CATE",
+      "label": "CATE",
+      "full": "Cate",
+      "mcap": 18263781.30915387,
+      "pct": -5.2041
     },
     {
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "label": "CLAUDIA",
-      "full": "Claudia",
-      "mcap": 13555231.07534802,
-      "pct": -1.1931
+      "name": "GTA VI",
+      "symbol": "GTA6",
+      "label": "GTA6",
+      "full": "GTA VI (GTA6)",
+      "mcap": 1699233.8251879432,
+      "pct": 61.8243
     },
     {
-      "name": "STONK",
-      "symbol": "STONK",
-      "label": "STONK",
-      "full": "STONK",
-      "mcap": 46490981.28367414,
-      "pct": 9.4284
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 14219599.37599642,
+      "pct": -12.3463
     },
     {
       "name": "CLAWDE",
       "symbol": "CLAWDE",
       "label": "CLAWDE",
       "full": "CLAWDE",
-      "mcap": 1439490.2164993288,
-      "pct": 7474.1277
+      "mcap": 1558659.9466486317,
+      "pct": 17.0573
     },
     {
-      "name": "Avengers Doomsday",
-      "symbol": "DOOMSDAY",
-      "label": "DOOMSDAY",
-      "full": "Avengers Doomsday (DOOMSDAY)",
-      "mcap": 810807.2264171516,
-      "pct": 19.1386
+      "name": "Buttcoin",
+      "symbol": "Buttcoin",
+      "label": "Buttcoin",
+      "full": "Buttcoin",
+      "mcap": 4765133.588599702,
+      "pct": 3.8606
     }
   ],
-  "story_image": "fomo/2026-12-09-story.jpg",
-  "post_image": "fomo/2026-12-09-post.jpg"
+  "story_image": "fomo/2026-12-10-story.jpg",
+  "post_image": "fomo/2026-12-10-post.jpg"
 }
