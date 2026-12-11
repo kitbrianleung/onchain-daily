@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "most_held": [
-    {
-      "name": "STONK",
-      "symbol": "STONK",
-      "label": "STONK",
-      "full": "STONK",
-      "mcap": 45498445.83198743,
-      "pct": -0.5261
-    },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18410228.695560623,
-      "pct": -5.2305
+      "mcap": 18562891.277223855,
+      "pct": 2.3982
+    },
+    {
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 38191274.378315344,
+      "pct": -16.3945
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 14199699.99616096,
-      "pct": -13.6257
+      "mcap": 15241826.56203918,
+      "pct": 0.9829
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 73163083.60335404,
-      "pct": -14.723
+      "mcap": 78034534.40206039,
+      "pct": 9.2449
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 16243281.37916559,
-      "pct": -10.7876
+      "mcap": 16696184.653986564,
+      "pct": 5.0742
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 15995624.525735702,
-      "pct": 2.5646
+      "mcap": 15301827.82502996,
+      "pct": -6.5965
     },
     {
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "label": "CLAUDIA",
-      "full": "Claudia",
-      "mcap": 12466842.226807136,
-      "pct": -12.9541
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 32035756566.04031,
+      "pct": -4.6428
     }
   ],
   "trending": [
     {
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "label": "ALM",
-      "full": "Asian Lives Matter (ALM)",
-      "mcap": 793468.1056093362,
-      "pct": -1.8116
+      "name": "(Punch)",
+      "symbol": "PUNCH",
+      "label": "PUNCH",
+      "full": "(Punch) (PUNCH)",
+      "mcap": 2780913.5386245213,
+      "pct": 517.523
     },
     {
-      "name": "Asian Lives Matter",
-      "symbol": "ALM",
-      "label": "ALM",
-      "full": "Asian Lives Matter (ALM)",
-      "mcap": 1444978.5177592414,
-      "pct": 57.8349
+      "name": "Claudeligula",
+      "symbol": "CALYPSO",
+      "label": "CALYPSO",
+      "full": "Claudeligula (CALYPSO)",
+      "mcap": 1164961.4095095661,
+      "pct": 22899.9311
+    },
+    {
+      "name": "Calypso",
+      "symbol": "CALYPSO",
+      "label": "CALYPSO",
+      "full": "Calypso",
+      "mcap": 381104.40143334697,
+      "pct": 486.1332
+    },
+    {
+      "name": "TwoStrangers",
+      "symbol": "TWO",
+      "label": "TWO",
+      "full": "TwoStrangers (TWO)",
+      "mcap": 950458.7737424832,
+      "pct": -29.8028
+    },
+    {
+      "name": "Pois",
+      "symbol": "Pois",
+      "label": "Pois",
+      "full": "Pois",
+      "mcap": 571345.7370638727,
+      "pct": -33.6627
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18263781.30915387,
-      "pct": -5.2041
+      "mcap": 18503887.390390024,
+      "pct": 2.1253
     },
     {
-      "name": "GTA VI",
-      "symbol": "GTA6",
-      "label": "GTA6",
-      "full": "GTA VI (GTA6)",
-      "mcap": 1699233.8251879432,
-      "pct": 61.8243
-    },
-    {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 14219599.37599642,
-      "pct": -12.3463
-    },
-    {
-      "name": "CLAWDE",
-      "symbol": "CLAWDE",
-      "label": "CLAWDE",
-      "full": "CLAWDE",
-      "mcap": 1558659.9466486317,
-      "pct": 17.0573
-    },
-    {
-      "name": "Buttcoin",
-      "symbol": "Buttcoin",
-      "label": "Buttcoin",
-      "full": "Buttcoin",
-      "mcap": 4765133.588599702,
-      "pct": 3.8606
+      "name": "Nietzschean Penguin",
+      "symbol": "PENGUIN",
+      "label": "PENGUIN",
+      "full": "Nietzschean Penguin (PENGUIN)",
+      "mcap": 610499.4366737496,
+      "pct": 128.8923
     }
   ],
-  "story_image": "fomo/2026-12-10-story.jpg",
-  "post_image": "fomo/2026-12-10-post.jpg"
+  "story_image": "fomo/2026-12-11-story.jpg",
+  "post_image": "fomo/2026-12-11-post.jpg"
 }
