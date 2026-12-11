@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://coinfomania.com/jumper-sale-launches-75m-fdv/",
-  "https://thedefiant.io/news/security/metamask-staking-exits-lido-validators-after-infrastructure-compromise",
-  "https://coinfomania.com/solana-defi-tvl-surges-6-5b-drift-hack-recovery/",
-  "https://coinfomania.com/two-whales-exchange-4-26m-wbtc-aave/",
-  "https://thedefiant.io/news/defi/uniswap-labs-ousd-rewards-hook-liquidity-providers",
   "https://www.theblock.co/news/ecosystems/2026-10-01-near-intents-halts-services-after-3-8-million-exploit-promises-full-compensation-417404",
   "https://www.theblock.co/news/ecosystems/2026-09-30-dogeos-launches-public-testnet-dogecoin-zk-rollup-evm-417307",
   "https://thedefiant.io/news/defi/world-liberty-launches-wlfi-staking-plans-1-25m-usd1-pool",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
   "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
   "https://cryptobriefing.com/uniswap-protocol-volume-milestone/",
-  "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade"
+  "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+  "https://bsc.news/post/aero-centrifuge-liquidity-migration-despxa-pool",
+  "https://kriptofoni.com/",
+  "https://bsc.news/post/near-intents-fees-72-7m-near-protocol-44b-volume",
+  "https://bsc.news/post/stellar-xlm-dex-volume-27-9-million-sdex-55",
+  "https://thedefiant.io/news/defi/osero-foundry-fund-credit-sky-usds"
  ]
 }
