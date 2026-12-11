@@ -1,35 +1,35 @@
 {
-  "date": "07 DEC 2026",
+  "date": "11 DEC 2026",
   "items": [
     {
-      "headline": "$DORY Exploit Hits Arbitrum, $2.31M Drained",
-      "summary": "Blockaid estimates the attacker pulled $DORY from about 2,250 wallets and minted another 1 million tokens via Dory's rewards distributor.",
-      "url": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
-      "token": "$DORY"
+      "headline": "$AERO Scores Centrifuge Liquidity Migration, deSPXA Pool Live",
+      "summary": "$AERO is getting a liquidity boost as Centrifuge migrates funds over, with the new deSPXA pool already at $1.07M. A fresh DeFi use case for the Base DEX token.",
+      "url": "https://bsc.news/post/aero-centrifuge-liquidity-migration-despxa-pool",
+      "token": "$AERO"
     },
     {
-      "headline": "$STRK Jumps 67% as Majors Slide",
-      "summary": "$STRK traded 19% above its Dec. 3 high on Binance, extending a sharp rebound while the broader market slid.",
-      "url": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
-      "token": "$STRK"
+      "headline": "83% of $CVX Supply Locked Up by Long-Term Holders",
+      "summary": "On-chain data shows 83% of $CVX is held by long-term holders, signaling strong conviction and thin sell-side supply for the Convex Finance token.",
+      "url": "https://kriptofoni.com/",
+      "token": "$CVX"
     },
     {
-      "headline": "$ALGO Rally Hits 71% in a Week as Market Sinks",
-      "summary": "$ALGO rose 39% in 24 hours on Coinbase and stretched its weekly gain to 71%, bucking the market-wide selloff.",
-      "url": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
-      "token": "$ALGO"
+      "headline": "$NEAR Intents Fees Hit $72.7M as Volume Tops $44B",
+      "summary": "$NEAR Protocol's Intents product has generated $72.7M in fees with total volume surpassing $44B, marking one of the fastest-growing DeFi use cases this cycle.",
+      "url": "https://bsc.news/post/near-intents-fees-72-7m-near-protocol-44b-volume",
+      "token": "$NEAR"
     },
     {
-      "headline": "$UNI Clears $20B in Weekly Protocol Volume",
-      "summary": "Uniswap reported more than $20B in weekly protocol trading volume, a fresh DEX activity milestone for $UNI.",
-      "url": "https://cryptobriefing.com/uniswap-protocol-volume-milestone/",
-      "token": "$UNI"
+      "headline": "$XLM DEX Volume Surges to $27.9M in a Week",
+      "summary": "Stellar's on-chain DEX volume hit $27.9M over the past week, with the native SDEX capturing 55% of trades. A sudden activity spike for $XLM's ecosystem.",
+      "url": "https://bsc.news/post/stellar-xlm-dex-volume-27-9-million-sdex-55",
+      "token": "$XLM"
     },
     {
-      "headline": "$TAO Post-Quantum Wallets Go Live Before Upgrade",
-      "summary": "$TAO holders can opt into three signing schemes for native transactions ahead of Bittensor's network-wide migration.",
-      "url": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
-      "token": "$TAO"
+      "headline": "Osero Foundry Launches Credit Funding With $USDS",
+      "summary": "Osero has opened Foundry, a new venue to fund real-world credit using Sky's $USDS stablecoin — a fresh DeFi credit use case built on the Sky ecosystem.",
+      "url": "https://thedefiant.io/news/defi/osero-foundry-fund-credit-sky-usds",
+      "token": "$USDS"
     }
   ]
 }
