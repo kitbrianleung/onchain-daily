@@ -2,34 +2,34 @@
   "date": "11 DEC 2026",
   "items": [
     {
-      "headline": "$AERO Scores Centrifuge Liquidity Migration, deSPXA Pool Live",
-      "summary": "$AERO is getting a liquidity boost as Centrifuge migrates funds over, with the new deSPXA pool already at $1.07M. A fresh DeFi use case for the Base DEX token.",
-      "url": "https://bsc.news/post/aero-centrifuge-liquidity-migration-despxa-pool",
-      "token": "$AERO"
+      "headline": "$ASTER Slaps 1% Daily Fee on ALP Holders",
+      "summary": "$ASTER stopped minting its ALP liquidity token and will charge a 1% daily fee on remaining holdings. Holders can still redeem, but waiting gets expensive.",
+      "url": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
+      "token": "$ASTER"
     },
     {
-      "headline": "83% of $CVX Supply Locked Up by Long-Term Holders",
-      "summary": "On-chain data shows 83% of $CVX is held by long-term holders, signaling strong conviction and thin sell-side supply for the Convex Finance token.",
-      "url": "https://kriptofoni.com/",
-      "token": "$CVX"
+      "headline": "$TAO Sets Dec 17 Post-Quantum Key Switch",
+      "summary": "$TAO node operators must upgrade to v501 by Dec 17 for Bittensor's post-quantum key switch. Holders don't need to migrate wallets.",
+      "url": "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
+      "token": "$TAO"
     },
     {
-      "headline": "$NEAR Intents Fees Hit $72.7M as Volume Tops $44B",
-      "summary": "$NEAR Protocol's Intents product has generated $72.7M in fees with total volume surpassing $44B, marking one of the fastest-growing DeFi use cases this cycle.",
-      "url": "https://bsc.news/post/near-intents-fees-72-7m-near-protocol-44b-volume",
-      "token": "$NEAR"
+      "headline": "$ZEC Tests Quantum-Resistant Signatures in NU8",
+      "summary": "$ZEC's NU8 upgrade is live on testnet with opt-in quantum-resistant protection for transparent coins. No mainnet activation height is set yet.",
+      "url": "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
+      "token": "$ZEC"
     },
     {
-      "headline": "$XLM DEX Volume Surges to $27.9M in a Week",
-      "summary": "Stellar's on-chain DEX volume hit $27.9M over the past week, with the native SDEX capturing 55% of trades. A sudden activity spike for $XLM's ecosystem.",
-      "url": "https://bsc.news/post/stellar-xlm-dex-volume-27-9-million-sdex-55",
-      "token": "$XLM"
+      "headline": "$JUP Lend to Offer Loans on Tokenized Shares",
+      "summary": "$JUP's lending arm plans a restricted market letting eligible holders borrow against tokenized Bullish shares without selling. A fresh DeFi use case on Solana.",
+      "url": "https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares",
+      "token": "$JUP"
     },
     {
-      "headline": "Osero Foundry Launches Credit Funding With $USDS",
-      "summary": "Osero has opened Foundry, a new venue to fund real-world credit using Sky's $USDS stablecoin — a fresh DeFi credit use case built on the Sky ecosystem.",
-      "url": "https://thedefiant.io/news/defi/osero-foundry-fund-credit-sky-usds",
-      "token": "$USDS"
+      "headline": "$RUNE Proposal Lets Nodes Screen Wallets",
+      "summary": "$RUNE's THORChain may add an opt-in wallet-screening filter for nodes. Nodes skipping reports could lose rewards if validators agree without them.",
+      "url": "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets",
+      "token": "$RUNE"
     }
   ]
 }
