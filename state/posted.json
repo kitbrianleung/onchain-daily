@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://www.theblock.co/news/ecosystems/2026-10-01-near-intents-halts-services-after-3-8-million-exploit-promises-full-compensation-417404",
-  "https://www.theblock.co/news/ecosystems/2026-09-30-dogeos-launches-public-testnet-dogecoin-zk-rollup-evm-417307",
-  "https://thedefiant.io/news/defi/world-liberty-launches-wlfi-staking-plans-1-25m-usd1-pool",
-  "https://thedefiant.io/news/defi/drift-opens-dfx-claims-with-recovery-pool-covering-about-1-of-losses",
-  "https://thedefiant.io/news/defi/marinade-says-council-blocked-dao-takeover-attempt",
   "https://thecoinrise.com/stacks-price-surges-as-muneeb-ali-retakes-ceo-role-at-stacks-labs/",
   "https://blockchainreporter.net/dogeos-opens-public-testnet-for-ethereum-style-apps-on-dogecoin/",
   "https://thedefiant.io/news/hacks/shevchenko-gives-near-intents-attacker-48-hours",
@@ -599,6 +594,11 @@
   "https://kriptofoni.com/",
   "https://bsc.news/post/near-intents-fees-72-7m-near-protocol-44b-volume",
   "https://bsc.news/post/stellar-xlm-dex-volume-27-9-million-sdex-55",
-  "https://thedefiant.io/news/defi/osero-foundry-fund-credit-sky-usds"
+  "https://thedefiant.io/news/defi/osero-foundry-fund-credit-sky-usds",
+  "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
+  "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
+  "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
+  "https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares",
+  "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets"
  ]
 }
