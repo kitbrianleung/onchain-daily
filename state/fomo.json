@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 45846592.10382371,
-      "pct": 19.3354
+      "mcap": 45100596.66162084,
+      "pct": 0.7654
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18153086.995979883,
-      "pct": -2.2213
+      "mcap": 18353508.191936452,
+      "pct": 1.5792
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 16284563.317411648,
-      "pct": 5.5512
+      "mcap": 15023275.325697934,
+      "pct": -8.7471
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 99584239.6101173,
-      "pct": 29.1386
+      "mcap": 98436607.35365373,
+      "pct": -0.2742
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 19057816.77829948,
-      "pct": 14.9974
+      "mcap": 22506329.767382666,
+      "pct": 18.9218
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 16021044.13832428,
-      "pct": 5.2638
+      "mcap": 14873218.849636253,
+      "pct": -4.0844
     },
     {
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "label": "CLAUDIA",
-      "full": "Claudia",
-      "mcap": 11582881.419897364,
-      "pct": 14.7494
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 32854461137.37349,
+      "pct": 0.6828
     }
   ],
   "trending": [
+    {
+      "name": "OrdiLink",
+      "symbol": "ORDILINK",
+      "label": "ORDILINK",
+      "full": "OrdiLink",
+      "mcap": 513932.5688967525,
+      "pct": 5056.1517
+    },
     {
       "name": "Heartbeat",
       "symbol": "BEAT",
       "label": "BEAT",
       "full": "Heartbeat (BEAT)",
-      "mcap": 1629552.225929285,
-      "pct": 63132.0567
+      "mcap": 562430.7796767352,
+      "pct": -63.3785
     },
     {
       "name": "",
       "symbol": "Punch",
       "label": "Punch",
       "full": " (Punch)",
-      "mcap": 2299557.601066579,
-      "pct": -31.4054
+      "mcap": 325133.4331277937,
+      "pct": 843.4961
     },
     {
-      "name": "Wow",
-      "symbol": "Wow",
-      "label": "Wow",
-      "full": "Wow",
-      "mcap": 343045.5151644102,
-      "pct": 8318.9035
+      "name": "",
+      "symbol": "Punch",
+      "label": "Punch",
+      "full": " (Punch)",
+      "mcap": 3393941.91022831,
+      "pct": 35.2192
     },
     {
       "name": "Claudeligula",
       "symbol": "CALYPSO",
       "label": "CALYPSO",
       "full": "Claudeligula (CALYPSO)",
-      "mcap": 1535267.877510807,
-      "pct": 44129.7813
+      "mcap": 704339.5180439062,
+      "pct": -56.3528
     },
     {
-      "name": "foryou",
-      "symbol": "",
-      "label": "foryou",
-      "full": "foryou",
-      "mcap": 542463.2820853463,
-      "pct": 14617.5744
-    },
-    {
-      "name": "TwoStrangers",
-      "symbol": "TWO",
-      "label": "TWO",
-      "full": "TwoStrangers (TWO)",
-      "mcap": 1088875.937687909,
-      "pct": -2.6139
+      "name": "REPPO",
+      "symbol": "REPPO",
+      "label": "REPPO",
+      "full": "REPPO",
+      "mcap": 8614154.820412127,
+      "pct": 23.0316
     },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 45780586.61425325,
-      "pct": 20.6315
+      "mcap": 45145420.77026631,
+      "pct": 0.71
     }
   ],
-  "story_image": "fomo/2026-12-12-story.jpg",
-  "post_image": "fomo/2026-12-12-post.jpg"
+  "story_image": "fomo/2026-12-13-story.jpg",
+  "post_image": "fomo/2026-12-13-post.jpg"
 }
