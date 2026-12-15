@@ -1,35 +1,35 @@
 {
-  "date": "11 DEC 2026",
+  "date": "16 DEC 2026",
   "items": [
     {
-      "headline": "$ASTER Slaps 1% Daily Fee on ALP Holders",
-      "summary": "$ASTER stopped minting its ALP liquidity token and will charge a 1% daily fee on remaining holdings. Holders can still redeem, but waiting gets expensive.",
-      "url": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
-      "token": "$ASTER"
+      "headline": "$ZAMA Brings Confidential Tokens to BNB Chain",
+      "summary": "Zama launched its confidentiality protocol on BNB Smart Chain testnet, expanding beyond Ethereum ahead of a planned 2027 mainnet. Privacy tokens could be the next big DeFi narrative.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+      "token": "$ZAMA"
     },
     {
-      "headline": "$TAO Sets Dec 17 Post-Quantum Key Switch",
-      "summary": "$TAO node operators must upgrade to v501 by Dec 17 for Bittensor's post-quantum key switch. Holders don't need to migrate wallets.",
-      "url": "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
-      "token": "$TAO"
+      "headline": "$FLIP Sets Payout Order for $12.6M Hack Recovery",
+      "summary": "Chainflip's recovery fund expects about $8.5M in claims from its vault hack, prioritizing users with interrupted swaps over passive LPs. A key test for $FLIP holder confidence.",
+      "url": "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
+      "token": "$FLIP"
     },
     {
-      "headline": "$ZEC Tests Quantum-Resistant Signatures in NU8",
-      "summary": "$ZEC's NU8 upgrade is live on testnet with opt-in quantum-resistant protection for transparent coins. No mainnet activation height is set yet.",
-      "url": "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
-      "token": "$ZEC"
+      "headline": "$SPK Ether Debt Rebounds 62% in Just 10 Days",
+      "summary": "SparkLend's ether-denominated debt surged 62% in 10 days, with Lido's staking rate already topping its borrow rate. Leveraged staking demand is heating back up for $SPK.",
+      "url": "https://thedefiant.io/news/defi/sparklend-ether-debt-rebounds-62-in-10-days",
+      "token": "$SPK"
     },
     {
-      "headline": "$JUP Lend to Offer Loans on Tokenized Shares",
-      "summary": "$JUP's lending arm plans a restricted market letting eligible holders borrow against tokenized Bullish shares without selling. A fresh DeFi use case on Solana.",
-      "url": "https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares",
-      "token": "$JUP"
+      "headline": "$ZK Hits Sub-Second Ethereum Proof Times",
+      "summary": "ZKsync says its Earthbender prover hit a 0.75-second median on one GPU across 7,200 mainnet blocks. Faster proofs could be a major catalyst for the $ZK ecosystem.",
+      "url": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+      "token": "$ZK"
     },
     {
-      "headline": "$RUNE Proposal Lets Nodes Screen Wallets",
-      "summary": "$RUNE's THORChain may add an opt-in wallet-screening filter for nodes. Nodes skipping reports could lose rewards if validators agree without them.",
-      "url": "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets",
-      "token": "$RUNE"
+      "headline": "$CAP Unveils Fixed-Rate Lending Revamp for January",
+      "summary": "Cap detailed a January upgrade that queues withdrawals when liquidity runs short and makes USDC the sole mint/redeem asset for cUSD. Fixed-rate DeFi keeps evolving.",
+      "url": "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
+      "token": "$CAP"
     }
   ]
 }
