@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thecoinrise.com/stacks-price-surges-as-muneeb-ali-retakes-ceo-role-at-stacks-labs/",
-  "https://blockchainreporter.net/dogeos-opens-public-testnet-for-ethereum-style-apps-on-dogecoin/",
-  "https://thedefiant.io/news/hacks/shevchenko-gives-near-intents-attacker-48-hours",
-  "https://coinfomania.com/morpho-2-3b-valuation-steakhousefi/",
-  "https://coinfomania.com/pendle-rwa-stack-1b-tvl/",
   "https://thedefiant.io/news/blockchains/blast-to-shut-down-layer-2-citing-unsustainable-costs",
   "https://thedefiant.io/news/defi/kinetiq-ends-kpoints-with-paid-claim-as-kntq-drops-23",
   "https://www.theblock.co/news/ecosystems/2026-10-02-drift-opens-exploit-recovery-claims-initial-payouts-just-over-1-user-losses-417581",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
   "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
   "https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares",
-  "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets"
+  "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets",
+  "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+  "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
+  "https://thedefiant.io/news/defi/sparklend-ether-debt-rebounds-62-in-10-days",
+  "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+  "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january"
  ]
 }
