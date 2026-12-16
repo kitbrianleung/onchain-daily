@@ -14,16 +14,16 @@
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 42414548.479803614,
-      "pct": 0.5421
+      "mcap": 38368029.5588977,
+      "pct": -12.7457
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 15941179.419744024,
-      "pct": -2.4994
+      "mcap": 15947352.509958364,
+      "pct": -4.7838
     },
     {
       "name": "skill.md",
@@ -38,82 +38,82 @@
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 92885308.20135629,
-      "pct": 2.6512
+      "mcap": 93765338.66462488,
+      "pct": -4.6641
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 12864584.844168896,
-      "pct": -3.8697
+      "mcap": 12450178.969968522,
+      "pct": -15.136
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 19144079.958766457,
-      "pct": -3.8334
+      "mcap": 20287478.54262329,
+      "pct": 1.1376
     }
   ],
   "trending": [
     {
-      "name": "DeadManRolln",
-      "symbol": "DMR",
-      "label": "DMR",
-      "full": "DeadManRolln (DMR)",
-      "mcap": 1028427.87642721,
-      "pct": 74039.7839
-    },
-    {
-      "name": "looksmax.org",
-      "symbol": "LOOKSMAX",
-      "label": "LOOKSMAX",
-      "full": "looksmax.org (LOOKSMAX)",
-      "mcap": 628125.0321983041,
-      "pct": 138.0002
-    },
-    {
-      "name": "TwoStrangers",
-      "symbol": "TWO",
-      "label": "TWO",
-      "full": "TwoStrangers (TWO)",
-      "mcap": 4407731.084487207,
-      "pct": 48.0595
-    },
-    {
-      "name": "nova popstar",
-      "symbol": "NOVA",
-      "label": "NOVA",
-      "full": "nova popstar (NOVA)",
-      "mcap": 415435.7799229505,
-      "pct": 96.3377
+      "name": "AgenC",
+      "symbol": "AGENC",
+      "label": "AGENC",
+      "full": "AgenC",
+      "mcap": 4083598.0448557036,
+      "pct": 116.7585
     },
     {
       "name": "Brok",
       "symbol": "BROK",
       "label": "BROK",
       "full": "Brok",
-      "mcap": 2223185.343609693,
-      "pct": 210.6174
+      "mcap": 1217387.0959427075,
+      "pct": 10435.1459
     },
     {
-      "name": "lastcountry",
-      "symbol": "LAST",
-      "label": "LAST",
-      "full": "lastcountry (LAST)",
-      "mcap": 316006.2940590731,
-      "pct": 447.5578
+      "name": "Achi",
+      "symbol": "Achi",
+      "label": "Achi",
+      "full": "Achi",
+      "mcap": 284522.26920903404,
+      "pct": 15619.6921
     },
     {
-      "name": "Claudeligula",
-      "symbol": "CALYPSO",
-      "label": "CALYPSO",
-      "full": "Claudeligula (CALYPSO)",
-      "mcap": 364710.2406263976,
-      "pct": -39.9969
+      "name": "Brok",
+      "symbol": "BROK",
+      "label": "BROK",
+      "full": "Brok",
+      "mcap": 512715.91836734954,
+      "pct": -73.7025
+    },
+    {
+      "name": "DeadManRolln",
+      "symbol": "DMR",
+      "label": "DMR",
+      "full": "DeadManRolln (DMR)",
+      "mcap": 398069.6853878145,
+      "pct": 25016.5199
+    },
+    {
+      "name": "TwoStrangers",
+      "symbol": "TWO",
+      "label": "TWO",
+      "full": "TwoStrangers (TWO)",
+      "mcap": 3043969.579960872,
+      "pct": -37.2737
+    },
+    {
+      "name": "DEGO",
+      "symbol": "DEGO",
+      "label": "DEGO",
+      "full": "DEGO",
+      "mcap": 1843951.470409504,
+      "pct": 337.5971
     }
   ],
   "story_image": "fomo/2026-12-16-story.jpg",
