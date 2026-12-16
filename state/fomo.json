@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "most_held": [
+    {
+      "name": "Value of everything is subjective",
+      "symbol": "SUBJECTIVE",
+      "label": "SUBJECTIVE",
+      "full": "Value of everything is subjective (SUBJE",
+      "mcap": 0,
+      "pct": 0
+    },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 42836242.913638346,
-      "pct": -8.3256
+      "mcap": 42414548.479803614,
+      "pct": 0.5421
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16751067.51861409,
-      "pct": -7.1522
+      "mcap": 15941179.419744024,
+      "pct": -2.4994
+    },
+    {
+      "name": "skill.md",
+      "symbol": "SKILL",
+      "label": "SKILL",
+      "full": "skill.md (SKILL)",
+      "mcap": 0,
+      "pct": 0
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 93700044.45811774,
-      "pct": -6.7539
+      "mcap": 92885308.20135629,
+      "pct": 2.6512
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 13189540.497335674,
-      "pct": -7.8758
+      "mcap": 12864584.844168896,
+      "pct": -3.8697
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 20378642.37024804,
-      "pct": -9.1244
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 32124578864.572624,
-      "pct": -2.493
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 78096171.63426673,
-      "pct": -1.0062
+      "mcap": 19144079.958766457,
+      "pct": -3.8334
     }
   ],
   "trending": [
+    {
+      "name": "DeadManRolln",
+      "symbol": "DMR",
+      "label": "DMR",
+      "full": "DeadManRolln (DMR)",
+      "mcap": 1028427.87642721,
+      "pct": 74039.7839
+    },
+    {
+      "name": "looksmax.org",
+      "symbol": "LOOKSMAX",
+      "label": "LOOKSMAX",
+      "full": "looksmax.org (LOOKSMAX)",
+      "mcap": 628125.0321983041,
+      "pct": 138.0002
+    },
     {
       "name": "TwoStrangers",
       "symbol": "TWO",
       "label": "TWO",
       "full": "TwoStrangers (TWO)",
-      "mcap": 3032440.313263653,
-      "pct": 64.3352
+      "mcap": 4407731.084487207,
+      "pct": 48.0595
     },
     {
-      "name": "weights.sol",
-      "symbol": "WEIGHTS",
-      "label": "WEIGHTS",
-      "full": "weights.sol (WEIGHTS)",
-      "mcap": 322373.67450357,
-      "pct": 13814.1268
+      "name": "nova popstar",
+      "symbol": "NOVA",
+      "label": "NOVA",
+      "full": "nova popstar (NOVA)",
+      "mcap": 415435.7799229505,
+      "pct": 96.3377
     },
     {
-      "name": "",
-      "symbol": "Punch",
-      "label": "Punch",
-      "full": " (Punch)",
-      "mcap": 1764522.977817082,
-      "pct": -28.9327
+      "name": "Brok",
+      "symbol": "BROK",
+      "label": "BROK",
+      "full": "Brok",
+      "mcap": 2223185.343609693,
+      "pct": 210.6174
     },
     {
-      "name": "Etchy",
-      "symbol": "ETCHY",
-      "label": "ETCHY",
-      "full": "Etchy",
-      "mcap": 6364880.786352711,
-      "pct": 17.8823
+      "name": "lastcountry",
+      "symbol": "LAST",
+      "label": "LAST",
+      "full": "lastcountry (LAST)",
+      "mcap": 316006.2940590731,
+      "pct": 447.5578
     },
     {
-      "name": "Heartbeat",
-      "symbol": "BEAT",
-      "label": "BEAT",
-      "full": "Heartbeat (BEAT)",
-      "mcap": 289984.8712002876,
-      "pct": 6.5885
-    },
-    {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 13190307.72069041,
-      "pct": -6.4202
-    },
-    {
-      "name": "Skynet",
-      "symbol": "SKYNET",
-      "label": "SKYNET",
-      "full": "Skynet",
-      "mcap": 381062.2047649376,
-      "pct": 188.4092
+      "name": "Claudeligula",
+      "symbol": "CALYPSO",
+      "label": "CALYPSO",
+      "full": "Claudeligula (CALYPSO)",
+      "mcap": 364710.2406263976,
+      "pct": -39.9969
     }
   ],
-  "story_image": "fomo/2026-12-14-story.jpg",
-  "post_image": "fomo/2026-12-14-post.jpg"
+  "story_image": "fomo/2026-12-16-story.jpg",
+  "post_image": "fomo/2026-12-16-post.jpg"
 }
