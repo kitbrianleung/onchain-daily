@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/blockchains/blast-to-shut-down-layer-2-citing-unsustainable-costs",
-  "https://thedefiant.io/news/defi/kinetiq-ends-kpoints-with-paid-claim-as-kntq-drops-23",
-  "https://www.theblock.co/news/ecosystems/2026-10-02-drift-opens-exploit-recovery-claims-initial-payouts-just-over-1-user-losses-417581",
-  "https://thedefiant.io/news/defi/centrifuge-confirms-three-tokenized-funds-are-live-on-arc",
-  "https://thedefiant.io/news/hacks/near-intents-gm-says-3-8-million-in-hack-funds-returned-in-full",
   "https://thedefiant.io/news/security/arbitrum-pauses-new-stylus-activations-in-emergency-security-action",
   "https://www.theblock.co/news/business/2026-10-02-blast-ethereum-layer-2-shutting-down-417583",
   "https://thedefiant.io/news/defi/smbc-nikko-and-nethermind-plan-compliance-hooks-for-uniswap-pools",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
   "https://thedefiant.io/news/defi/sparklend-ether-debt-rebounds-62-in-10-days",
   "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
-  "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january"
+  "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
+  "https://decrypt.co/",
+  "https://iota-news.com/",
+  "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
  ]
 }
