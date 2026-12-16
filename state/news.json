@@ -1,35 +1,35 @@
 {
-  "date": "16 DEC 2026",
+  "date": "17 DEC 2026",
   "items": [
     {
-      "headline": "$UNI Approves v4 Fee Overhaul Across Eight Chains",
-      "summary": "Uniswap governance greenlit a sweeping $UNI v4 fee structure revamp spanning eight blockchains, a major DeFi catalyst for the DEX giant.",
-      "url": "https://thedefiant.io/news/defi/uniswap-approves-v4-fee-overhaul-across-eight-chains",
-      "token": "$UNI"
+      "headline": "$INIT Hit Again: $3.5M Exploit, Third Hack in 2 Months",
+      "summary": "Initia suffered a $3.5 million exploit, its third attack since late October, bringing total losses to roughly $6.8 million. Pressure is mounting on the $INIT ecosystem.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "token": "$INIT"
     },
     {
-      "headline": "$DYDX Insurance Fund Faces $2M Arcus Withdrawal Bid",
-      "summary": "Arcus is seeking $2M from the $DYDX trader insurance fund, nearly a quarter of its balance, while a separate 3M USDC treasury vote runs in parallel.",
-      "url": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
-      "token": "$DYDX"
+      "headline": "$INK Token Coming: Q1 2027 Launch With Public Sale",
+      "summary": "The Ink Foundation confirmed a 1 billion token supply for its upcoming $INK launch and named Kraken parent Payward as its first partner. A public sale is planned ahead of the Q1 2027 debut.",
+      "url": "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
+      "token": "$INK"
     },
     {
-      "headline": "$RAY Fees Crash 32% in Just One Week",
-      "summary": "Solana DEX Raydium saw fee revenue plunge 32% over the past week, a sharp cooldown for $RAY after its memecoin-driven volume boom.",
-      "url": "https://bsc.news/post/raydium-ray-fees-crash-32-percent",
-      "token": "$RAY"
+      "headline": "$HYPE Sets All-Time Record Against Bitcoin",
+      "summary": "Hyperliquid's $HYPE just hit a record high versus BTC and lost only 11.3% in dollar terms over four weeks while bitcoin fell 31.8%. Clear relative strength in a brutal market.",
+      "url": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+      "token": "$HYPE"
     },
     {
-      "headline": "$CRV Taps Chainlink for New Block Oracle Setup",
-      "summary": "Curve Finance integrated Chainlink into its Block Oracle alongside LayerZero, using a 2-of-3 setup with the Curve Emergency DAO to settle disputes. Big infra move for $CRV.",
-      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-      "token": "$CRV"
+      "headline": "$POL Recovered: Polygon Fork Rescues 70.5M Tokens",
+      "summary": "Polygon's Salvador fork installed code at five blocked addresses, and two transactions moved nearly 70.5 million $POL to Polymarket and Binance recovery wallets.",
+      "url": "https://thedefiant.io/news/blockchains/polygon-fork-helps-recover-nearly-70-5-million-pol",
+      "token": "$POL"
     },
     {
-      "headline": "$SPK Loans Jump 62% as wstETH Yields Beat Rates",
-      "summary": "ETH loans on SparkLend surged 62.5% to 426,100 ETH as wstETH yields topped borrow rates, fueling leveraged staking demand on $SPK.",
-      "url": "https://cryptobriefing.com/sparklend-eth-loans-surge/",
-      "token": "$SPK"
+      "headline": "$MORPHO Vaults Now Fund Fixed-Rate Midnight Loans",
+      "summary": "Morpho vaults can now quote fixed-rate loans on Midnight across markets without locking capital per offer. Funds only move when a Blue-funded offer fills, a new DeFi lending use case for $MORPHO.",
+      "url": "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans",
+      "token": "$MORPHO"
     }
   ]
 }
