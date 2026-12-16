@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/tokens/hyperliquid-s-usdc-yield-program-gets-14-6-million-for-hype-buybacks",
-  "https://coinfomania.com/frax-finance-brings-brazilian-rates-onchain/",
-  "https://coinfomania.com/starknet-waives-bridge-fees-100-btc/",
-  "https://crypto.news/smbc-nikko-plans-japan-defi-gateway-with-uniswap/",
-  "https://thedefiant.io/news/defi/kinetiq-ends-kpoints-kntq-drops",
   "https://www.theblock.co/post/drift-opens-exploit-recovery-claims-initial-payouts",
   "https://coinedition.com/",
   "https://thedefiant.io/news/sophon-shuts-down-zksync-chain-rebuilds-consumer-app-studio-base",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
   "https://bsc.news/post/raydium-ray-fees-crash-32-percent",
   "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-  "https://cryptobriefing.com/sparklend-eth-loans-surge/"
+  "https://cryptobriefing.com/sparklend-eth-loans-surge/",
+  "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+  "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
+  "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+  "https://thedefiant.io/news/blockchains/polygon-fork-helps-recover-nearly-70-5-million-pol",
+  "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans"
  ]
 }
