@@ -2,34 +2,34 @@
   "date": "16 DEC 2026",
   "items": [
     {
-      "headline": "$ZAMA Brings Confidential Tokens to BNB Chain",
-      "summary": "Zama launched its confidentiality protocol on BNB Smart Chain testnet, expanding beyond Ethereum ahead of a planned 2027 mainnet. Privacy tokens could be the next big DeFi narrative.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-      "token": "$ZAMA"
+      "headline": "$ZEC Maps Out Quantum-Resistant Upgrade Path",
+      "summary": "Zcash developers are outlining how $ZEC will migrate to quantum-resistant cryptography, extending the privacy coin's post-quantum push.",
+      "url": "https://decrypt.co/",
+      "token": "$ZEC"
     },
     {
-      "headline": "$FLIP Sets Payout Order for $12.6M Hack Recovery",
-      "summary": "Chainflip's recovery fund expects about $8.5M in claims from its vault hack, prioritizing users with interrupted swaps over passive LPs. A key test for $FLIP holder confidence.",
-      "url": "https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery",
-      "token": "$FLIP"
+      "headline": "$IOTA Unveils 2027 Plan for Onchain Trade Finance",
+      "summary": "$IOTA presented its 2027 roadmap to bring trade finance workflows onchain, targeting real-world settlement use cases.",
+      "url": "https://iota-news.com/",
+      "token": "$IOTA"
     },
     {
-      "headline": "$SPK Ether Debt Rebounds 62% in Just 10 Days",
-      "summary": "SparkLend's ether-denominated debt surged 62% in 10 days, with Lido's staking rate already topping its borrow rate. Leveraged staking demand is heating back up for $SPK.",
-      "url": "https://thedefiant.io/news/defi/sparklend-ether-debt-rebounds-62-in-10-days",
-      "token": "$SPK"
+      "headline": "$TORN Dev Roman Storm Faces Jan. 8 Acquittal Ruling",
+      "summary": "A US court set Jan. 8 for an oral ruling on Tornado Cash developer Roman Storm's acquittal motion, a key case for $TORN and DeFi privacy.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+      "token": "$TORN"
     },
     {
-      "headline": "$ZK Hits Sub-Second Ethereum Proof Times",
-      "summary": "ZKsync says its Earthbender prover hit a 0.75-second median on one GPU across 7,200 mainnet blocks. Faster proofs could be a major catalyst for the $ZK ecosystem.",
-      "url": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
-      "token": "$ZK"
+      "headline": "$WLFI Bank Charter Draws Senate Scrutiny",
+      "summary": "US senators are stepping up scrutiny of World Liberty Financial's bank charter bid as $WLFI faces fresh political headwinds.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+      "token": "$WLFI"
     },
     {
-      "headline": "$CAP Unveils Fixed-Rate Lending Revamp for January",
-      "summary": "Cap detailed a January upgrade that queues withdrawals when liquidity runs short and makes USDC the sole mint/redeem asset for cUSD. Fixed-rate DeFi keeps evolving.",
-      "url": "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
-      "token": "$CAP"
+      "headline": "Kalshi Pays $150K to Settle Michigan Contempt Motion",
+      "summary": "Kalshi agreed to pay $150,000 to resolve a contempt motion in Michigan, though its sports betting lawsuit with the state continues.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+      "token": "Kalshi"
     }
   ]
 }
