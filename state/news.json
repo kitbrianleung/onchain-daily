@@ -2,34 +2,34 @@
   "date": "16 DEC 2026",
   "items": [
     {
-      "headline": "$ZEC Maps Out Quantum-Resistant Upgrade Path",
-      "summary": "Zcash developers are outlining how $ZEC will migrate to quantum-resistant cryptography, extending the privacy coin's post-quantum push.",
-      "url": "https://decrypt.co/",
-      "token": "$ZEC"
+      "headline": "$UNI Approves v4 Fee Overhaul Across Eight Chains",
+      "summary": "Uniswap governance greenlit a sweeping $UNI v4 fee structure revamp spanning eight blockchains, a major DeFi catalyst for the DEX giant.",
+      "url": "https://thedefiant.io/news/defi/uniswap-approves-v4-fee-overhaul-across-eight-chains",
+      "token": "$UNI"
     },
     {
-      "headline": "$IOTA Unveils 2027 Plan for Onchain Trade Finance",
-      "summary": "$IOTA presented its 2027 roadmap to bring trade finance workflows onchain, targeting real-world settlement use cases.",
-      "url": "https://iota-news.com/",
-      "token": "$IOTA"
+      "headline": "$DYDX Insurance Fund Faces $2M Arcus Withdrawal Bid",
+      "summary": "Arcus is seeking $2M from the $DYDX trader insurance fund, nearly a quarter of its balance, while a separate 3M USDC treasury vote runs in parallel.",
+      "url": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+      "token": "$DYDX"
     },
     {
-      "headline": "$TORN Dev Roman Storm Faces Jan. 8 Acquittal Ruling",
-      "summary": "A US court set Jan. 8 for an oral ruling on Tornado Cash developer Roman Storm's acquittal motion, a key case for $TORN and DeFi privacy.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-      "token": "$TORN"
+      "headline": "$RAY Fees Crash 32% in Just One Week",
+      "summary": "Solana DEX Raydium saw fee revenue plunge 32% over the past week, a sharp cooldown for $RAY after its memecoin-driven volume boom.",
+      "url": "https://bsc.news/post/raydium-ray-fees-crash-32-percent",
+      "token": "$RAY"
     },
     {
-      "headline": "$WLFI Bank Charter Draws Senate Scrutiny",
-      "summary": "US senators are stepping up scrutiny of World Liberty Financial's bank charter bid as $WLFI faces fresh political headwinds.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "token": "$WLFI"
+      "headline": "$CRV Taps Chainlink for New Block Oracle Setup",
+      "summary": "Curve Finance integrated Chainlink into its Block Oracle alongside LayerZero, using a 2-of-3 setup with the Curve Emergency DAO to settle disputes. Big infra move for $CRV.",
+      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+      "token": "$CRV"
     },
     {
-      "headline": "Kalshi Pays $150K to Settle Michigan Contempt Motion",
-      "summary": "Kalshi agreed to pay $150,000 to resolve a contempt motion in Michigan, though its sports betting lawsuit with the state continues.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-      "token": "Kalshi"
+      "headline": "$SPK Loans Jump 62% as wstETH Yields Beat Rates",
+      "summary": "ETH loans on SparkLend surged 62.5% to 426,100 ETH as wstETH yields topped borrow rates, fueling leveraged staking demand on $SPK.",
+      "url": "https://cryptobriefing.com/sparklend-eth-loans-surge/",
+      "token": "$SPK"
     }
   ]
 }
