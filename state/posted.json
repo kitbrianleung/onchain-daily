@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/security/arbitrum-pauses-new-stylus-activations-in-emergency-security-action",
-  "https://www.theblock.co/news/business/2026-10-02-blast-ethereum-layer-2-shutting-down-417583",
-  "https://thedefiant.io/news/defi/smbc-nikko-and-nethermind-plan-compliance-hooks-for-uniswap-pools",
-  "https://thedefiant.io/news/defi/onchain-perps-close-execution-gap-with-centralized-exchanges",
-  "https://www.theblock.co/news/defi/2026-10-01-ethereum-foundation-launches-zkapi-417504",
   "https://thedefiant.io/news/tokens/hyperliquid-s-usdc-yield-program-gets-14-6-million-for-hype-buybacks",
   "https://coinfomania.com/frax-finance-brings-brazilian-rates-onchain/",
   "https://coinfomania.com/starknet-waives-bridge-fees-100-btc/",
@@ -599,6 +594,11 @@
   "https://iota-news.com/",
   "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
   "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
+  "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+  "https://thedefiant.io/news/defi/uniswap-approves-v4-fee-overhaul-across-eight-chains",
+  "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+  "https://bsc.news/post/raydium-ray-fees-crash-32-percent",
+  "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+  "https://cryptobriefing.com/sparklend-eth-loans-surge/"
  ]
 }
