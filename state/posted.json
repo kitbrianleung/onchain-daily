@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://www.theblock.co/post/drift-opens-exploit-recovery-claims-initial-payouts",
-  "https://coinedition.com/",
-  "https://thedefiant.io/news/sophon-shuts-down-zksync-chain-rebuilds-consumer-app-studio-base",
-  "https://thedefiant.io/news/canton-network-tops-blockchain-fee-rankings-60m-30-days",
-  "https://thedefiant.io/news/circle-adds-native-usdc-eurc-cctp-support-plasma",
   "https://thedefiant.io/news/infrastructure/ethereum-foundation-introduces-zkapi-for-private-api-payments",
   "https://thedefiant.io/news/blockchains/solana-native-payments-rail-subscriptions-allowances",
   "https://thedefiant.io/news/blockchains/tokenized-stock-holder-count-4-3-million-bnb-chain",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
   "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
   "https://thedefiant.io/news/blockchains/polygon-fork-helps-recover-nearly-70-5-million-pol",
-  "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans"
+  "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans",
+  "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
+  "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
+  "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+  "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill"
  ]
 }
