@@ -1,35 +1,35 @@
 {
-  "date": "17 DEC 2026",
+  "date": "18 DEC 2026",
   "items": [
     {
-      "headline": "$ZEC Activates Opt-In Quantum Protection With NU8",
-      "summary": "$ZEC's NU8 upgrade enables Bonsai payments with opt-in quantum protection. Sapling is closed to new deposits, but withdrawals remain open.",
-      "url": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
+      "headline": "$EIGEN to End Token Inflation, Burn 60M Tokens",
+      "summary": "Eigen Labs plans to end $EIGEN issuance by Feb. 1 and burn nearly 60 million tokens as it pivots from crypto operations toward AI.",
+      "url": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
+      "token": "$EIGEN"
+    },
+    {
+      "headline": "$ZEC Activates Quantum-Resistant Addresses in NU8",
+      "summary": "$ZEC holders can now move coins to new quantum-resistant Bonsai addresses after the NU8 upgrade, with shielded protection still in development.",
+      "url": "https://thedefiant.io/news/blockchains/zcash-adds-quantum-resistant-addresses-in-nu8-upgrade",
       "token": "$ZEC"
     },
     {
-      "headline": "$ZRO Sets Dec. 18 Fork in Zero's Post-Quantum Plan",
-      "summary": "LayerZero's four-upgrade plan targets Feb. 5 for end-to-end quantum resistance for $ZRO's Zero chain. The first fork, Gingerbread, lands Dec. 18.",
-      "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-      "token": "$ZRO"
+      "headline": "$AVAX Unveils Quill for Quantum-Safe Multisigs",
+      "summary": "Avalanche's Quill brings post-quantum signatures to existing smart contract wallets, making $AVAX multisigs quantum-resistant without migration.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+      "token": "$AVAX"
     },
     {
-      "headline": "$EURCV Tapped by Société Générale for Treasury",
-      "summary": "SocGen is using its euro stablecoin $EURCV for internal treasury transfers, with onchain records showing 500M $EURCV minted into one wallet.",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
-      "token": "$EURCV"
+      "headline": "$XLM: MoneyGram Signs Transfer With Quantum Key",
+      "summary": "MoneyGram authorized a $1 $XLM transfer using an ML-DSA-87 post-quantum key held in an iPhone Secure Enclave via Crossmint.",
+      "url": "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
+      "token": "$XLM"
     },
     {
-      "headline": "$BTC Quantum-Exposed Supply Falls by 919K Coins",
-      "summary": "Holders are moving $BTC out of quantum-vulnerable addresses, cutting exposed supply by 919,000 coins per CryptoQuant, as AI claims of breaking Bitcoin's crypto are deemed impractical.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-      "token": "$BTC"
-    },
-    {
-      "headline": "Brazil Senate Passes Bill Shielding $BTC Holders",
-      "summary": "Brazil's Senate approved a bill keeping customers' cash and crypto, including $BTC, out of an exchange's bankruptcy estate. It now heads to the president.",
-      "url": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
-      "token": "$BTC"
+      "headline": "$LINEA Targets February to Replace BN254 Proofs",
+      "summary": "$LINEA plans to swap out the vulnerable BN254 curve in its final proof system by February, saying users need take no action.",
+      "url": "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof",
+      "token": "$LINEA"
     }
   ]
 }
