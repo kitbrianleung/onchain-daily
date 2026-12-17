@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "most_held": [
     {
       "name": "Value of everything is subjective",
@@ -14,16 +14,16 @@
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 38368029.5588977,
-      "pct": -12.7457
+      "mcap": 43651587.689186685,
+      "pct": 10.2976
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 15947352.509958364,
-      "pct": -4.7838
+      "mcap": 17352014.88207416,
+      "pct": 3.9008
     },
     {
       "name": "skill.md",
@@ -34,88 +34,88 @@
       "pct": 0
     },
     {
+      "name": "Artificial Inu",
+      "symbol": "AI",
+      "label": "AI",
+      "full": "Artificial Inu (AI)",
+      "mcap": 26739816.05749347,
+      "pct": 32.5565
+    },
+    {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 93765338.66462488,
-      "pct": -4.6641
+      "mcap": 91147982.73015556,
+      "pct": -5.3407
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 12450178.969968522,
-      "pct": -15.136
-    },
-    {
-      "name": "Artificial Inu",
-      "symbol": "AI",
-      "label": "AI",
-      "full": "Artificial Inu (AI)",
-      "mcap": 20287478.54262329,
-      "pct": 1.1376
+      "mcap": 11595351.844424004,
+      "pct": -9.9579
     }
   ],
   "trending": [
+    {
+      "name": "TEH EPIK DUCK",
+      "symbol": "EPIK",
+      "label": "EPIK",
+      "full": "TEH EPIK DUCK (EPIK)",
+      "mcap": 2719566.8670725888,
+      "pct": 32.0883
+    },
+    {
+      "name": "Souvenir Toy Drive",
+      "symbol": "TOYS",
+      "label": "TOYS",
+      "full": "Souvenir Toy Drive (TOYS)",
+      "mcap": 277295.084458223,
+      "pct": 4369.3872
+    },
+    {
+      "name": "Pino",
+      "symbol": "PINO",
+      "label": "PINO",
+      "full": "Pino",
+      "mcap": 3274124.438166282,
+      "pct": 101.5824
+    },
     {
       "name": "AgenC",
       "symbol": "AGENC",
       "label": "AGENC",
       "full": "AgenC",
-      "mcap": 4083598.0448557036,
-      "pct": 116.7585
+      "mcap": 2503409.168272925,
+      "pct": -5.2687
     },
     {
-      "name": "Brok",
-      "symbol": "BROK",
-      "label": "BROK",
-      "full": "Brok",
-      "mcap": 1217387.0959427075,
-      "pct": 10435.1459
-    },
-    {
-      "name": "Achi",
-      "symbol": "Achi",
-      "label": "Achi",
-      "full": "Achi",
-      "mcap": 284522.26920903404,
-      "pct": 15619.6921
-    },
-    {
-      "name": "Brok",
-      "symbol": "BROK",
-      "label": "BROK",
-      "full": "Brok",
-      "mcap": 512715.91836734954,
-      "pct": -73.7025
-    },
-    {
-      "name": "DeadManRolln",
-      "symbol": "DMR",
-      "label": "DMR",
-      "full": "DeadManRolln (DMR)",
-      "mcap": 398069.6853878145,
-      "pct": 25016.5199
+      "name": "Collector Crypt",
+      "symbol": "CARDS",
+      "label": "CARDS",
+      "full": "Collector Crypt (CARDS)",
+      "mcap": 38825243.189617455,
+      "pct": 10.3732
     },
     {
       "name": "TwoStrangers",
       "symbol": "TWO",
       "label": "TWO",
       "full": "TwoStrangers (TWO)",
-      "mcap": 3043969.579960872,
-      "pct": -37.2737
+      "mcap": 2616127.437420593,
+      "pct": -32.5268
     },
     {
-      "name": "DEGO",
-      "symbol": "DEGO",
-      "label": "DEGO",
-      "full": "DEGO",
-      "mcap": 1843951.470409504,
-      "pct": 337.5971
+      "name": "Brok",
+      "symbol": "BROK",
+      "label": "BROK",
+      "full": "Brok",
+      "mcap": 881920.8123108151,
+      "pct": 6251.2896
     }
   ],
-  "story_image": "fomo/2026-12-16-story.jpg",
-  "post_image": "fomo/2026-12-16-post.jpg"
+  "story_image": "fomo/2026-12-17-story.jpg",
+  "post_image": "fomo/2026-12-17-post.jpg"
 }
