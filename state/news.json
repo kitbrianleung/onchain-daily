@@ -2,34 +2,34 @@
   "date": "17 DEC 2026",
   "items": [
     {
-      "headline": "$INIT Hit Again: $3.5M Exploit, Third Hack in 2 Months",
-      "summary": "Initia suffered a $3.5 million exploit, its third attack since late October, bringing total losses to roughly $6.8 million. Pressure is mounting on the $INIT ecosystem.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-      "token": "$INIT"
+      "headline": "$ZEC Activates Opt-In Quantum Protection With NU8",
+      "summary": "$ZEC's NU8 upgrade enables Bonsai payments with opt-in quantum protection. Sapling is closed to new deposits, but withdrawals remain open.",
+      "url": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
+      "token": "$ZEC"
     },
     {
-      "headline": "$INK Token Coming: Q1 2027 Launch With Public Sale",
-      "summary": "The Ink Foundation confirmed a 1 billion token supply for its upcoming $INK launch and named Kraken parent Payward as its first partner. A public sale is planned ahead of the Q1 2027 debut.",
-      "url": "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
-      "token": "$INK"
+      "headline": "$ZRO Sets Dec. 18 Fork in Zero's Post-Quantum Plan",
+      "summary": "LayerZero's four-upgrade plan targets Feb. 5 for end-to-end quantum resistance for $ZRO's Zero chain. The first fork, Gingerbread, lands Dec. 18.",
+      "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
+      "token": "$ZRO"
     },
     {
-      "headline": "$HYPE Sets All-Time Record Against Bitcoin",
-      "summary": "Hyperliquid's $HYPE just hit a record high versus BTC and lost only 11.3% in dollar terms over four weeks while bitcoin fell 31.8%. Clear relative strength in a brutal market.",
-      "url": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
-      "token": "$HYPE"
+      "headline": "$EURCV Tapped by Société Générale for Treasury",
+      "summary": "SocGen is using its euro stablecoin $EURCV for internal treasury transfers, with onchain records showing 500M $EURCV minted into one wallet.",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+      "token": "$EURCV"
     },
     {
-      "headline": "$POL Recovered: Polygon Fork Rescues 70.5M Tokens",
-      "summary": "Polygon's Salvador fork installed code at five blocked addresses, and two transactions moved nearly 70.5 million $POL to Polymarket and Binance recovery wallets.",
-      "url": "https://thedefiant.io/news/blockchains/polygon-fork-helps-recover-nearly-70-5-million-pol",
-      "token": "$POL"
+      "headline": "$BTC Quantum-Exposed Supply Falls by 919K Coins",
+      "summary": "Holders are moving $BTC out of quantum-vulnerable addresses, cutting exposed supply by 919,000 coins per CryptoQuant, as AI claims of breaking Bitcoin's crypto are deemed impractical.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "token": "$BTC"
     },
     {
-      "headline": "$MORPHO Vaults Now Fund Fixed-Rate Midnight Loans",
-      "summary": "Morpho vaults can now quote fixed-rate loans on Midnight across markets without locking capital per offer. Funds only move when a Blue-funded offer fills, a new DeFi lending use case for $MORPHO.",
-      "url": "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans",
-      "token": "$MORPHO"
+      "headline": "Brazil Senate Passes Bill Shielding $BTC Holders",
+      "summary": "Brazil's Senate approved a bill keeping customers' cash and crypto, including $BTC, out of an exchange's bankruptcy estate. It now heads to the president.",
+      "url": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
+      "token": "$BTC"
     }
   ]
 }
