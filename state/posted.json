@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/infrastructure/ethereum-foundation-introduces-zkapi-for-private-api-payments",
-  "https://thedefiant.io/news/blockchains/solana-native-payments-rail-subscriptions-allowances",
-  "https://thedefiant.io/news/blockchains/tokenized-stock-holder-count-4-3-million-bnb-chain",
-  "https://thedefiant.io/news/regulation/kalshi-and-coinbase-win-partial-illinois-ruling-on-sports-contracts",
-  "https://thedefiant.io/news/blockchains/toss-won-stablecoin-pilot-op-stack",
   "https://en.bitcoinsistemi.com/",
   "https://thedefiant.io/news/blockchains/bitwise-solana-etf-first-cross-1-billion",
   "https://thedefiant.io/news/blockchains/ethereum-draft-compliance-controls-confidential-rwa-tokens",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
   "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
   "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-  "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill"
+  "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
+  "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
+  "https://thedefiant.io/news/blockchains/zcash-adds-quantum-resistant-addresses-in-nu8-upgrade",
+  "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+  "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
+  "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof"
  ]
 }
