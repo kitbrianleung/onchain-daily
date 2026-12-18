@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://en.bitcoinsistemi.com/",
-  "https://thedefiant.io/news/blockchains/bitwise-solana-etf-first-cross-1-billion",
-  "https://thedefiant.io/news/blockchains/ethereum-draft-compliance-controls-confidential-rwa-tokens",
-  "https://en.cryptonomist.ch",
-  "https://thedefiant.io/news/blockchains/canton-network-tops-fee-rankings-60m-30-days",
   "https://www.theblock.co/news/business/2026-10-05-umia-raises-6-1-million-at-18-million-fdv-to-help-crypto-projects-launch-tokens-417717",
   "https://thedefiant.io/news/defi/flying-tulip-s-nft-options-market-tops-5-million-in-volume-cronje-says",
   "https://thedefiant.io/news/hacks/base-vault-drained-of-about-6-million-in-aave-deposit-tokens",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/zcash-adds-quantum-resistant-addresses-in-nu8-upgrade",
   "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
   "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
-  "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof"
+  "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof",
+  "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+  "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+  "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+  "https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record",
+  "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february"
  ]
 }
