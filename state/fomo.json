@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "most_held": [
-    {
-      "name": "Value of everything is subjective",
-      "symbol": "SUBJECTIVE",
-      "label": "SUBJECTIVE",
-      "full": "Value of everything is subjective (SUBJE",
-      "mcap": 0,
-      "pct": 0
-    },
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 43651587.689186685,
-      "pct": 10.2976
+      "mcap": 44261513.3094827,
+      "pct": 1.8154
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 17352014.88207416,
-      "pct": 3.9008
-    },
-    {
-      "name": "skill.md",
-      "symbol": "SKILL",
-      "label": "SKILL",
-      "full": "skill.md (SKILL)",
-      "mcap": 0,
-      "pct": 0
+      "mcap": 15941505.904737107,
+      "pct": -7.6726
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 26739816.05749347,
-      "pct": 32.5565
+      "mcap": 25429908.695660267,
+      "pct": -3.5982
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 91147982.73015556,
-      "pct": -5.3407
+      "mcap": 91359601.25623654,
+      "pct": 1.7554
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 11595351.844424004,
-      "pct": -9.9579
+      "mcap": 11502820.252811251,
+      "pct": 0.6679
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 91929129.06784692,
+      "pct": 7.981
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 31275303449.382397,
+      "pct": -3.8175
     }
   ],
   "trending": [
     {
-      "name": "TEH EPIK DUCK",
-      "symbol": "EPIK",
-      "label": "EPIK",
-      "full": "TEH EPIK DUCK (EPIK)",
-      "mcap": 2719566.8670725888,
-      "pct": 32.0883
+      "name": "Sakura",
+      "symbol": "SAKURA",
+      "label": "SAKURA",
+      "full": "Sakura",
+      "mcap": 779337.2432608643,
+      "pct": 381.324
     },
     {
-      "name": "Souvenir Toy Drive",
-      "symbol": "TOYS",
-      "label": "TOYS",
-      "full": "Souvenir Toy Drive (TOYS)",
-      "mcap": 277295.084458223,
-      "pct": 4369.3872
+      "name": "The Golden Bull",
+      "symbol": "Cedric",
+      "label": "Cedric",
+      "full": "The Golden Bull (Cedric)",
+      "mcap": 272270.81867712695,
+      "pct": 20.0508
     },
     {
-      "name": "Pino",
-      "symbol": "PINO",
-      "label": "PINO",
-      "full": "Pino",
-      "mcap": 3274124.438166282,
-      "pct": 101.5824
-    },
-    {
-      "name": "AgenC",
-      "symbol": "AGENC",
-      "label": "AGENC",
-      "full": "AgenC",
-      "mcap": 2503409.168272925,
-      "pct": -5.2687
-    },
-    {
-      "name": "Collector Crypt",
-      "symbol": "CARDS",
-      "label": "CARDS",
-      "full": "Collector Crypt (CARDS)",
-      "mcap": 38825243.189617455,
-      "pct": 10.3732
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "label": "CLAUDIA",
+      "full": "Claudia",
+      "mcap": 11355219.69438664,
+      "pct": 13.1958
     },
     {
       "name": "TwoStrangers",
       "symbol": "TWO",
       "label": "TWO",
       "full": "TwoStrangers (TWO)",
-      "mcap": 2616127.437420593,
-      "pct": -32.5268
+      "mcap": 2015873.025917939,
+      "pct": -24.2748
     },
     {
-      "name": "Brok",
-      "symbol": "BROK",
-      "label": "BROK",
-      "full": "Brok",
-      "mcap": 881920.8123108151,
-      "pct": 6251.2896
+      "name": "Pino",
+      "symbol": "PINO",
+      "label": "PINO",
+      "full": "Pino",
+      "mcap": 2630649.435742167,
+      "pct": -20.9342
+    },
+    {
+      "name": "",
+      "symbol": "",
+      "label": "?",
+      "full": "?",
+      "mcap": 1087904.691933722,
+      "pct": 412.2848
+    },
+    {
+      "name": "HODL",
+      "symbol": "HODL",
+      "label": "HODL",
+      "full": "HODL",
+      "mcap": 4193009.181426808,
+      "pct": 0.671
     }
   ],
-  "story_image": "fomo/2026-12-17-story.jpg",
-  "post_image": "fomo/2026-12-17-post.jpg"
+  "story_image": "fomo/2026-12-18-story.jpg",
+  "post_image": "fomo/2026-12-18-post.jpg"
 }
