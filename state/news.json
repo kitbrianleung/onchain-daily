@@ -1,35 +1,35 @@
 {
-  "date": "18 DEC 2026",
+  "date": "19 DEC 2026",
   "items": [
     {
-      "headline": "$EIGEN to End Inflation, Burn 60M Tokens in AI Pivot",
-      "summary": "Eigen Labs targets Feb. 1 to end $EIGEN token inflation and plans to burn nearly 60 million tokens as it scales back crypto ops to focus on AI.",
-      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-      "token": "$EIGEN"
+      "headline": "$MON Jumps 34% in a Week Ahead of Token Unlock",
+      "summary": "$MON outpaced Bitcoin, Ether and Solana with a 34% weekly gain, though it still trades below the low set when its first insider lockup ended in November.",
+      "url": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
+      "token": "$MON"
     },
     {
-      "headline": "$ONDO Perps Taps Chainlink for 16 US Stock Perps",
-      "summary": "$ONDO Perps is using Chainlink Data Streams to price 16 perpetual markets on US stocks and ETFs like Apple and Tesla with 24/5 coverage.",
-      "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "token": "$ONDO"
+      "headline": "$TLOS EVM Recovery Begins, Transactions Paused",
+      "summary": "The Telos Foundation absorbed the full ~23M $TLOS loss after the exploit. Read-only access is back, but the bridge remains closed.",
+      "url": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
+      "token": "$TLOS"
     },
     {
-      "headline": "$ZEC Ships Quantum-Resistant Transparent Addresses",
-      "summary": "$ZEC (Zcash) has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-      "token": "$ZEC"
+      "headline": "$LAT Bridge Paused After Security Incident",
+      "summary": "PlatON halted its cross-chain bridge and asked $LAT holders to stop moving or trading the token until further notice. Losses remain unconfirmed.",
+      "url": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
+      "token": "$LAT"
     },
     {
-      "headline": "Liquidations Push $AAVE to Record Monthly Revenue",
-      "summary": "$AAVE hit $17.56M in revenue so far this month, with about four-fifths tied to liquidations during the market selloff.",
-      "url": "https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record",
-      "token": "$AAVE"
+      "headline": "$DAG Ditches Hypergraph, Migrates to Base",
+      "summary": "Constellation will shut down its Hypergraph network in January and move $DAG to Base. Holders can bridge now or claim balances for a year afterward.",
+      "url": "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
+      "token": "$DAG"
     },
     {
-      "headline": "$SOL Post-Quantum Finality Target Slips to February",
-      "summary": "$SOL (Solana) moved its post-quantum finality target to February, with native transaction signatures eyed for Feb. 2027 and validator voting signatures by end of 2027.",
-      "url": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
-      "token": "$SOL"
+      "headline": "$HDX Clears Bad Debt From Dec. 3 Exploit",
+      "summary": "Hydration says depositors took no loss from the $2.23M exploit on the Polkadot DeFi chain, with bad debt now fully cleared per its post-mortem.",
+      "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
+      "token": "$HDX"
     }
   ]
 }
