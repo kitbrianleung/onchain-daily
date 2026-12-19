@@ -1,35 +1,35 @@
 {
-  "date": "19 DEC 2026",
+  "date": "20 DEC 2026",
   "items": [
     {
-      "headline": "$GALA Dumps 23% After 3.5B Tokens Minted",
-      "summary": "$GALA fell up to 23% on OKX after 3.5 billion tokens were suddenly minted, with Kraken warning deposits may be delayed amid suspicious bridge activity.",
-      "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
-      "token": "$GALA"
+      "headline": "Panoptic Halts V2 Options After $404K Exploit",
+      "summary": "Panoptic paused its V2 options markets after funds were drained; SlowMist pegs losses near $404,500 and 231.1 $ETH was sent to Tornado Cash.",
+      "url": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+      "token": "$ETH"
     },
     {
-      "headline": "$TAO Validators Go Post-Quantum, Emergency Switch Ready",
-      "summary": "Bittensor moved validators to post-quantum signatures and can restrict legacy-signature transfers within five minutes of a governance vote. Big security milestone for $TAO.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-      "token": "$TAO"
+      "headline": "Anthropic Perp Cap Hits $1.25B on Hyperliquid",
+      "summary": "Trade.xyz raised its Anthropic perpetual cap to $1.25B; the contract now ranks fourth on Hyperliquid with ~$804M open interest, behind only BTC, ETH and $HYPE.",
+      "url": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+      "token": "$HYPE"
     },
     {
-      "headline": "$ZRO Fee Switch Vote Planned Without Quorum",
-      "summary": "LayerZero will push a fee switch vote on Zero after a March 31 upgrade, even though all four previous $ZRO governance votes failed to reach quorum.",
-      "url": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
-      "token": "$ZRO"
+      "headline": "Standard Chartered Stays Bullish on $ARB",
+      "summary": "Standard Chartered's Geoffrey Kendrick kept his bullish $ARB outlook despite the crypto selloff, even after cutting his bitcoin forecasts.",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+      "token": "$ARB"
     },
     {
-      "headline": "$MON Bridge to Hyperliquid Shutting Down",
-      "summary": "Unit is closing the $MON bridge between Monad and Hyperliquid. Deposits stop Dec. 22 and holders must withdraw before the Jan. 29 cutoff.",
-      "url": "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid",
-      "token": "$MON"
+      "headline": "3Jane Turns to Auctions as Re Fixes $USD3",
+      "summary": "3Jane will let $USD3 holders bid for cash at a discount while Re works to restore instant reUSD withdrawals as reinsurance capital frees up.",
+      "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+      "token": "$USD3"
     },
     {
-      "headline": "$ENA's $1B Spiko Fund Could Cap Withdrawals",
-      "summary": "Ethena can deploy up to $1B of USDe into Spiko's tokenized fund in 2027, but stress tests show $ENA's protocol could need 21 business days to exit if withdrawals are capped.",
-      "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
-      "token": "$ENA"
+      "headline": "Kalshi Launches Tribal Prediction-Market Group",
+      "summary": "Kalshi and five Native American tribes formed a prediction-markets consortium as tribal nations remain split on how the sector should be regulated.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+      "token": "Kalshi"
     }
   ]
 }
