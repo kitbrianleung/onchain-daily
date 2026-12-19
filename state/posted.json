@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://www.theblock.co/post/373421/injective-ceo-eric-chen-us-inj-etfs",
-  "https://thedefiant.io/news/defi/aave-activates-llamarisk-agents-pendle-collateral-plasma",
-  "https://cryptopolitan.com/compound-votes-on-treasury-delays-and-veto-powers/",
-  "https://coinfomania.com/solana-leading-defi-venue-tokenized-stocks/",
-  "https://cryptoslate.com/aave-hikes-gho-borrow-rates-to-rescue-depleted-stablecoin-pools/",
   "https://www.theblock.co/news/markets/2026-10-06-winklevoss-files-spot-zcash-etf-wink-417826",
   "https://thedefiant.io/news/defi/ether-fi-announces-dollar-stablecoin-powered-by-ethena",
   "https://www.theblock.co/news/business/2026-10-06-polymarket-rolls-out-v2-upgrade-with-single-erc-1155-positions-contract-pusd-collateral-417804",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
   "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
   "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
-  "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit"
+  "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
+  "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+  "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+  "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
+  "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid",
+  "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals"
  ]
 }
