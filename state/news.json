@@ -2,34 +2,34 @@
   "date": "19 DEC 2026",
   "items": [
     {
-      "headline": "$MON Jumps 34% in a Week Ahead of Token Unlock",
-      "summary": "$MON outpaced Bitcoin, Ether and Solana with a 34% weekly gain, though it still trades below the low set when its first insider lockup ended in November.",
-      "url": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
+      "headline": "$GALA Dumps 23% After 3.5B Tokens Minted",
+      "summary": "$GALA fell up to 23% on OKX after 3.5 billion tokens were suddenly minted, with Kraken warning deposits may be delayed amid suspicious bridge activity.",
+      "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+      "token": "$GALA"
+    },
+    {
+      "headline": "$TAO Validators Go Post-Quantum, Emergency Switch Ready",
+      "summary": "Bittensor moved validators to post-quantum signatures and can restrict legacy-signature transfers within five minutes of a governance vote. Big security milestone for $TAO.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+      "token": "$TAO"
+    },
+    {
+      "headline": "$ZRO Fee Switch Vote Planned Without Quorum",
+      "summary": "LayerZero will push a fee switch vote on Zero after a March 31 upgrade, even though all four previous $ZRO governance votes failed to reach quorum.",
+      "url": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
+      "token": "$ZRO"
+    },
+    {
+      "headline": "$MON Bridge to Hyperliquid Shutting Down",
+      "summary": "Unit is closing the $MON bridge between Monad and Hyperliquid. Deposits stop Dec. 22 and holders must withdraw before the Jan. 29 cutoff.",
+      "url": "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid",
       "token": "$MON"
     },
     {
-      "headline": "$TLOS EVM Recovery Begins, Transactions Paused",
-      "summary": "The Telos Foundation absorbed the full ~23M $TLOS loss after the exploit. Read-only access is back, but the bridge remains closed.",
-      "url": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
-      "token": "$TLOS"
-    },
-    {
-      "headline": "$LAT Bridge Paused After Security Incident",
-      "summary": "PlatON halted its cross-chain bridge and asked $LAT holders to stop moving or trading the token until further notice. Losses remain unconfirmed.",
-      "url": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
-      "token": "$LAT"
-    },
-    {
-      "headline": "$DAG Ditches Hypergraph, Migrates to Base",
-      "summary": "Constellation will shut down its Hypergraph network in January and move $DAG to Base. Holders can bridge now or claim balances for a year afterward.",
-      "url": "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
-      "token": "$DAG"
-    },
-    {
-      "headline": "$HDX Clears Bad Debt From Dec. 3 Exploit",
-      "summary": "Hydration says depositors took no loss from the $2.23M exploit on the Polkadot DeFi chain, with bad debt now fully cleared per its post-mortem.",
-      "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
-      "token": "$HDX"
+      "headline": "$ENA's $1B Spiko Fund Could Cap Withdrawals",
+      "summary": "Ethena can deploy up to $1B of USDe into Spiko's tokenized fund in 2027, but stress tests show $ENA's protocol could need 21 business days to exit if withdrawals are capped.",
+      "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
+      "token": "$ENA"
     }
   ]
 }
