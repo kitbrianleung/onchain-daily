@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 44261513.3094827,
-      "pct": 1.8154
+      "mcap": 50121552.24814465,
+      "pct": 12.9997
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 15941505.904737107,
-      "pct": -7.6726
+      "mcap": 18452197.68817727,
+      "pct": 12.6392
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 25429908.695660267,
-      "pct": -3.5982
+      "mcap": 35264917.86974701,
+      "pct": 35.9567
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 91359601.25623654,
-      "pct": 1.7554
+      "mcap": 102610167.62573591,
+      "pct": 11.7505
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 11502820.252811251,
-      "pct": 0.6679
+      "mcap": 13646912.9665381,
+      "pct": 12.1998
     },
     {
       "name": "Useless Coin",
       "symbol": "USELESS",
       "label": "USELESS",
       "full": "Useless Coin (USELESS)",
-      "mcap": 91929129.06784692,
-      "pct": 7.981
+      "mcap": 99660617.1058392,
+      "pct": 8.8673
     },
     {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 31275303449.382397,
-      "pct": -3.8175
+      "name": "MarsCoin",
+      "symbol": "MARSCOIN",
+      "label": "MARSCOIN",
+      "full": "MarsCoin",
+      "mcap": 42579542.13350385,
+      "pct": 16.6998
     }
   ],
   "trending": [
+    {
+      "name": "steve coin",
+      "symbol": "STEVE",
+      "label": "STEVE",
+      "full": "steve coin (STEVE)",
+      "mcap": 326113.4243916437,
+      "pct": 566.8225
+    },
+    {
+      "name": "Cate",
+      "symbol": "CATE",
+      "label": "CATE",
+      "full": "Cate",
+      "mcap": 18449227.087681245,
+      "pct": 12.5095
+    },
+    {
+      "name": "three.ws",
+      "symbol": "THREE",
+      "label": "THREE",
+      "full": "three.ws (THREE)",
+      "mcap": 712180.414973478,
+      "pct": 104.8261
+    },
+    {
+      "name": "AgenC",
+      "symbol": "AGENC",
+      "label": "AGENC",
+      "full": "AgenC",
+      "mcap": 2649168.7318713386,
+      "pct": 35.7251
+    },
+    {
+      "name": "The Black Bull",
+      "symbol": "ANSEM",
+      "label": "ANSEM",
+      "full": "The Black Bull (ANSEM)",
+      "mcap": 18647482.93885358,
+      "pct": 16.3449
+    },
     {
       "name": "Sakura",
       "symbol": "SAKURA",
       "label": "SAKURA",
       "full": "Sakura",
-      "mcap": 779337.2432608643,
-      "pct": 381.324
+      "mcap": 494149.1009174757,
+      "pct": -40.941
     },
     {
-      "name": "The Golden Bull",
-      "symbol": "Cedric",
-      "label": "Cedric",
-      "full": "The Golden Bull (Cedric)",
-      "mcap": 272270.81867712695,
-      "pct": 20.0508
-    },
-    {
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "label": "CLAUDIA",
-      "full": "Claudia",
-      "mcap": 11355219.69438664,
-      "pct": 13.1958
-    },
-    {
-      "name": "TwoStrangers",
-      "symbol": "TWO",
-      "label": "TWO",
-      "full": "TwoStrangers (TWO)",
-      "mcap": 2015873.025917939,
-      "pct": -24.2748
-    },
-    {
-      "name": "Pino",
-      "symbol": "PINO",
-      "label": "PINO",
-      "full": "Pino",
-      "mcap": 2630649.435742167,
-      "pct": -20.9342
-    },
-    {
-      "name": "",
-      "symbol": "",
-      "label": "?",
-      "full": "?",
-      "mcap": 1087904.691933722,
-      "pct": 412.2848
-    },
-    {
-      "name": "HODL",
-      "symbol": "HODL",
-      "label": "HODL",
-      "full": "HODL",
-      "mcap": 4193009.181426808,
-      "pct": 0.671
+      "name": "Female Draco Malfoy",
+      "symbol": "Malfoid",
+      "label": "Malfoid",
+      "full": "Female Draco Malfoy (Malfoid)",
+      "mcap": 345932.5615556348,
+      "pct": 118.6211
     }
   ],
-  "story_image": "fomo/2026-12-18-story.jpg",
-  "post_image": "fomo/2026-12-18-post.jpg"
+  "story_image": "fomo/2026-12-19-story.jpg",
+  "post_image": "fomo/2026-12-19-post.jpg"
 }
