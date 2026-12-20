@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 50121552.24814465,
-      "pct": 12.9997
-    },
-    {
-      "name": "Cate",
-      "symbol": "CATE",
-      "label": "CATE",
-      "full": "Cate",
-      "mcap": 18452197.68817727,
-      "pct": 12.6392
+      "mcap": 45447723.132346265,
+      "pct": -9.0052
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 35264917.86974701,
-      "pct": 35.9567
-    },
-    {
-      "name": "Pons",
-      "symbol": "PONS",
-      "label": "PONS",
-      "full": "Pons",
-      "mcap": 102610167.62573591,
-      "pct": 11.7505
-    },
-    {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 13646912.9665381,
-      "pct": 12.1998
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 99660617.1058392,
-      "pct": 8.8673
-    },
-    {
-      "name": "MarsCoin",
-      "symbol": "MARSCOIN",
-      "label": "MARSCOIN",
-      "full": "MarsCoin",
-      "mcap": 42579542.13350385,
-      "pct": 16.6998
-    }
-  ],
-  "trending": [
-    {
-      "name": "steve coin",
-      "symbol": "STEVE",
-      "label": "STEVE",
-      "full": "steve coin (STEVE)",
-      "mcap": 326113.4243916437,
-      "pct": 566.8225
+      "mcap": 39742234.38096972,
+      "pct": 11.9862
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 18449227.087681245,
-      "pct": 12.5095
+      "mcap": 17813587.564631607,
+      "pct": -3.3999
     },
     {
-      "name": "three.ws",
-      "symbol": "THREE",
-      "label": "THREE",
-      "full": "three.ws (THREE)",
-      "mcap": 712180.414973478,
-      "pct": 104.8261
+      "name": "Pons",
+      "symbol": "PONS",
+      "label": "PONS",
+      "full": "Pons",
+      "mcap": 104036351.50738317,
+      "pct": 3.4915
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 117339628.36034387,
+      "pct": 18.1957
+    },
+    {
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 10913731.336847002,
+      "pct": -20.7354
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "label": "SOL",
+      "full": "Solana (SOL)",
+      "mcap": 33924457931.43948,
+      "pct": -0.631
+    }
+  ],
+  "trending": [
+    {
+      "name": "Lamport Robotics",
+      "symbol": "LAMPORT",
+      "label": "LAMPORT",
+      "full": "Lamport Robotics (LAMPORT)",
+      "mcap": 1253628.806254295,
+      "pct": 1586.1894
+    },
+    {
+      "name": "",
+      "symbol": "",
+      "label": "?",
+      "full": "?",
+      "mcap": 3851879.4237999367,
+      "pct": 352.2252
     },
     {
       "name": "AgenC",
-      "symbol": "AGENC",
-      "label": "AGENC",
+      "symbol": "AgenC",
+      "label": "AgenC",
       "full": "AgenC",
-      "mcap": 2649168.7318713386,
-      "pct": 35.7251
+      "mcap": 2377543.485862195,
+      "pct": -10.1704
     },
     {
-      "name": "The Black Bull",
-      "symbol": "ANSEM",
-      "label": "ANSEM",
-      "full": "The Black Bull (ANSEM)",
-      "mcap": 18647482.93885358,
-      "pct": 16.3449
+      "name": "TwoStrangers",
+      "symbol": "TWO",
+      "label": "TWO",
+      "full": "TwoStrangers (TWO)",
+      "mcap": 1611714.9685749002,
+      "pct": -28.8437
     },
     {
-      "name": "Sakura",
-      "symbol": "SAKURA",
-      "label": "SAKURA",
-      "full": "Sakura",
-      "mcap": 494149.1009174757,
-      "pct": -40.941
+      "name": "Skynet",
+      "symbol": "SKYNET",
+      "label": "SKYNET",
+      "full": "Skynet",
+      "mcap": 1919427.319072238,
+      "pct": 1.5049
     },
     {
-      "name": "Female Draco Malfoy",
-      "symbol": "Malfoid",
-      "label": "Malfoid",
-      "full": "Female Draco Malfoy (Malfoid)",
-      "mcap": 345932.5615556348,
-      "pct": 118.6211
+      "name": "STONK",
+      "symbol": "STONK",
+      "label": "STONK",
+      "full": "STONK",
+      "mcap": 45458453.13657501,
+      "pct": -9.0346
+    },
+    {
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 10917406.14308083,
+      "pct": -20.7354
     }
   ],
-  "story_image": "fomo/2026-12-19-story.jpg",
-  "post_image": "fomo/2026-12-19-post.jpg"
+  "story_image": "fomo/2026-12-20-story.jpg",
+  "post_image": "fomo/2026-12-20-post.jpg"
 }
