@@ -1,35 +1,35 @@
 {
-  "date": "20 DEC 2026",
+  "date": "21 DEC 2026",
   "items": [
     {
-      "headline": "$GALA Hacker Nets $4.5M, Linked to Fusionist Attack",
-      "summary": "A $GALA exploiter drained $4.5M after flipping the paused Ethereum bridge back on. Researchers tie the attacker to the recent Fusionist hack.",
-      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-      "token": "$GALA"
+      "headline": "$AERO Flips PancakeSwap as No.2 DEX on $25.8B Volume",
+      "summary": "Aerodrome's $AERO just overtook PancakeSwap to become the second-largest DEX with $25.8B in volume, a huge milestone for the Base ecosystem.",
+      "url": "https://bsc.news/post/aero-passes-pancakeswap-no-2-dex",
+      "token": "$AERO"
     },
     {
-      "headline": "$EVAA Freezes All Pools After $1.21M Exploit",
-      "summary": "TON lending protocol $EVAA paused all pool operations after a ~$1.21M exploit, warning displayed tsTON balances may be inaccurate.",
-      "url": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
-      "token": "$EVAA"
+      "headline": "$METIS Confirms 26K Tokens Minted Without Authorization",
+      "summary": "Metis confirmed 25,975 $METIS were unauthorizedly produced on the Andromeda network, raising fresh security concerns for the L2.",
+      "url": "https://en.bitcoinsistemi.com",
+      "token": "$METIS"
     },
     {
-      "headline": "$VELO Halts Bridge After 829M Tokens Move",
-      "summary": "$VELO halted its partner bridge after 829.2M tokens moved from a Stellar account without authorization. Team is checking if reserves cover bridged tokens.",
-      "url": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
-      "token": "$VELO"
+      "headline": "$TORN Sees $118M Net Outflows After Security Warning",
+      "summary": "Tornado Cash pools saw $118M in net outflows after an Ethereum Foundation researcher urged withdrawals, with $369M still stuck in unpatchable $TORN pools.",
+      "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+      "token": "$TORN"
     },
     {
-      "headline": "$ZEC Draft Plans Emergency Freeze for Shielded Pools",
-      "summary": "A new $ZEC draft would let shielded pools be frozen, blocking deposits, withdrawals and transfers. No activation block set yet.",
-      "url": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
-      "token": "$ZEC"
+      "headline": "$HYPE Tests Post-Quantum Signatures on HyperCore",
+      "summary": "Hyperliquid is testing post-quantum signatures on HyperCore, letting users add a second key to sign orders and transfers. Mainnet signing stays unchanged for now.",
+      "url": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
+      "token": "$HYPE"
     },
     {
-      "headline": "$CC Activates Post-Quantum Signing on Mainnet",
-      "summary": "Canton Network flipped on post-quantum signatures for $CC just 11 days after fast-tracking the rollout. Holders must move to compatible wallets to benefit.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-      "token": "$CC"
+      "headline": "$PLUME Vaults Pull In $159.7M as Credit Strategies Grow",
+      "summary": "Plume Vaults attracted $159.7M in outside capital as its RWA credit strategies expand, making $PLUME one of the fastest-growing tokenized credit plays.",
+      "url": "https://cryptobriefing.com/plume-vaults-159m-credit-strategies",
+      "token": "$PLUME"
     }
   ]
 }
