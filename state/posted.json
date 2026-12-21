@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/tokens/hyperliquid-labs-labeled-wallet-distributes-330-million-in-hype",
-  "https://www.theblock.co/post/373900/orca-loopscale-merge",
-  "https://www.theblock.co/post/373600/jito-jtx-mobile-app",
-  "https://thedefiant.io/news/tradfi-and-fintech/samsung-wallet-to-add-usdc-on-sui-in-late-october",
-  "https://www.theblock.co/post/near-polosukhin-centralized-exchanges-onchain-tools",
   "https://www.theblock.co/news/defi/2026-10-07-solanas-orca-merges-with-loopscale-push-to-finance-ai-robotics-defense-417924",
   "https://thedefiant.io/news/defi/astroport-ends-tokenholder-governance-on-neutron-and-terra",
   "https://thedefiant.io/news/tokens/aptos-reaffirms-210-million-apt-lock-as-insider-unlock-cycle-nears-end",
@@ -599,6 +594,11 @@
   "https://en.bitcoinsistemi.com",
   "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
   "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-  "https://cryptobriefing.com/plume-vaults-159m-credit-strategies"
+  "https://cryptobriefing.com/plume-vaults-159m-credit-strategies",
+  "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+  "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+  "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+  "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
+  "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack"
  ]
 }
