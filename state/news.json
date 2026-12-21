@@ -2,34 +2,34 @@
   "date": "21 DEC 2026",
   "items": [
     {
-      "headline": "$AERO Flips PancakeSwap as No.2 DEX on $25.8B Volume",
-      "summary": "Aerodrome's $AERO just overtook PancakeSwap to become the second-largest DEX with $25.8B in volume, a huge milestone for the Base ecosystem.",
-      "url": "https://bsc.news/post/aero-passes-pancakeswap-no-2-dex",
-      "token": "$AERO"
+      "headline": "Attacker Mints 2 Septillion Fake $DOGE, Nets $5M",
+      "summary": "An attacker exploited the doge.gay bridge to mint two septillion unbacked $DOGE and walked off with $5 million, the latest in a string of bridge minting exploits.",
+      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "token": "$DOGE"
     },
     {
-      "headline": "$METIS Confirms 26K Tokens Minted Without Authorization",
-      "summary": "Metis confirmed 25,975 $METIS were unauthorizedly produced on the Andromeda network, raising fresh security concerns for the L2.",
-      "url": "https://en.bitcoinsistemi.com",
+      "headline": "$ONDO Slides 14% as Court Rules in Control Fight",
+      "summary": "$ONDO fell nearly 14% in 24 hours after a Delaware court backed the late founder's mother in the battle for control of the tokenization firm.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "token": "$ONDO"
+    },
+    {
+      "headline": "$TAC Bridge Hack Drains $4.97M, Specter Says",
+      "summary": "Security firm Specter estimates a $4.97 million loss in a suspected $TAC bridge exploit, with a linked Ethereum wallet still holding about $1 million in ether.",
+      "url": "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+      "token": "$TAC"
+    },
+    {
+      "headline": "$METIS Bridge Faces 12,025-Token Shortfall",
+      "summary": "Metis estimates a 12,025-$METIS shortfall under full redemption and told users not to resubmit pending transfers while its official bridge stays suspended.",
+      "url": "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
       "token": "$METIS"
     },
     {
-      "headline": "$TORN Sees $118M Net Outflows After Security Warning",
-      "summary": "Tornado Cash pools saw $118M in net outflows after an Ethereum Foundation researcher urged withdrawals, with $369M still stuck in unpatchable $TORN pools.",
-      "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-      "token": "$TORN"
-    },
-    {
-      "headline": "$HYPE Tests Post-Quantum Signatures on HyperCore",
-      "summary": "Hyperliquid is testing post-quantum signatures on HyperCore, letting users add a second key to sign orders and transfers. Mainnet signing stays unchanged for now.",
-      "url": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-      "token": "$HYPE"
-    },
-    {
-      "headline": "$PLUME Vaults Pull In $159.7M as Credit Strategies Grow",
-      "summary": "Plume Vaults attracted $159.7M in outside capital as its RWA credit strategies expand, making $PLUME one of the fastest-growing tokenized credit plays.",
-      "url": "https://cryptobriefing.com/plume-vaults-159m-credit-strategies",
-      "token": "$PLUME"
+      "headline": "$MYTH Vault Loses 777K USDT in BNB Chain Attack",
+      "summary": "A $MYTH vault on BNB Chain lost 777,349 USDT in a flash-loan-style attack, with most of the outflow ending up in a PancakeSwap pool.",
+      "url": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
+      "token": "$MYTH"
     }
   ]
 }
