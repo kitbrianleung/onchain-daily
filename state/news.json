@@ -2,34 +2,34 @@
   "date": "22 DEC 2026",
   "items": [
     {
-      "headline": "$AERO Flips PancakeSwap in 30-Day DEX Volume",
-      "summary": "$AERO's Aerodrome overtook PancakeSwap in 30-day spot DEX volume, trailing only Uniswap. Base drove about three-quarters of its trading activity.",
-      "url": "https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume",
-      "token": "$AERO"
+      "headline": "$USAT DeFi TVL Rockets 10x to $28M in 30 Days",
+      "summary": "$USAT's DeFi total value locked surged more than tenfold to $28 million in just 30 days, signaling rapid early growth for the up-and-coming token.",
+      "url": "https://cryptobriefing.com/usat-defi-tvl-jumps-28-million",
+      "token": "$USAT"
     },
     {
-      "headline": "$ARCH Token Coming After $35M Velox Acquisition",
-      "summary": "Arch Network bought quant firm Velox for $35M at a $200M valuation, and confirmed plans to launch the $ARCH token plus options and FX trading.",
-      "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-      "token": "$ARCH"
+      "headline": "$NOTE Stakers on Alert as Notional Shuts Down",
+      "summary": "Notional is winding down with app access ending March 1. $NOTE stakers can still redeem directly through Etherscan after the app closes.",
+      "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+      "token": "$NOTE"
     },
     {
-      "headline": "$GALA Warned Off Solana After Exploit Fallout",
-      "summary": "Gala Games told users not to trade $GALA on Solana after 3.5B tokens were minted in a hack. Bitget disabled $GALA transfers and Kraken warned of delays.",
-      "url": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
-      "token": "$GALA"
+      "headline": "$XVS: Venus Proposes Winding Down Lending on 3 Chains",
+      "summary": "Venus has proposed winding down its lending operations on three blockchains, a major shakeup for $XVS holders and the BNB Chain DeFi ecosystem.",
+      "url": "https://thedefiant.io/venus-wind-down-lending-three-chains",
+      "token": "$XVS"
     },
     {
-      "headline": "Fake $DOGE Bridge Exploit Nets 1,353 ETH in One Sale",
-      "summary": "The Doge.gay bridge attacker minted two septillion fake wrapped $DOGE and dumped ~100B tokens for 1,353 ETH in a single trade. Native Dogecoin is unaffected.",
-      "url": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
-      "token": "$DOGE"
+      "headline": "$REUSD Instant Redemptions Are Back With 0.25% Fee",
+      "summary": "Re has reopened instant $REUSD redemptions, charging a 0.25% fee — a key liquidity milestone for the growing stablecoin protocol.",
+      "url": "https://thedefiant.io/re-reopens-reusd-redemptions",
+      "token": "$REUSD"
     },
     {
-      "headline": "$ZEC Sapling Pool Shrinks 41% as Ironwood Grows",
-      "summary": "Zcash's legacy Sapling shielded pool contracted 41% in 30 days, mostly before NU8 closed it to deposits. The newer Ironwood pool grew to 4.42M $ZEC.",
-      "url": "https://thedefiant.io/news/blockchains/zcash-s-sapling-pool-shrinks-41-mostly-before-nu8",
-      "token": "$ZEC"
+      "headline": "$AAVE V4 Active Loans Nearly Double to $778.8M",
+      "summary": "Token Terminal data shows $AAVE V4 active loans nearly doubled to $778.8 million in Q4, highlighting surging demand for the new lending version.",
+      "url": "https://cryptobriefing.com/aave-v4-active-loans-q4",
+      "token": "$AAVE"
     }
   ]
 }
