@@ -1,35 +1,35 @@
 {
-  "date": "22 DEC 2026",
+  "date": "23 DEC 2026",
   "items": [
     {
-      "headline": "$USAT DeFi TVL Rockets 10x to $28M in 30 Days",
-      "summary": "$USAT's DeFi total value locked surged more than tenfold to $28 million in just 30 days, signaling rapid early growth for the up-and-coming token.",
-      "url": "https://cryptobriefing.com/usat-defi-tvl-jumps-28-million",
-      "token": "$USAT"
+      "headline": "$APE Jumps to Chainlink CCIP as ApeChain Migrates",
+      "summary": "ApeChain launched a migration app to move $APE assets from LayerZero to Chainlink CCIP, with legacy asset support ending Jan. 30.",
+      "url": "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
+      "token": "$APE"
     },
     {
-      "headline": "$NOTE Stakers on Alert as Notional Shuts Down",
-      "summary": "Notional is winding down with app access ending March 1. $NOTE stakers can still redeem directly through Etherscan after the app closes.",
-      "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
-      "token": "$NOTE"
+      "headline": "$JUP DAO Votes on Halving or Ending Staking Rewards",
+      "summary": "Jupiter DAO is deciding whether to halve or kill $JUP staking rewards, with 100M tokens at stake in a bid to stop short-sellers farming yield.",
+      "url": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
+      "token": "$JUP"
     },
     {
-      "headline": "$XVS: Venus Proposes Winding Down Lending on 3 Chains",
-      "summary": "Venus has proposed winding down its lending operations on three blockchains, a major shakeup for $XVS holders and the BNB Chain DeFi ecosystem.",
-      "url": "https://thedefiant.io/venus-wind-down-lending-three-chains",
-      "token": "$XVS"
+      "headline": "$INIT Crashes 35% Before Binance Margin Delisting",
+      "summary": "$INIT dumped 35% ahead of Binance's margin delisting, erasing most of its rally from the recent blockchain halt. Spot trading remains live.",
+      "url": "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
+      "token": "$INIT"
     },
     {
-      "headline": "$REUSD Instant Redemptions Are Back With 0.25% Fee",
-      "summary": "Re has reopened instant $REUSD redemptions, charging a 0.25% fee — a key liquidity milestone for the growing stablecoin protocol.",
-      "url": "https://thedefiant.io/re-reopens-reusd-redemptions",
-      "token": "$REUSD"
+      "headline": "$METIS Reopens Ethereum Bridge With Reserve Gap",
+      "summary": "Metis reopened its Ethereum bridge despite an estimated 12,025 $METIS shortfall under full redemption, including three unpaid withdrawals.",
+      "url": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
+      "token": "$METIS"
     },
     {
-      "headline": "$AAVE V4 Active Loans Nearly Double to $778.8M",
-      "summary": "Token Terminal data shows $AAVE V4 active loans nearly doubled to $778.8 million in Q4, highlighting surging demand for the new lending version.",
-      "url": "https://cryptobriefing.com/aave-v4-active-loans-q4",
-      "token": "$AAVE"
+      "headline": "$APT Enables Quantum-Resistant Signing on Mainnet",
+      "summary": "Aptos activated opt-in quantum-resistant signing on mainnet, letting users swap transaction keys without moving funds or changing addresses.",
+      "url": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+      "token": "$APT"
     }
   ]
 }
