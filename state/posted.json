@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/blockchains/telegram-rolls-out-money-wallet-for-gram-transfers-and-collectibles",
-  "https://thedefiant.io/news/defi/polkadot-launches-usdt-backed-dotusd-under-opengov",
-  "https://thedefiant.io/news/blockchains/starknet-weighs-layer-1-shift-to-pursue-quantum-security-by-2027",
-  "https://thedefiant.io/news/defi/aave-lists-december-ausd-pt-on-monad-with-93-borrowing-limit",
-  "https://thedefiant.io/converge/regulation/kyrgyzstan-winds-down-gold-backed-usdkg-after-uk-sanctions",
   "https://thedefiant.io/news/markets/strk-jumps-30-as-starknet-weighs-layer-1-shift",
   "https://coingape.com/telegrams-gram-token-jumps-9-as-money-wallet-launches-for-gram-transfers/",
   "https://coinfomania.com/stargate-finance-completes-merge-with-layerzero-says-kucoin/",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
   "https://thedefiant.io/venus-wind-down-lending-three-chains",
   "https://thedefiant.io/re-reopens-reusd-redemptions",
-  "https://cryptobriefing.com/aave-v4-active-loans-q4"
+  "https://cryptobriefing.com/aave-v4-active-loans-q4",
+  "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
+  "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
+  "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
+  "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
+  "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet"
  ]
 }
