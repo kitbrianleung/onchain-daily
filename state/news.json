@@ -2,34 +2,34 @@
   "date": "23 DEC 2026",
   "items": [
     {
-      "headline": "$APE Jumps to Chainlink CCIP as ApeChain Migrates",
-      "summary": "ApeChain launched a migration app to move $APE assets from LayerZero to Chainlink CCIP, with legacy asset support ending Jan. 30.",
-      "url": "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
-      "token": "$APE"
+      "headline": "$ZEC Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
+      "summary": "$ZEC ripped from ~$590 to $833 before paring gains, leaving Bitcoin in the dust. Claude-credited research on protecting private payments sparked the move.",
+      "url": "https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface",
+      "token": "$ZEC"
     },
     {
-      "headline": "$JUP DAO Votes on Halving or Ending Staking Rewards",
-      "summary": "Jupiter DAO is deciding whether to halve or kill $JUP staking rewards, with 100M tokens at stake in a bid to stop short-sellers farming yield.",
-      "url": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
-      "token": "$JUP"
+      "headline": "$ETH Glamsterdam Upgrade Lands in Geth Mainnet Release",
+      "summary": "Geth v1.17.12 ships execution-layer support for Ethereum's Jan. 26 Glamsterdam upgrade. Node operators and stakers must update validator clients too.",
+      "url": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
+      "token": "$ETH"
     },
     {
-      "headline": "$INIT Crashes 35% Before Binance Margin Delisting",
-      "summary": "$INIT dumped 35% ahead of Binance's margin delisting, erasing most of its rally from the recent blockchain halt. Spot trading remains live.",
-      "url": "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
-      "token": "$INIT"
+      "headline": "$XRP Ledger vs Ethereum: Tokenization Market Share Fight",
+      "summary": "A new comparison pits $XRP Ledger against Ethereum in the race for tokenized real-world assets. Can XRPL capture a bigger slice of the tokenization pie?",
+      "url": "https://coinpaper.com/",
+      "token": "$XRP"
     },
     {
-      "headline": "$METIS Reopens Ethereum Bridge With Reserve Gap",
-      "summary": "Metis reopened its Ethereum bridge despite an estimated 12,025 $METIS shortfall under full redemption, including three unpaid withdrawals.",
-      "url": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
-      "token": "$METIS"
+      "headline": "OCC Weighs Changes to Stablecoin Expense Backstop",
+      "summary": "The OCC may let stablecoin issuers propose alternative expense backstops in license applications, though the Jan. 18 approval requirement still stands.",
+      "url": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+      "token": "$OCC"
     },
     {
-      "headline": "$APT Enables Quantum-Resistant Signing on Mainnet",
-      "summary": "Aptos activated opt-in quantum-resistant signing on mainnet, letting users swap transaction keys without moving funds or changing addresses.",
-      "url": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
-      "token": "$APT"
+      "headline": "Alibaba's HappyOyster AI Adds Live Text Control, 720p",
+      "summary": "Alibaba's HappyOyster upgrade extends sessions from two minutes to 10 with live text control and 720p output, with API access in Singapore, Beijing and Virginia.",
+      "url": "https://thedefiant.io/frontier/ai/alibaba-s-happyoyster-adds-live-text-control-and-720p",
+      "token": "$BABA"
     }
   ]
 }
