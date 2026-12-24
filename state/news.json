@@ -2,34 +2,34 @@
   "date": "24 DEC 2026",
   "items": [
     {
-      "headline": "$DIA Explodes 175% Ahead of Upbit KRW Listing",
-      "summary": "$DIA surged 175% in just over an hour as Upbit scheduled Korean won, BTC and USDT pairs. The oracle token massively outpaced Bitcoin's 0.43% gain.",
-      "url": "https://thedefiant.io/news/markets/dia-jumps-175-ahead-of-upbit-s-korean-won-listing",
-      "token": "$DIA"
+      "headline": "$EVR Relaunch Planned After Hack Forces Shutdown",
+      "summary": "Evernode will shut down and relaunch with a replacement token based on pre-attack balances, warning users not to buy $EVR in the meantime.",
+      "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+      "token": "$EVR"
     },
     {
-      "headline": "$BKN Dumps as BitMart Wallet Breaches Holding Terms",
-      "summary": "Brickken says 2.31M $BKN moved from a BitMart-labeled wallet and was swapped for ~71K USDT, breaching token-holding terms. Onchain records confirm the transfers.",
-      "url": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
-      "token": "$BKN"
+      "headline": "$PENDLE Launches 3Jane USD3 Market on Base",
+      "summary": "$PENDLE opened a new 3Jane USD3 yield market on Base with incentives for verified users, expanding its fixed-yield DeFi footprint.",
+      "url": "https://cryptobriefing.com/pendle-3jane-usd3-base-launch/",
+      "token": "$PENDLE"
     },
     {
-      "headline": "$ASTER Opens Vote to Burn Tokens Bought With Fees",
-      "summary": "Aster is voting on burning $ASTER bought back with protocol fees, ending fixed weekly staking rewards in favor of a four-year locked staking option.",
-      "url": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
-      "token": "$ASTER"
+      "headline": "$JUP Smashes Record Volume as DeFi Activity Heats Up",
+      "summary": "JupiterExchange hit record trading volume, cementing $JUP's role as Solana's dominant DEX aggregator amid surging onchain activity.",
+      "url": "https://coinfomania.com/why-jupiterexchanges-record-volume-matters-for-defi-users/",
+      "token": "$JUP"
     },
     {
-      "headline": "$ZEC Jumps 29% in Two Hours on Quantum Hype",
-      "summary": "$ZEC ripped 29% in two hours across Kraken, Binance and Orca after Anthropic published post-quantum research notes touching Zcash privacy. Bitcoin gained just 5%.",
-      "url": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
-      "token": "$ZEC"
+      "headline": "$DRIFT Hack Suit Tests Stablecoin Freeze Duty",
+      "summary": "A federal judge kept claims alive in the $DRIFT hack lawsuit, a case that could define when crypto firms owe a duty of care to non-customers.",
+      "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+      "token": "$DRIFT"
     },
     {
-      "headline": "$BOBA Network to Shut Down Its Layer 2 in February",
-      "summary": "Boba Network plans a February L2 shutdown, urging users to bridge out via its 7-day standard bridge. Its Hybrid Compute tech moves to Base for a prediction-market app.",
-      "url": "https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2",
-      "token": "$BOBA"
+      "headline": "$AAVE App Adds US Direct Deposits and Bill Pay",
+      "summary": "$AAVE is pushing beyond DeFi savings, adding US direct deposits via virtual accounts and bill payments to its mobile app.",
+      "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-virtual-accounts",
+      "token": "$AAVE"
     }
   ]
 }
