@@ -1,35 +1,35 @@
 {
-  "date": "24 DEC 2026",
+  "date": "25 DEC 2026",
   "items": [
     {
-      "headline": "$EVR Relaunch Planned After Hack Forces Shutdown",
-      "summary": "Evernode will shut down and relaunch with a replacement token based on pre-attack balances, warning users not to buy $EVR in the meantime.",
-      "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
-      "token": "$EVR"
+      "headline": "$XCN Exploit: Onyx Halts Bridge After 6B Token Breach",
+      "summary": "Onyx paused its bridge after an exploit involving over 6B $XCN. The team says 99.85% of funds were contained and confirmed losses will be reimbursed.",
+      "url": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+      "token": "$XCN"
     },
     {
-      "headline": "$PENDLE Launches 3Jane USD3 Market on Base",
-      "summary": "$PENDLE opened a new 3Jane USD3 yield market on Base with incentives for verified users, expanding its fixed-yield DeFi footprint.",
-      "url": "https://cryptobriefing.com/pendle-3jane-usd3-base-launch/",
-      "token": "$PENDLE"
+      "headline": "$GUNZ Chain Paused After Cyberattack, Off The Grid Down",
+      "summary": "Gunzilla Games halted the $GUNZ chain and suspended Off The Grid, citing a cyberattack. Services will return in phases after security checks.",
+      "url": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+      "token": "$GUNZ"
     },
     {
-      "headline": "$JUP Smashes Record Volume as DeFi Activity Heats Up",
-      "summary": "JupiterExchange hit record trading volume, cementing $JUP's role as Solana's dominant DEX aggregator amid surging onchain activity.",
-      "url": "https://coinfomania.com/why-jupiterexchanges-record-volume-matters-for-defi-users/",
-      "token": "$JUP"
+      "headline": "$SCR DAO Votes to Pivot Into Private AI Network",
+      "summary": "Scroll DAO approved a pivot to a private AI network, with an upgrade set for Jan. 6, 2027. $SCR users are urged to close DeFi positions and bridge out before Jan. 1.",
+      "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+      "token": "$SCR"
     },
     {
-      "headline": "$DRIFT Hack Suit Tests Stablecoin Freeze Duty",
-      "summary": "A federal judge kept claims alive in the $DRIFT hack lawsuit, a case that could define when crypto firms owe a duty of care to non-customers.",
-      "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
-      "token": "$DRIFT"
+      "headline": "$KMNO Says $19M Called Back From Commodity Loans",
+      "summary": "Kamino reports $19M was called back from commodity loans, with repayment expected by mid-to-late February. $KMNO vault withdrawals process in queue order.",
+      "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+      "token": "$KMNO"
     },
     {
-      "headline": "$AAVE App Adds US Direct Deposits and Bill Pay",
-      "summary": "$AAVE is pushing beyond DeFi savings, adding US direct deposits via virtual accounts and bill payments to its mobile app.",
-      "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-virtual-accounts",
-      "token": "$AAVE"
+      "headline": "$INIT Delisted by Bithumb & Coinone Amid Frozen Withdrawals",
+      "summary": "Bithumb and Coinone will delist $INIT as Initia's network recovery drags on after its $3.5M exploit. Both exchanges set 30-day withdrawal windows.",
+      "url": "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen",
+      "token": "$INIT"
     }
   ]
 }
