@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/defi/papertrade-draws-reported-3-billion-in-positions-in-first-hour",
-  "https://thedefiant.io/news/markets/sui-gains-54-in-four-weeks-outpacing-bitcoin-and-ether",
-  "https://thedefiant.io/news/defi/aero-sets-oct-21-merger-launch-and-token-conversion-terms",
-  "https://thedefiant.io/news/tokens/pump-fun-to-tie-callout-rewards-to-followers-profits",
-  "https://www.theblock.co/news/regulation/2026-10-10-kalshi-is-investigating-bets-on-trumps-press-secretary-pick-placed-before-announcement-wsj-418222",
   "https://thedefiant.io/news/markets/strk-gains-322-in-four-weeks-outpacing-bitcoin-and-ether",
   "https://www.theblock.co/news/ecosystems/2026-10-11-sui-foundation-invests-30-million-data-network-418243",
   "https://www.theblock.co/post/373850/trader-nets-1-28-million-papertrade-hyperliquid-eth",
@@ -599,6 +594,11 @@
   "https://cryptobriefing.com/pendle-3jane-usd3-base-launch/",
   "https://coinfomania.com/why-jupiterexchanges-record-volume-matters-for-defi-users/",
   "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
-  "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-virtual-accounts"
+  "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-virtual-accounts",
+  "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+  "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+  "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+  "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+  "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen"
  ]
 }
