@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/blockchains/ontology-restarts-mainnet-after-nearly-43-hour-security-halt",
-  "https://thedefiant.io/news/blockchains/sui-backs-data-with-30-million-as-network-plans-to-retire-its-chain",
-  "https://www.theblock.co/news/defi/2026-10-11-trader-nets-1-28-million-on-new-1000x-exchange-papertrade-by-moving-hyperliquids-eth-prices-418239",
-  "https://thedefiant.io/news/nfts-and-web3/ensv2-activation-proposal-would-halt-new-ensv1-registrations",
-  "https://thedefiant.io/news/defi/derive-proposes-treasury-funding-for-us-regulated-derivatives-push",
   "https://thedefiant.io/news/skyai-sells-half-sol-treasury-plans-201-million-cash-buyback",
   "https://coinedition.com/aptos-launches-encrypted-mempool-to-curb-mev-and-protect-transactions/",
   "https://coinfomania.com/ondo-joins-forces-with-tradexyz-to-offer-real-world-asset/",
@@ -599,6 +594,11 @@
   "https://kriptofoni.com",
   "https://thedefiant.io",
   "https://cryptobriefing.com",
-  "https://coinfomania.com"
+  "https://coinfomania.com",
+  "https://bsc.news/post/sei-sei-post-quantum-265k-tps",
+  "https://cryptobriefing.com/sbi-startale-jpysc-stablecoin-ethereum",
+  "https://bsc.news/post/stellar-xlm-tokenized-rwa-solana",
+  "https://cryptobriefing.com/hyperliquid-hype-top-20-gainers-2026",
+  "https://bsc.news/post/sui-sui-5th-fastest-blockchain"
  ]
 }
