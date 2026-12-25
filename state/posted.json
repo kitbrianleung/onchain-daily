@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/markets/strk-gains-322-in-four-weeks-outpacing-bitcoin-and-ether",
-  "https://www.theblock.co/news/ecosystems/2026-10-11-sui-foundation-invests-30-million-data-network-418243",
-  "https://www.theblock.co/post/373850/trader-nets-1-28-million-papertrade-hyperliquid-eth",
-  "https://thedefiant.io/news/blockchains/sophon-shuts-zksync-chain-rebuilds-base",
-  "https://thedefiant.io/news/blockchains/canton-network-tops-fee-rankings-60m",
   "https://thedefiant.io/news/blockchains/ontology-restarts-mainnet-after-nearly-43-hour-security-halt",
   "https://thedefiant.io/news/blockchains/sui-backs-data-with-30-million-as-network-plans-to-retire-its-chain",
   "https://www.theblock.co/news/defi/2026-10-11-trader-nets-1-28-million-on-new-1000x-exchange-papertrade-by-moving-hyperliquids-eth-prices-418239",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
   "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
   "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
-  "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen"
+  "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen",
+  "https://bsc.news",
+  "https://kriptofoni.com",
+  "https://thedefiant.io",
+  "https://cryptobriefing.com",
+  "https://coinfomania.com"
  ]
 }
