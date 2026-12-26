@@ -2,34 +2,34 @@
   "date": "26 DEC 2026",
   "items": [
     {
-      "headline": "$SEI Goes Post-Quantum, Still Hits 265K TPS",
-      "summary": "$SEI implemented post-quantum cryptography while maintaining 265K transactions per second, a rare combo of speed and future-proof security.",
-      "url": "https://bsc.news/post/sei-sei-post-quantum-265k-tps",
-      "token": "$SEI"
+      "headline": "Arcane Shuts $ALEO DEX, Pivots to Stellar Privacy",
+      "summary": "Arcane is closing its DEX on Aleo to focus on privacy work on Stellar, a blow to the $ALEO DeFi ecosystem.",
+      "url": "https://coinedition.com/",
+      "token": "$ALEO"
     },
     {
-      "headline": "$JPYSC Yen Stablecoin Launches on Ethereum Jan 6",
-      "summary": "SBI and Startale will launch the yen-backed $JPYSC stablecoin on Ethereum on January 6, a fresh DeFi entrant to watch early.",
-      "url": "https://cryptobriefing.com/sbi-startale-jpysc-stablecoin-ethereum",
-      "token": "$JPYSC"
+      "headline": "$ARCH Valued at $200M After $35M Velox Acquisition",
+      "summary": "Arch Network acquired quant trading firm Velox for $35 million in a deal valuing $ARCH's network at $200 million.",
+      "url": "https://www.theblock.co/post/arch-network-acquires-crypto-quant-trading-firm-velox-35-million",
+      "token": "$ARCH"
     },
     {
-      "headline": "$XLM Flips Solana in Tokenized RWAs at $5.06B",
-      "summary": "$XLM now holds more tokenized real-world assets than Solana, with $5.06B on Stellar — a big ecosystem milestone.",
-      "url": "https://bsc.news/post/stellar-xlm-tokenized-rwa-solana",
-      "token": "$XLM"
+      "headline": "$EIGEN Inflation to End as Labs Pivots to AI",
+      "summary": "Eigen Labs proposed ending $EIGEN token inflation and scaling back crypto operations to focus on AI, a major tokenomics shift.",
+      "url": "https://www.theblock.co/post/eigen-labs-ending-token-inflation-scaling-back-crypto-focus-ai",
+      "token": "$EIGEN"
     },
     {
-      "headline": "$HYPE Leads Only Three Top-20 Gainers of 2026",
-      "summary": "$HYPE heads the only three top-20 cryptocurrencies posting gains in 2026, standing out in a brutal market.",
-      "url": "https://cryptobriefing.com/hyperliquid-hype-top-20-gainers-2026",
-      "token": "$HYPE"
+      "headline": "$LDO Expands Into Lending With Stolen-Funds Checks",
+      "summary": "Lido launched a lending market that screens collateral for stolen crypto, a new DeFi use case for the $LDO ecosystem.",
+      "url": "https://www.theblock.co/post/lido-expands-lending-checks-stolen-crypto-collateral",
+      "token": "$LDO"
     },
     {
-      "headline": "$SUI Ranks 5th Fastest Chain at 138.9 tx/s",
-      "summary": "$SUI reached 138.9 transactions per second, ranking fifth among the fastest blockchains as onchain activity grows.",
-      "url": "https://bsc.news/post/sui-sui-5th-fastest-blockchain",
-      "token": "$SUI"
+      "headline": "Solana Prediction Platform Proto Raises $5M for 10x Leverage",
+      "summary": "Proto, a Solana-based prediction markets platform, raised $5 million to offer up to 10x leveraged trading.",
+      "url": "https://www.theblock.co/post/solana-prediction-markets-proto-raises-5-million-10x-leverage",
+      "token": "$PROTO"
     }
   ]
 }
