@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/skyai-sells-half-sol-treasury-plans-201-million-cash-buyback",
-  "https://coinedition.com/aptos-launches-encrypted-mempool-to-curb-mev-and-protect-transactions/",
-  "https://coinfomania.com/ondo-joins-forces-with-tradexyz-to-offer-real-world-asset/",
-  "https://thedefiant.io/news/canton-records-over-155-million-q3-fees-certik",
-  "https://thedefiant.io/ensv2-activation-proposal-would-halt-new-ensv1-registrations/",
   "https://thedefiant.io/news/hacks/autheo-s-theo-plunges-92-after-suspected-bridge-exploit-on-base",
   "https://thedefiant.io/news/markets/mnx-launches-futures-on-ai-lab-ipos-and-revenue",
   "https://thedefiant.io/news/blockchains/starkware-launches-shadow-accounts-on-starknet",
@@ -599,6 +594,11 @@
   "https://cryptobriefing.com/sbi-startale-jpysc-stablecoin-ethereum",
   "https://bsc.news/post/stellar-xlm-tokenized-rwa-solana",
   "https://cryptobriefing.com/hyperliquid-hype-top-20-gainers-2026",
-  "https://bsc.news/post/sui-sui-5th-fastest-blockchain"
+  "https://bsc.news/post/sui-sui-5th-fastest-blockchain",
+  "https://coinedition.com/",
+  "https://www.theblock.co/post/arch-network-acquires-crypto-quant-trading-firm-velox-35-million",
+  "https://www.theblock.co/post/eigen-labs-ending-token-inflation-scaling-back-crypto-focus-ai",
+  "https://www.theblock.co/post/lido-expands-lending-checks-stolen-crypto-collateral",
+  "https://www.theblock.co/post/solana-prediction-markets-proto-raises-5-million-10x-leverage"
  ]
 }
