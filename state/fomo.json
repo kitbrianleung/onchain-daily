@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 46268561.45048482,
-      "pct": -2.596
+      "mcap": 47183436.2836258,
+      "pct": 1.4497
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 17750200.6043115,
-      "pct": -3.5046
+      "mcap": 16814949.484632503,
+      "pct": -2.4335
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 34273802.81838848,
-      "pct": -5.3248
+      "mcap": 28586483.383055277,
+      "pct": 1.072
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 102303610.16074531,
-      "pct": -0.8039
+      "mcap": 82357334.77923334,
+      "pct": -2.8597
     },
     {
       "name": "Useless Coin",
       "symbol": "USELESS",
       "label": "USELESS",
       "full": "Useless Coin (USELESS)",
-      "mcap": 129239807.01901427,
-      "pct": 13.544
+      "mcap": 126361192.36762111,
+      "pct": -2.2753
+    },
+    {
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "label": "ZCAT",
+      "full": "Anonymous Cat (ZCAT)",
+      "mcap": 18957127.976848405,
+      "pct": 12.0421
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 10551234.585488206,
-      "pct": -19.0225
-    },
-    {
-      "name": "Solana",
-      "symbol": "SOL",
-      "label": "SOL",
-      "full": "Solana (SOL)",
-      "mcap": 33793283077.502045,
-      "pct": -1.3468
+      "mcap": 9572438.33387975,
+      "pct": -7.3306
     }
   ],
   "trending": [
     {
-      "name": "Instar",
-      "symbol": "INSTAR",
-      "label": "INSTAR",
-      "full": "Instar",
-      "mcap": 722421.8623782465,
-      "pct": 18.2919
+      "name": "Quantum Inu",
+      "symbol": "",
+      "label": "Quantum Inu",
+      "full": "Quantum Inu",
+      "mcap": 363550.0049944138,
+      "pct": 13063.5428
     },
     {
-      "name": "Sakura",
-      "symbol": "SAKURA",
-      "label": "SAKURA",
-      "full": "Sakura",
-      "mcap": 586507.0658918653,
-      "pct": 23.8265
+      "name": "",
+      "symbol": "GMC",
+      "label": "GMC",
+      "full": " (GMC)",
+      "mcap": 2027905.222189035,
+      "pct": 20616.4466
     },
     {
-      "name": "TwoStrangers",
-      "symbol": "TWO",
-      "label": "TWO",
-      "full": "TwoStrangers (TWO)",
-      "mcap": 2241078.4979364937,
-      "pct": 7.653
+      "name": "HELP SOMEBODY",
+      "symbol": "HELP",
+      "label": "HELP",
+      "full": "HELP SOMEBODY (HELP)",
+      "mcap": 1113924.327970616,
+      "pct": 6.1239
     },
     {
-      "name": "Lamport Robotics",
-      "symbol": "LAMPORT",
-      "label": "LAMPORT",
-      "full": "Lamport Robotics (LAMPORT)",
-      "mcap": 704627.6310436976,
-      "pct": 156.2925
+      "name": "Baby Hedwig",
+      "symbol": "Hedwig",
+      "label": "Hedwig",
+      "full": "Baby Hedwig (Hedwig)",
+      "mcap": 448776.5637930116,
+      "pct": 26506.6975
     },
     {
-      "name": "FLOAT",
-      "symbol": "FLOAT",
-      "label": "FLOAT",
-      "full": "FLOAT",
-      "mcap": 1593841.97799388,
-      "pct": 58.4141
+      "name": "tapp",
+      "symbol": "TAPP",
+      "label": "TAPP",
+      "full": "tapp",
+      "mcap": 327351.433364864,
+      "pct": -66.4662
     },
     {
-      "name": "Artificial Golden Intelligence",
-      "symbol": "AGI",
-      "label": "AGI",
-      "full": "Artificial Golden Intelligence (AGI)",
-      "mcap": 379076.1489668323,
-      "pct": 52.5031
+      "name": "Kekius Maximus",
+      "symbol": "KEKIUS",
+      "label": "KEKIUS",
+      "full": "Kekius Maximus (KEKIUS)",
+      "mcap": 8581880.711869283,
+      "pct": -2.2477
     },
     {
-      "name": "pearl",
-      "symbol": "PEARL",
-      "label": "PEARL",
-      "full": "pearl",
-      "mcap": 454596.6290129444,
-      "pct": 197.0493
+      "name": "AgenC",
+      "symbol": "AgenC",
+      "label": "AgenC",
+      "full": "AgenC",
+      "mcap": 1758844.254457588,
+      "pct": -7.4257
     }
   ],
-  "story_image": "fomo/2026-12-26-story.jpg",
-  "post_image": "fomo/2026-12-26-post.jpg"
+  "story_image": "fomo/2026-12-27-story.jpg",
+  "post_image": "fomo/2026-12-27-post.jpg"
 }
