@@ -1,35 +1,35 @@
 {
-  "date": "27 DEC 2026",
+  "date": "28 DEC 2026",
   "items": [
     {
-      "headline": "Coinbase Loses $86M in Christmas Day Hack, $BTC Flows Traced",
-      "summary": "Onchain data shows Coinbase lost $86 million in a Christmas Day exploit, more than its entire prior quarter operating income. Stolen funds including $BTC are being tracked across chains.",
-      "url": "https://www.theblock.co/post/coinbase-loses-86-million-christmas-day-hack-onchain-data",
-      "token": "$BTC"
+      "headline": "$VAR Token Launch Set for Jan. 20 on Arc",
+      "summary": "Variational sets Jan. 20 for its $VAR token launch on Arc. Points holders must register in Omni by Jan. 6 to claim launch-day airdrop delivery.",
+      "url": "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
+      "token": "$VAR"
     },
     {
-      "headline": "$ONDO Eyes Tokenized Japanese ETFs — Will Demand Follow?",
-      "summary": "$ONDO is exploring tokenized Japanese ETFs as it expands its real-world asset lineup, though analysts question whether buyer demand will materialize.",
-      "url": "https://crypto-news-flash.com/",
-      "token": "$ONDO"
+      "headline": "$JUP Staking Rewards Extended at Half Rate",
+      "summary": "Jupiter DAO will fund 2027 $JUP staking payouts with 100M tokens from treasury, cutting the rate in half to deter stake-and-short traders.",
+      "url": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
+      "token": "$JUP"
     },
     {
-      "headline": "$ADA Opens Vote on 15 Governance Parameters Pre-Dijkstra",
-      "summary": "Cardano opened voting on 15 new governance parameters ahead of the Dijkstra upgrade, marking a major step in $ADA's onchain governance evolution.",
-      "url": "https://coingape.com/",
-      "token": "$ADA"
+      "headline": "$MANTA Network Restarts, Bithumb Still Paused",
+      "summary": "Manta Pacific is back online with user funds safe after the outage, but Bithumb keeps $MANTA deposits and withdrawals frozen until the network stabilizes.",
+      "url": "https://thedefiant.io/news/blockchains/manta-pacific-restarts-but-bithumb-transfers-stay-paused",
+      "token": "$MANTA"
     },
     {
-      "headline": "$XTZ Vienna Upgrade Adds Post-Quantum Keys, No Fund Moves",
-      "summary": "Tezos' proposed Vienna upgrade would let users add post-quantum keys without moving funds, putting $XTZ among the first chains with seamless quantum resistance.",
-      "url": "https://en.cryptonomist.ch/",
-      "token": "$XTZ"
+      "headline": "$CRV Legacy Pool Drained in $55K Attack",
+      "summary": "Curve says an attacker drained about $55,000 from a legacy pool. Other affected pools are now protected and follow-up attempts have failed.",
+      "url": "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
+      "token": "$CRV"
     },
     {
-      "headline": "Top 7 DEXs of 2026: $UNI Leads a Shifting Landscape",
-      "summary": "A year-end roundup ranks 2026's leading decentralized exchanges, with $UNI still dominant as newer venues like Aerodrome reshape onchain trading volumes.",
-      "url": "https://ambcrypto.com",
-      "token": "$UNI"
+      "headline": "$ZKL's zkLink Nova to Shut Down Jan. 25",
+      "summary": "zkLink Nova will shut down Jan. 25 with five exit routes for users. The team urges withdrawals before the cutoff as bridge transfers may slow.",
+      "url": "https://thedefiant.io/news/blockchains/zklink-nova-to-shut-down-jan-25-with-five-exit-routes",
+      "token": "$ZKL"
     }
   ]
 }
