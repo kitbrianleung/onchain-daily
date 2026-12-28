@@ -2,34 +2,34 @@
   "date": "28 DEC 2026",
   "items": [
     {
-      "headline": "$VAR Token Launch Set for Jan. 20 on Arc",
-      "summary": "Variational sets Jan. 20 for its $VAR token launch on Arc. Points holders must register in Omni by Jan. 6 to claim launch-day airdrop delivery.",
-      "url": "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
-      "token": "$VAR"
+      "headline": "Fake $DOGE Mint Nets Attacker $5M in Bridge Exploit",
+      "summary": "An attacker minted two septillion fake $DOGE on the doge.gay bridge and walked off with about $5 million, one of the wildest bridge exploits this month.",
+      "url": "https://www.theblock.co/post/attacker-mints-two-septillion-fake-doge-doge-gay-bridge",
+      "token": "$DOGE"
     },
     {
-      "headline": "$JUP Staking Rewards Extended at Half Rate",
-      "summary": "Jupiter DAO will fund 2027 $JUP staking payouts with 100M tokens from treasury, cutting the rate in half to deter stake-and-short traders.",
-      "url": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
-      "token": "$JUP"
+      "headline": "$GALA Hacker Nets $4.5M, Linked to Fusionist Attack",
+      "summary": "A $GALA exploit yielded $4.5 million, and a researcher tied the attacker to the recent Fusionist bridge hack, suggesting a serial exploiter is active.",
+      "url": "https://www.theblock.co/post/gala-games-hacker-nets-4-5-million-exploit-linked-fusionist-attack",
+      "token": "$GALA"
     },
     {
-      "headline": "$MANTA Network Restarts, Bithumb Still Paused",
-      "summary": "Manta Pacific is back online with user funds safe after the outage, but Bithumb keeps $MANTA deposits and withdrawals frozen until the network stabilizes.",
-      "url": "https://thedefiant.io/news/blockchains/manta-pacific-restarts-but-bithumb-transfers-stay-paused",
-      "token": "$MANTA"
+      "headline": "Audited $EVAA and Panoptic Lose $1.5M in Exploits",
+      "summary": "$EVAA and Panoptic suffered separate exploits despite audits, with combined losses above $1.5 million — a reminder audits aren't bulletproof.",
+      "url": "https://www.theblock.co/post/audited-defi-protocols-panoptic-evaa-lose-over-1-5-million-exploits",
+      "token": "$EVAA"
     },
     {
-      "headline": "$CRV Legacy Pool Drained in $55K Attack",
-      "summary": "Curve says an attacker drained about $55,000 from a legacy pool. Other affected pools are now protected and follow-up attempts have failed.",
-      "url": "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
-      "token": "$CRV"
+      "headline": "$EIGEN Inflation to End as Eigen Labs Pivots to AI",
+      "summary": "Eigen Labs proposed ending $EIGEN token inflation and scaling back crypto operations to focus on AI, a major tokenomics shift for the restaking giant.",
+      "url": "https://www.theblock.co/post/eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-ai",
+      "token": "$EIGEN"
     },
     {
-      "headline": "$ZKL's zkLink Nova to Shut Down Jan. 25",
-      "summary": "zkLink Nova will shut down Jan. 25 with five exit routes for users. The team urges withdrawals before the cutoff as bridge transfers may slow.",
-      "url": "https://thedefiant.io/news/blockchains/zklink-nova-to-shut-down-jan-25-with-five-exit-routes",
-      "token": "$ZKL"
+      "headline": "$ZEC Launches Quantum-Resistant Transparent Addresses",
+      "summary": "$ZEC rolled out quantum-resistant transparent addresses ahead of a planned shielded-transaction upgrade, leading the post-quantum race among privacy coins.",
+      "url": "https://www.theblock.co/post/zcash-launches-quantum-resistant-transparent-addresses",
+      "token": "$ZEC"
     }
   ]
 }
