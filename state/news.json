@@ -1,35 +1,35 @@
 {
-  "date": "28 DEC 2026",
+  "date": "29 DEC 2026",
   "items": [
     {
-      "headline": "Fake $DOGE Mint Nets Attacker $5M in Bridge Exploit",
-      "summary": "An attacker minted two septillion fake $DOGE on the doge.gay bridge and walked off with about $5 million, one of the wildest bridge exploits this month.",
-      "url": "https://www.theblock.co/post/attacker-mints-two-septillion-fake-doge-doge-gay-bridge",
-      "token": "$DOGE"
+      "headline": "$VVV Smashes $37 Coinbase Record as BTC Dips",
+      "summary": "Venice Token $VVV jumped 13.2% to a record $37 on Coinbase while Bitcoin slid 1.5%. The privacy-focused AI token keeps defying the market downturn.",
+      "url": "https://thedefiant.io/news/markets/venice-token-hits-37-coinbase-record-as-bitcoin-falls",
+      "token": "$VVV"
     },
     {
-      "headline": "$GALA Hacker Nets $4.5M, Linked to Fusionist Attack",
-      "summary": "A $GALA exploit yielded $4.5 million, and a researcher tied the attacker to the recent Fusionist bridge hack, suggesting a serial exploiter is active.",
-      "url": "https://www.theblock.co/post/gala-games-hacker-nets-4-5-million-exploit-linked-fusionist-attack",
-      "token": "$GALA"
+      "headline": "$VELO Hack: 220M Tokens Moved From 733 Wallets",
+      "summary": "Velo says unauthorized transfers hit 733 wallets, totaling about 220 million $VELO. Users are urged to revoke old token approvals immediately, even after unstaking.",
+      "url": "https://thedefiant.io/news/hacks/velo-says-unauthorized-transfers-hit-733-wallets",
+      "token": "$VELO"
     },
     {
-      "headline": "Audited $EVAA and Panoptic Lose $1.5M in Exploits",
-      "summary": "$EVAA and Panoptic suffered separate exploits despite audits, with combined losses above $1.5 million — a reminder audits aren't bulletproof.",
-      "url": "https://www.theblock.co/post/audited-defi-protocols-panoptic-evaa-lose-over-1-5-million-exploits",
-      "token": "$EVAA"
+      "headline": "$XEC Warns of Seed Leak in Cashtab Wallet Breach",
+      "summary": "eCash took its Cashtab web wallet offline after a possible seed phrase leak. Anyone who opened the site during a five-hour Sunday window should move funds to a new wallet.",
+      "url": "https://thedefiant.io/news/hacks/ecash-warns-of-possible-seed-phrase-leak-in-cashtab-breach",
+      "token": "$XEC"
     },
     {
-      "headline": "$EIGEN Inflation to End as Eigen Labs Pivots to AI",
-      "summary": "Eigen Labs proposed ending $EIGEN token inflation and scaling back crypto operations to focus on AI, a major tokenomics shift for the restaking giant.",
-      "url": "https://www.theblock.co/post/eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-ai",
-      "token": "$EIGEN"
+      "headline": "$SWRV Stablecoin Pool Hit Twice, $113K Lost",
+      "summary": "Two attacks drained about $112,840 from Swerve Finance's stablecoin pool, per SlowMist. Security firm ExVul warned LPs not to add more funds to the pool.",
+      "url": "https://thedefiant.io/news/hacks/two-attacks-hit-swerve-finance-s-stablecoin-pool",
+      "token": "$SWRV"
     },
     {
-      "headline": "$ZEC Launches Quantum-Resistant Transparent Addresses",
-      "summary": "$ZEC rolled out quantum-resistant transparent addresses ahead of a planned shielded-transaction upgrade, leading the post-quantum race among privacy coins.",
-      "url": "https://www.theblock.co/post/zcash-launches-quantum-resistant-transparent-addresses",
-      "token": "$ZEC"
+      "headline": "$ENA Adds USAT as USDe Backing Asset",
+      "summary": "Ethena approved USAT as a backing and redemption asset for USDe, with a $100M initial cap. The Risk Committee cited thin liquidity and reliance on Anchorage Digital Bank.",
+      "url": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
+      "token": "$ENA"
     }
   ]
 }
