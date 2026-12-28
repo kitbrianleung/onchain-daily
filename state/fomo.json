@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 47183436.2836258,
-      "pct": 1.4497
+      "mcap": 46328623.145437315,
+      "pct": -1.3313
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16814949.484632503,
-      "pct": -2.4335
+      "mcap": 15905114.157960225,
+      "pct": -6.6291
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 28586483.383055277,
-      "pct": 1.072
+      "mcap": 23624679.86321775,
+      "pct": -19.7265
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 82357334.77923334,
-      "pct": -2.8597
+      "mcap": 75823111.92840366,
+      "pct": -7.9141
     },
     {
       "name": "Useless Coin",
       "symbol": "USELESS",
       "label": "USELESS",
       "full": "Useless Coin (USELESS)",
-      "mcap": 126361192.36762111,
-      "pct": -2.2753
-    },
-    {
-      "name": "Anonymous Cat",
-      "symbol": "ZCAT",
-      "label": "ZCAT",
-      "full": "Anonymous Cat (ZCAT)",
-      "mcap": 18957127.976848405,
-      "pct": 12.0421
+      "mcap": 112844604.60808003,
+      "pct": -9.7905
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 9572438.33387975,
-      "pct": -7.3306
+      "mcap": 9134046.007608533,
+      "pct": -7.937
+    },
+    {
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "label": "ZCAT",
+      "full": "Anonymous Cat (ZCAT)",
+      "mcap": 16365291.45244702,
+      "pct": -15.8484
     }
   ],
   "trending": [
-    {
-      "name": "Quantum Inu",
-      "symbol": "",
-      "label": "Quantum Inu",
-      "full": "Quantum Inu",
-      "mcap": 363550.0049944138,
-      "pct": 13063.5428
-    },
     {
       "name": "",
       "symbol": "GMC",
       "label": "GMC",
       "full": " (GMC)",
-      "mcap": 2027905.222189035,
-      "pct": 20616.4466
+      "mcap": 665527.6817359799,
+      "pct": -63.4151
     },
     {
-      "name": "HELP SOMEBODY",
-      "symbol": "HELP",
-      "label": "HELP",
-      "full": "HELP SOMEBODY (HELP)",
-      "mcap": 1113924.327970616,
-      "pct": 6.1239
+      "name": "Pope Leo XIV Dog",
+      "symbol": "Max",
+      "label": "Max",
+      "full": "Pope Leo XIV Dog (Max)",
+      "mcap": 257447.0062119281,
+      "pct": 13185.1187
     },
     {
-      "name": "Baby Hedwig",
-      "symbol": "Hedwig",
-      "label": "Hedwig",
-      "full": "Baby Hedwig (Hedwig)",
-      "mcap": 448776.5637930116,
-      "pct": 26506.6975
+      "name": "Elsa",
+      "symbol": "ELSA",
+      "label": "ELSA",
+      "full": "Elsa",
+      "mcap": 27397875.6740269,
+      "pct": 4.7205
     },
     {
-      "name": "tapp",
-      "symbol": "TAPP",
-      "label": "TAPP",
-      "full": "tapp",
-      "mcap": 327351.433364864,
-      "pct": -66.4662
+      "name": "Black Snape",
+      "symbol": "Snape",
+      "label": "Snape",
+      "full": "Black Snape (Snape)",
+      "mcap": 566743.3034515652,
+      "pct": 256.2852
     },
     {
-      "name": "Kekius Maximus",
-      "symbol": "KEKIUS",
-      "label": "KEKIUS",
-      "full": "Kekius Maximus (KEKIUS)",
-      "mcap": 8581880.711869283,
-      "pct": -2.2477
+      "name": "",
+      "symbol": "",
+      "label": "?",
+      "full": "?",
+      "mcap": 2403636.856237793,
+      "pct": -15.0872
     },
     {
-      "name": "AgenC",
-      "symbol": "AgenC",
-      "label": "AgenC",
-      "full": "AgenC",
-      "mcap": 1758844.254457588,
-      "pct": -7.4257
+      "name": "Skynet",
+      "symbol": "SKYNET",
+      "label": "SKYNET",
+      "full": "Skynet",
+      "mcap": 3576419.009707104,
+      "pct": -16.186
+    },
+    {
+      "name": "Cate",
+      "symbol": "CATE",
+      "label": "CATE",
+      "full": "Cate",
+      "mcap": 15729012.9115763,
+      "pct": -6.3305
     }
   ],
-  "story_image": "fomo/2026-12-27-story.jpg",
-  "post_image": "fomo/2026-12-27-post.jpg"
+  "story_image": "fomo/2026-12-28-story.jpg",
+  "post_image": "fomo/2026-12-28-post.jpg"
 }
