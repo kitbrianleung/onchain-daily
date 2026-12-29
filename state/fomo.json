@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 46328623.145437315,
-      "pct": -1.3313
+      "mcap": 48772198.78058526,
+      "pct": 5.3077
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 15905114.157960225,
-      "pct": -6.6291
+      "mcap": 16882203.189332742,
+      "pct": 8.2002
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 23624679.86321775,
-      "pct": -19.7265
+      "mcap": 26526698.9168399,
+      "pct": 10.3332
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 75823111.92840366,
-      "pct": -7.9141
+      "mcap": 77961568.10373597,
+      "pct": 1.8499
     },
     {
       "name": "Useless Coin",
       "symbol": "USELESS",
       "label": "USELESS",
       "full": "Useless Coin (USELESS)",
-      "mcap": 112844604.60808003,
-      "pct": -9.7905
+      "mcap": 109882443.03878434,
+      "pct": -0.5671
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 9134046.007608533,
-      "pct": -7.937
+      "mcap": 9858161.737802012,
+      "pct": 6.847
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 16365291.45244702,
-      "pct": -15.8484
+      "mcap": 18795809.41654611,
+      "pct": 8.8154
     }
   ],
   "trending": [
+    {
+      "name": "QUANTPERP",
+      "symbol": "QUANT",
+      "label": "QUANT",
+      "full": "QUANTPERP (QUANT)",
+      "mcap": 537026.3743891467,
+      "pct": 31560.3608
+    },
+    {
+      "name": "Live Until 2027",
+      "symbol": "2027",
+      "label": "2027",
+      "full": "Live Until 2027 (2027)",
+      "mcap": 1841804.6438925464,
+      "pct": 384.5885
+    },
+    {
+      "name": "Spoderman Fidel",
+      "symbol": "FIDEL",
+      "label": "FIDEL",
+      "full": "Spoderman Fidel (FIDEL)",
+      "mcap": 173811.24776353998,
+      "pct": 7666.6707
+    },
+    {
+      "name": "PlaysOut",
+      "symbol": "PLAY",
+      "label": "PLAY",
+      "full": "PlaysOut (PLAY)",
+      "mcap": 3456436.696237364,
+      "pct": 24.0591
+    },
     {
       "name": "",
       "symbol": "GMC",
       "label": "GMC",
       "full": " (GMC)",
-      "mcap": 665527.6817359799,
-      "pct": -63.4151
-    },
-    {
-      "name": "Pope Leo XIV Dog",
-      "symbol": "Max",
-      "label": "Max",
-      "full": "Pope Leo XIV Dog (Max)",
-      "mcap": 257447.0062119281,
-      "pct": 13185.1187
-    },
-    {
-      "name": "Elsa",
-      "symbol": "ELSA",
-      "label": "ELSA",
-      "full": "Elsa",
-      "mcap": 27397875.6740269,
-      "pct": 4.7205
-    },
-    {
-      "name": "Black Snape",
-      "symbol": "Snape",
-      "label": "Snape",
-      "full": "Black Snape (Snape)",
-      "mcap": 566743.3034515652,
-      "pct": 256.2852
+      "mcap": 1178149.355450693,
+      "pct": 64.9507
     },
     {
       "name": "",
       "symbol": "",
       "label": "?",
       "full": "?",
-      "mcap": 2403636.856237793,
-      "pct": -15.0872
+      "mcap": 3549869.273664779,
+      "pct": 44.5783
     },
     {
-      "name": "Skynet",
-      "symbol": "SKYNET",
-      "label": "SKYNET",
-      "full": "Skynet",
-      "mcap": 3576419.009707104,
-      "pct": -16.186
-    },
-    {
-      "name": "Cate",
-      "symbol": "CATE",
-      "label": "CATE",
-      "full": "Cate",
-      "mcap": 15729012.9115763,
-      "pct": -6.3305
+      "name": "Opium Bird",
+      "symbol": "OpiumBird",
+      "label": "OpiumBird",
+      "full": "Opium Bird (OpiumBird)",
+      "mcap": 307306.4391103957,
+      "pct": -60.0517
     }
   ],
-  "story_image": "fomo/2026-12-28-story.jpg",
-  "post_image": "fomo/2026-12-28-post.jpg"
+  "story_image": "fomo/2026-12-29-story.jpg",
+  "post_image": "fomo/2026-12-29-post.jpg"
 }
