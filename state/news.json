@@ -2,34 +2,34 @@
   "date": "29 DEC 2026",
   "items": [
     {
-      "headline": "$VVV Smashes $37 Coinbase Record as BTC Dips",
-      "summary": "Venice Token $VVV jumped 13.2% to a record $37 on Coinbase while Bitcoin slid 1.5%. The privacy-focused AI token keeps defying the market downturn.",
-      "url": "https://thedefiant.io/news/markets/venice-token-hits-37-coinbase-record-as-bitcoin-falls",
-      "token": "$VVV"
+      "headline": "Polymarket: Dozens of Fresh Accounts Bet on Cuba Strike",
+      "summary": "A WSJ report flags 61 new Polymarket accounts, 43 of which placed their first-ever bet on a Cuba strike within an hour of signing up — raising insider-trading questions.",
+      "url": "https://thedefiant.io/news/markets/dozens-of-new-polymarket-accounts-bet-on-cuba-strike-wsj",
+      "token": "Polymarket"
     },
     {
-      "headline": "$VELO Hack: 220M Tokens Moved From 733 Wallets",
-      "summary": "Velo says unauthorized transfers hit 733 wallets, totaling about 220 million $VELO. Users are urged to revoke old token approvals immediately, even after unstaking.",
-      "url": "https://thedefiant.io/news/hacks/velo-says-unauthorized-transfers-hit-733-wallets",
-      "token": "$VELO"
+      "headline": "$HBAR Schedules Maintenance, Block Stream Switch Set for Jan 27",
+      "summary": "Hedera clarified its mainnet already runs v0.79.4, with the switch to a single signed block stream data feed planned for Jan. 27 alongside v0.80. $HBAR holders take note.",
+      "url": "https://thedefiant.io/news/blockchains/hedera-schedules-maintenance-not-a-block-stream-switch",
+      "token": "$HBAR"
     },
     {
-      "headline": "$XEC Warns of Seed Leak in Cashtab Wallet Breach",
-      "summary": "eCash took its Cashtab web wallet offline after a possible seed phrase leak. Anyone who opened the site during a five-hour Sunday window should move funds to a new wallet.",
-      "url": "https://thedefiant.io/news/hacks/ecash-warns-of-possible-seed-phrase-leak-in-cashtab-breach",
-      "token": "$XEC"
+      "headline": "$BNB Named in South Korea's $7B North Korea Theft Tally",
+      "summary": "South Korea's spy agency put North Korean crypto theft at roughly $7B in 2026, naming Binance in its tally and warning of more hacks in 2027. $BNB ecosystem on alert.",
+      "url": "https://thedefiant.io/news/hacks/south-korea-puts-north-korean-crypto-theft-at-about-7b",
+      "token": "$BNB"
     },
     {
-      "headline": "$SWRV Stablecoin Pool Hit Twice, $113K Lost",
-      "summary": "Two attacks drained about $112,840 from Swerve Finance's stablecoin pool, per SlowMist. Security firm ExVul warned LPs not to add more funds to the pool.",
-      "url": "https://thedefiant.io/news/hacks/two-attacks-hit-swerve-finance-s-stablecoin-pool",
-      "token": "$SWRV"
+      "headline": "$ARCH Valued at $200M After $35M Velox Acquisition",
+      "summary": "Arch Network acquired crypto quant trading firm Velox for $35 million in a deal valuing the Bitcoin-native protocol at $200 million.",
+      "url": "https://www.theblock.co/post/",
+      "token": "$ARCH"
     },
     {
-      "headline": "$ENA Adds USAT as USDe Backing Asset",
-      "summary": "Ethena approved USAT as a backing and redemption asset for USDe, with a $100M initial cap. The Risk Committee cited thin liquidity and reliance on Anchorage Digital Bank.",
-      "url": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
-      "token": "$ENA"
+      "headline": "Artemis Shuts Down, Hands Off Crypto Data to Token Terminal",
+      "summary": "Crypto analytics platform Artemis closed its dashboard, spreadsheet plug-in and data feeds on Dec. 28, with select protocol pages staying live through April 2027.",
+      "url": "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
+      "token": "Artemis"
     }
   ]
 }
