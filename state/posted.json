@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/markets/inj-surges-27-outpacing-near-and-sei",
-  "https://thedefiant.io/news/defi/jupiter-says-yolo-hit-1-billion-in-volume-in-under-24-hours",
-  "https://thedefiant.io/news/tokens/celestia-s-tia-climbs-59-in-four-weeks-as-blob-demand-slips",
-  "https://thedefiant.io/news/tokens/filecoin-plans-to-shift-block-rewards-toward-paid-storage",
-  "https://thedefiant.io/news/nfts-and-web3/unagi-puts-persona-and-ultimate-champions-up-for-sale-in-liquidation",
   "https://thedefiant.io/news/cefi/sei-perpetual-futures-trade-on-cftc-regulated-og-com-markets",
   "https://thedefiant.io/news/security/near-intents-postmortem-links-3-8-million-exploit-to-deposit-bug",
   "https://thedefiant.io/news/people/kevin-boon-succeeds-evan-cheng-as-mysten-labs-ceo",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/hedera-schedules-maintenance-not-a-block-stream-switch",
   "https://thedefiant.io/news/hacks/south-korea-puts-north-korean-crypto-theft-at-about-7b",
   "https://www.theblock.co/post/",
-  "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff"
+  "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
+  "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+  "https://thedefiant.io/news/hacks/velo-links-token-drain-to-compromised-admin-wallet",
+  "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
+  "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
+  "https://thedefiant.io/news/markets/layerzero-s-zro-hits-an-all-time-low-near-0-51"
  ]
 }
