@@ -1,35 +1,35 @@
 {
-  "date": "29 DEC 2026",
+  "date": "30 DEC 2026",
   "items": [
     {
-      "headline": "Polymarket: Dozens of Fresh Accounts Bet on Cuba Strike",
-      "summary": "A WSJ report flags 61 new Polymarket accounts, 43 of which placed their first-ever bet on a Cuba strike within an hour of signing up — raising insider-trading questions.",
-      "url": "https://thedefiant.io/news/markets/dozens-of-new-polymarket-accounts-bet-on-cuba-strike-wsj",
-      "token": "Polymarket"
+      "headline": "$INIT Chain Dies After $6.8M in Exploits, Moves to Ethereum",
+      "summary": "Initia is sunsetting its Layer 1 after three hacks drained ~$6.8M. $INIT will migrate to Ethereum, with asset claims planned for January 2027.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "token": "$INIT"
     },
     {
-      "headline": "$HBAR Schedules Maintenance, Block Stream Switch Set for Jan 27",
-      "summary": "Hedera clarified its mainnet already runs v0.79.4, with the switch to a single signed block stream data feed planned for Jan. 27 alongside v0.80. $HBAR holders take note.",
-      "url": "https://thedefiant.io/news/blockchains/hedera-schedules-maintenance-not-a-block-stream-switch",
-      "token": "$HBAR"
+      "headline": "$VELO Drain Tied to Compromised Admin Wallet",
+      "summary": "Velo says ~220M $VELO moved without authorization via a compromised admin wallet. Users are urged to revoke approvals for the affected contract.",
+      "url": "https://thedefiant.io/news/hacks/velo-links-token-drain-to-compromised-admin-wallet",
+      "token": "$VELO"
     },
     {
-      "headline": "$BNB Named in South Korea's $7B North Korea Theft Tally",
-      "summary": "South Korea's spy agency put North Korean crypto theft at roughly $7B in 2026, naming Binance in its tally and warning of more hacks in 2027. $BNB ecosystem on alert.",
-      "url": "https://thedefiant.io/news/hacks/south-korea-puts-north-korean-crypto-theft-at-about-7b",
-      "token": "$BNB"
+      "headline": "$INJ Opens Frontier Post-Quantum Testnet",
+      "summary": "Injective's Frontier testnet lets users rotate signing keys without moving assets or closing positions. All launch validators backed both signature schemes.",
+      "url": "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
+      "token": "$INJ"
     },
     {
-      "headline": "$ARCH Valued at $200M After $35M Velox Acquisition",
-      "summary": "Arch Network acquired crypto quant trading firm Velox for $35 million in a deal valuing the Bitcoin-native protocol at $200 million.",
-      "url": "https://www.theblock.co/post/",
-      "token": "$ARCH"
+      "headline": "$STRK Poll Backs Bitcoin Mining for New Chain",
+      "summary": "A Starknet community poll favors letting Bitcoin miners earn $STRK with the same compute work. The non-binding vote doesn't authorize a launch yet.",
+      "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
+      "token": "$STRK"
     },
     {
-      "headline": "Artemis Shuts Down, Hands Off Crypto Data to Token Terminal",
-      "summary": "Crypto analytics platform Artemis closed its dashboard, spreadsheet plug-in and data feeds on Dec. 28, with select protocol pages staying live through April 2027.",
-      "url": "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
-      "token": "Artemis"
+      "headline": "$ZRO Hits All-Time Low Near $0.51",
+      "summary": "LayerZero's $ZRO has halved since Nov. 25. ATLAS would need ~$177M in daily volume for buybacks to match Zero's staking issuance target.",
+      "url": "https://thedefiant.io/news/markets/layerzero-s-zro-hits-an-all-time-low-near-0-51",
+      "token": "$ZRO"
     }
   ]
 }
