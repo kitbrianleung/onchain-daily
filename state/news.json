@@ -2,34 +2,34 @@
   "date": "30 DEC 2026",
   "items": [
     {
-      "headline": "$INIT Chain Dies After $6.8M in Exploits, Moves to Ethereum",
-      "summary": "Initia is sunsetting its Layer 1 after three hacks drained ~$6.8M. $INIT will migrate to Ethereum, with asset claims planned for January 2027.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "token": "$INIT"
+      "headline": "Coinbase Estimates $87.5M Loss From $SOL Deposit Bug",
+      "summary": "Coinbase says an attacker withdrew company funds against $SOL deposits it never received, estimating an $87.5M loss. The flaw is patched and no customer funds were affected.",
+      "url": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
+      "token": "$SOL"
     },
     {
-      "headline": "$VELO Drain Tied to Compromised Admin Wallet",
-      "summary": "Velo says ~220M $VELO moved without authorization via a compromised admin wallet. Users are urged to revoke approvals for the affected contract.",
-      "url": "https://thedefiant.io/news/hacks/velo-links-token-drain-to-compromised-admin-wallet",
-      "token": "$VELO"
+      "headline": "21Shares to Wind Down $DOGE, $SOL and $ETH ETFs",
+      "summary": "21Shares will liquidate its US $DOGE, $ETH and $SOL ETFs. Trading is expected to end Jan. 28, with remaining shares cashed out at the funds' Feb. 4 net asset value.",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+      "token": "$DOGE"
     },
     {
-      "headline": "$INJ Opens Frontier Post-Quantum Testnet",
-      "summary": "Injective's Frontier testnet lets users rotate signing keys without moving assets or closing positions. All launch validators backed both signature schemes.",
-      "url": "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
-      "token": "$INJ"
+      "headline": "BlackRock's $IBIT Options Rival Four Crypto Exchanges",
+      "summary": "BlackRock's $IBIT made up roughly half of the open interest in Glassnode's comparison, putting a single US-listed product on par with four crypto exchanges combined.",
+      "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+      "token": "$IBIT"
     },
     {
-      "headline": "$STRK Poll Backs Bitcoin Mining for New Chain",
-      "summary": "A Starknet community poll favors letting Bitcoin miners earn $STRK with the same compute work. The non-binding vote doesn't authorize a launch yet.",
-      "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
-      "token": "$STRK"
+      "headline": "Kalshi Loses Bid to Dismiss Massachusetts Betting Suit",
+      "summary": "A Massachusetts judge denied Kalshi's motion to dismiss the state's complaint, which alleges the prediction market illegally offered sports betting.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+      "token": "Kalshi"
     },
     {
-      "headline": "$ZRO Hits All-Time Low Near $0.51",
-      "summary": "LayerZero's $ZRO has halved since Nov. 25. ATLAS would need ~$177M in daily volume for buybacks to match Zero's staking issuance target.",
-      "url": "https://thedefiant.io/news/markets/layerzero-s-zro-hits-an-all-time-low-near-0-51",
-      "token": "$ZRO"
+      "headline": "Brazil's 24-Hour Hold on $BTC Transfers Starts Jan. 1",
+      "summary": "Brazil's new rule starts the 24-hour clock when funds arrive, not when a customer asks to withdraw. The $10,000 threshold on $BTC and other crypto can be hit in one transaction or over a day.",
+      "url": "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1",
+      "token": "$BTC"
     }
   ]
 }
