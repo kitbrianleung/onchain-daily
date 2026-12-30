@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/cefi/sei-perpetual-futures-trade-on-cftc-regulated-og-com-markets",
-  "https://thedefiant.io/news/security/near-intents-postmortem-links-3-8-million-exploit-to-deposit-bug",
-  "https://thedefiant.io/news/people/kevin-boon-succeeds-evan-cheng-as-mysten-labs-ceo",
-  "https://www.theblock.co/news/business/2026-10-15-ripple-prime-rwa-swaps-perpetual-futures-hyperliquid-418681",
-  "https://thedefiant.io/podcasts-and-videos/podcast/strk-s-l1-bet-eli-ben-sasson-on-starknet-s-exit-plan",
   "https://thedefiant.io/news/tokens/celestia-s-tia-jumps-23-in-a-day-extending-four-week-rally",
   "https://coinfomania.com/morpho-launches-onchain-credit-network/",
   "https://coinfomania.com/curve-borrowing-feature-for-lps/",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/hacks/velo-links-token-drain-to-compromised-admin-wallet",
   "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
   "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
-  "https://thedefiant.io/news/markets/layerzero-s-zro-hits-an-all-time-low-near-0-51"
+  "https://thedefiant.io/news/markets/layerzero-s-zro-hits-an-all-time-low-near-0-51",
+  "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
+  "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+  "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+  "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+  "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1"
  ]
 }
