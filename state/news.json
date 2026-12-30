@@ -1,35 +1,35 @@
 {
-  "date": "30 DEC 2026",
+  "date": "31 DEC 2026",
   "items": [
     {
-      "headline": "Coinbase Estimates $87.5M Loss From $SOL Deposit Bug",
-      "summary": "Coinbase says an attacker withdrew company funds against $SOL deposits it never received, estimating an $87.5M loss. The flaw is patched and no customer funds were affected.",
-      "url": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
-      "token": "$SOL"
+      "headline": "$TAO Recovers 91K Tokens After Network Halt",
+      "summary": "Bittensor co-founder Const says 91,000 $TAO has been recovered after the exploit, pledging to compensate users for unrecovered funds. The network remained paused Wednesday morning.",
+      "url": "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered",
+      "token": "$TAO"
     },
     {
-      "headline": "21Shares to Wind Down $DOGE, $SOL and $ETH ETFs",
-      "summary": "21Shares will liquidate its US $DOGE, $ETH and $SOL ETFs. Trading is expected to end Jan. 28, with remaining shares cashed out at the funds' Feb. 4 net asset value.",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
-      "token": "$DOGE"
+      "headline": "$LDO Post-Quantum Vote Set for Jan 11",
+      "summary": "Lido DAO will vote Jan 11 on a post-quantum key switch, forcing validators to upgrade or exit. A big governance moment for $LDO holders.",
+      "url": "https://bsc.news/lido-dao-ldo-post-quantum-vote-jan-11-validators",
+      "token": "$LDO"
     },
     {
-      "headline": "BlackRock's $IBIT Options Rival Four Crypto Exchanges",
-      "summary": "BlackRock's $IBIT made up roughly half of the open interest in Glassnode's comparison, putting a single US-listed product on par with four crypto exchanges combined.",
-      "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
-      "token": "$IBIT"
+      "headline": "Panoptic Exploit Losses Hit $438K Across 3 Chains",
+      "summary": "Options protocol Panoptic put exploit losses at $438,000 across three chains, with vaults retaining just 10-35% of pre-attack value. No compensation commitment yet for $PANOPTIC users.",
+      "url": "https://thedefiant.io/news/hacks/panoptic-puts-exploit-losses-at-438-000-across-three-chains",
+      "token": "$PANOPTIC"
     },
     {
-      "headline": "Kalshi Loses Bid to Dismiss Massachusetts Betting Suit",
-      "summary": "A Massachusetts judge denied Kalshi's motion to dismiss the state's complaint, which alleges the prediction market illegally offered sports betting.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-      "token": "Kalshi"
+      "headline": "Base Doubles Share of Spot DEX Volume",
+      "summary": "Trading on Coinbase's Base network rose 17% year-over-year, more than doubling its share of spot DEX volume as activity on rival chains collapsed.",
+      "url": "https://thedefiant.io/news/defi/base-more-than-doubles-its-share-of-spot-dex-volume",
+      "token": "$BASE"
     },
     {
-      "headline": "Brazil's 24-Hour Hold on $BTC Transfers Starts Jan. 1",
-      "summary": "Brazil's new rule starts the 24-hour clock when funds arrive, not when a customer asks to withdraw. The $10,000 threshold on $BTC and other crypto can be hit in one transaction or over a day.",
-      "url": "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1",
-      "token": "$BTC"
+      "headline": "$ZCHF Warns of Unlimited 0x Approvals",
+      "summary": "Frankencoin flagged 72 Ethereum addresses with unlimited $ZCHF spending approvals, urging users to revoke permissions before receiving more tokens. No funds were at risk at the time.",
+      "url": "https://thedefiant.io/news/security/frankencoin-warns-of-unlimited-0x-approvals-for-zchf",
+      "token": "$ZCHF"
     }
   ]
 }
