@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 48772198.78058526,
-      "pct": 5.3077
+      "mcap": 51680291.81524737,
+      "pct": 5.6159
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16882203.189332742,
-      "pct": 8.2002
+      "mcap": 16686671.356929958,
+      "pct": -1.9218
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 26526698.9168399,
-      "pct": 10.3332
-    },
-    {
-      "name": "Pons",
-      "symbol": "PONS",
-      "label": "PONS",
-      "full": "Pons",
-      "mcap": 77961568.10373597,
-      "pct": 1.8499
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 109882443.03878434,
-      "pct": -0.5671
-    },
-    {
-      "name": "Super Inu",
-      "symbol": "SI",
-      "label": "SI",
-      "full": "Super Inu (SI)",
-      "mcap": 9858161.737802012,
-      "pct": 6.847
+      "mcap": 27770611.621557478,
+      "pct": 9.0023
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 18795809.41654611,
-      "pct": 8.8154
+      "mcap": 26457587.536725778,
+      "pct": 43.4022
+    },
+    {
+      "name": "Pons",
+      "symbol": "PONS",
+      "label": "PONS",
+      "full": "Pons",
+      "mcap": 80489517.65781091,
+      "pct": 3.1927
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 111259200.15324982,
+      "pct": 1.7883
+    },
+    {
+      "name": "Super Inu",
+      "symbol": "SI",
+      "label": "SI",
+      "full": "Super Inu (SI)",
+      "mcap": 9949686.913355548,
+      "pct": 0.5439
     }
   ],
   "trending": [
     {
-      "name": "QUANTPERP",
-      "symbol": "QUANT",
-      "label": "QUANT",
-      "full": "QUANTPERP (QUANT)",
-      "mcap": 537026.3743891467,
-      "pct": 31560.3608
+      "name": "AI News Network",
+      "symbol": "AINN",
+      "label": "AINN",
+      "full": "AI News Network (AINN)",
+      "mcap": 1127560.823547209,
+      "pct": 69299.8443
+    },
+    {
+      "name": "Pope Leo XIV Dog",
+      "symbol": "Max",
+      "label": "Max",
+      "full": "Pope Leo XIV Dog (Max)",
+      "mcap": 2442008.743481021,
+      "pct": 1122.4639
     },
     {
       "name": "Live Until 2027",
       "symbol": "2027",
       "label": "2027",
       "full": "Live Until 2027 (2027)",
-      "mcap": 1841804.6438925464,
-      "pct": 384.5885
+      "mcap": 1112833.973671486,
+      "pct": -33.1994
     },
     {
-      "name": "Spoderman Fidel",
-      "symbol": "FIDEL",
-      "label": "FIDEL",
-      "full": "Spoderman Fidel (FIDEL)",
-      "mcap": 173811.24776353998,
-      "pct": 7666.6707
+      "name": "AgenC",
+      "symbol": "AgenC",
+      "label": "AgenC",
+      "full": "AgenC",
+      "mcap": 1723734.141308051,
+      "pct": 58.6332
     },
     {
-      "name": "PlaysOut",
-      "symbol": "PLAY",
-      "label": "PLAY",
-      "full": "PlaysOut (PLAY)",
-      "mcap": 3456436.696237364,
-      "pct": 24.0591
+      "name": "Blood Client",
+      "symbol": "BLOOD",
+      "label": "BLOOD",
+      "full": "Blood Client (BLOOD)",
+      "mcap": 252779.1643614169,
+      "pct": 246.862
     },
     {
-      "name": "",
-      "symbol": "GMC",
-      "label": "GMC",
-      "full": " (GMC)",
-      "mcap": 1178149.355450693,
-      "pct": 64.9507
+      "name": "Mollop",
+      "symbol": "MOLLOP",
+      "label": "MOLLOP",
+      "full": "Mollop",
+      "mcap": 263745.5139419572,
+      "pct": 582.7804
     },
     {
       "name": "",
       "symbol": "",
       "label": "?",
       "full": "?",
-      "mcap": 3549869.273664779,
-      "pct": 44.5783
-    },
-    {
-      "name": "Opium Bird",
-      "symbol": "OpiumBird",
-      "label": "OpiumBird",
-      "full": "Opium Bird (OpiumBird)",
-      "mcap": 307306.4391103957,
-      "pct": -60.0517
+      "mcap": 4065600.062186271,
+      "pct": 35.822
     }
   ],
-  "story_image": "fomo/2026-12-29-story.jpg",
-  "post_image": "fomo/2026-12-29-post.jpg"
+  "story_image": "fomo/2026-12-30-story.jpg",
+  "post_image": "fomo/2026-12-30-post.jpg"
 }
