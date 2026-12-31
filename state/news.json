@@ -1,35 +1,35 @@
 {
-  "date": "31 DEC 2026",
+  "date": "01 JAN 2027",
   "items": [
     {
-      "headline": "$TAO Recovers 91K Tokens After Network Halt",
-      "summary": "Bittensor co-founder Const says 91,000 $TAO has been recovered after the exploit, pledging to compensate users for unrecovered funds. The network remained paused Wednesday morning.",
-      "url": "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered",
+      "headline": "$PUMP Perps Volume Explodes 6.6x on Hyperliquid",
+      "summary": "Pump.fun's co-founder says trades routed to Hyperliquid hit $4B over 35 days, up from $1B over 58 days. The memecoin launchpad's perps business is surging.",
+      "url": "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume",
+      "token": "$PUMP"
+    },
+    {
+      "headline": "$TAO Theft: Devs Skipped Fix Before 229K Token Hack",
+      "summary": "Bittensor's foundation admits developers hadn't applied a released security fix when attackers exploited a wallet migration flaw to steal 229,000 $TAO.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
       "token": "$TAO"
     },
     {
-      "headline": "$LDO Post-Quantum Vote Set for Jan 11",
-      "summary": "Lido DAO will vote Jan 11 on a post-quantum key switch, forcing validators to upgrade or exit. A big governance moment for $LDO holders.",
-      "url": "https://bsc.news/lido-dao-ldo-post-quantum-vote-jan-11-validators",
-      "token": "$LDO"
+      "headline": "$MORPHO TVL Jumps 56% on X Layer as Rivals Slip",
+      "summary": "Morpho's value locked surged 56% on X Layer in a week and held flat on Stable, even as the lending protocol's total TVL declined.",
+      "url": "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
+      "token": "$MORPHO"
     },
     {
-      "headline": "Panoptic Exploit Losses Hit $438K Across 3 Chains",
-      "summary": "Options protocol Panoptic put exploit losses at $438,000 across three chains, with vaults retaining just 10-35% of pre-attack value. No compensation commitment yet for $PANOPTIC users.",
-      "url": "https://thedefiant.io/news/hacks/panoptic-puts-exploit-losses-at-438-000-across-three-chains",
-      "token": "$PANOPTIC"
+      "headline": "$ENA's USDe Supply Booms on Avalanche and Base",
+      "summary": "Ethena's USDe circulation jumped 171% on Avalanche and 339% on Base over 30 days, with lending contracts holding large balances on both networks.",
+      "url": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
+      "token": "$ENA"
     },
     {
-      "headline": "Base Doubles Share of Spot DEX Volume",
-      "summary": "Trading on Coinbase's Base network rose 17% year-over-year, more than doubling its share of spot DEX volume as activity on rival chains collapsed.",
-      "url": "https://thedefiant.io/news/defi/base-more-than-doubles-its-share-of-spot-dex-volume",
-      "token": "$BASE"
-    },
-    {
-      "headline": "$ZCHF Warns of Unlimited 0x Approvals",
-      "summary": "Frankencoin flagged 72 Ethereum addresses with unlimited $ZCHF spending approvals, urging users to revoke permissions before receiving more tokens. No funds were at risk at the time.",
-      "url": "https://thedefiant.io/news/security/frankencoin-warns-of-unlimited-0x-approvals-for-zchf",
-      "token": "$ZCHF"
+      "headline": "$RAIL Users Urged to Exit by Ethereum's Justin Drake",
+      "summary": "Justin Drake is now telling RAILGUN and Privacy Pools users to withdraw funds, escalating a Dec. 6 advisory — without publishing proof of a break.",
+      "url": "https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit",
+      "token": "$RAIL"
     }
   ]
 }
