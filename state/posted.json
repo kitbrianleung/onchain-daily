@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/blockchains/injective-activates-fixed-gas-costs-for-exchange-transactions",
-  "https://coinfomania.com/fetch-ai-launches-asi-one-app-store/",
-  "https://coingape.com/gemini-co-founder-calls-zcash-still-early-as-zec-becomes-top-choice-for-laundering/",
-  "https://u.today/152-million-shib-tokens-sent-to-dead-wallets-from-coinbase-uncovered",
-  "https://neonewstoday.com/games/neo-news-today-launches-neo-hodlers-survival-game-for-neo-mainnets-10th-anniversary/",
   "https://thedefiant.io/news/hacks/qubic-halts-network-after-1-3-million-wallet-drain",
   "https://thedefiant.io/news/hacks/cysic-halts-bridge-after-unauthorized-mint-of-10-million-cys",
   "https://crypto.news/",
@@ -599,6 +594,11 @@
   "https://bsc.news/lido-dao-ldo-post-quantum-vote-jan-11-validators",
   "https://thedefiant.io/news/hacks/panoptic-puts-exploit-losses-at-438-000-across-three-chains",
   "https://thedefiant.io/news/defi/base-more-than-doubles-its-share-of-spot-dex-volume",
-  "https://thedefiant.io/news/security/frankencoin-warns-of-unlimited-0x-approvals-for-zchf"
+  "https://thedefiant.io/news/security/frankencoin-warns-of-unlimited-0x-approvals-for-zchf",
+  "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume",
+  "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+  "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
+  "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
+  "https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit"
  ]
 }
