@@ -1,35 +1,35 @@
 {
-  "date": "01 JAN 2027",
+  "date": "02 JAN 2027",
   "items": [
     {
-      "headline": "$ZEC Posts Best Daily Close vs Bitcoin Since 2018",
-      "summary": "$ZEC rose about 25% in the final week of 2026 while $BTC gained just 0.3%, marking its strongest daily close against Bitcoin since 2018.",
-      "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
-      "token": "$ZEC"
+      "headline": "Polymarket Hit by Deposit & Withdrawal Outages",
+      "summary": "Polymarket reported disruptions to $SOL and $CASH deposits on Solana, plus deposits from Tron and HyperEVM, while it worked on a fix.",
+      "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+      "token": "Polymarket"
     },
     {
-      "headline": "NSA Quantum Warning Puts $QRL Back in Focus",
-      "summary": "The NSA urged urgent migration away from elliptic-curve cryptography, renewing attention on quantum-resistant altcoin narratives such as $QRL.",
-      "url": "https://www.theblock.co/post/nsa-follow-up-notice-elliptic-curve-post-quantum-migration",
-      "token": "$QRL"
+      "headline": "$TON Targets March for Post-Quantum Upgrade",
+      "summary": "TON Core plans a post-quantum consensus upgrade, with testnet rollout Feb. 28 and a March 31 mainnet target pending validator approval.",
+      "url": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+      "token": "$TON"
     },
     {
-      "headline": "$ETH BN254 Use Is Just 0.17% in One-Week Scan",
-      "summary": "A one-week $ETH sample found only 415 transactions touched the BN254 pairing check, with 35 contracts calling it directly.",
-      "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
-      "token": "$ETH"
+      "headline": "$NEAR to Deprecate Smart Contract Crypto Functions",
+      "summary": "$NEAR plans to warn developers using BN254 or BLS12-381 functions via an SDK patch, though no onchain disable date is set yet.",
+      "url": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
+      "token": "$NEAR"
     },
     {
-      "headline": "$BTC Ends 2026 With Second Straight Annual Loss",
-      "summary": "$BTC fell 43.6% in 2026 on Coinbase, ending near $49,310 and sitting 47.2% below its 2024 close.",
-      "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
-      "token": "$BTC"
+      "headline": "$AAVE DAO Sets Support Rules for Forks",
+      "summary": "$AAVE DAO adopted new support rules: Horizon keeps full backing, while forks modifying code or violating licenses lose default security patches.",
+      "url": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+      "token": "$AAVE"
     },
     {
-      "headline": "$RIVER AI Drops 2.66T-Parameter Base Model",
-      "summary": "River AI released River-1-Base for commercial use under its own license, with a 5.32TB download before memory loading.",
-      "url": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
-      "token": "$RIVER"
+      "headline": "Kalshi Fined $120K a Day for Contempt",
+      "summary": "A Washington judge fined Kalshi $120,000 daily for contempt, with fines potentially halved if compliance is approved by Jan. 19.",
+      "url": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+      "token": "Kalshi"
     }
   ]
 }
