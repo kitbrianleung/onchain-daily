@@ -2,34 +2,34 @@
   "date": "01 JAN 2027",
   "items": [
     {
-      "headline": "$PUMP Perps Volume Explodes 6.6x on Hyperliquid",
-      "summary": "Pump.fun's co-founder says trades routed to Hyperliquid hit $4B over 35 days, up from $1B over 58 days. The memecoin launchpad's perps business is surging.",
-      "url": "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume",
-      "token": "$PUMP"
+      "headline": "$ZEC Posts Best Daily Close vs Bitcoin Since 2018",
+      "summary": "$ZEC rose about 25% in the final week of 2026 while $BTC gained just 0.3%, marking its strongest daily close against Bitcoin since 2018.",
+      "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+      "token": "$ZEC"
     },
     {
-      "headline": "$TAO Theft: Devs Skipped Fix Before 229K Token Hack",
-      "summary": "Bittensor's foundation admits developers hadn't applied a released security fix when attackers exploited a wallet migration flaw to steal 229,000 $TAO.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-      "token": "$TAO"
+      "headline": "NSA Quantum Warning Puts $QRL Back in Focus",
+      "summary": "The NSA urged urgent migration away from elliptic-curve cryptography, renewing attention on quantum-resistant altcoin narratives such as $QRL.",
+      "url": "https://www.theblock.co/post/nsa-follow-up-notice-elliptic-curve-post-quantum-migration",
+      "token": "$QRL"
     },
     {
-      "headline": "$MORPHO TVL Jumps 56% on X Layer as Rivals Slip",
-      "summary": "Morpho's value locked surged 56% on X Layer in a week and held flat on Stable, even as the lending protocol's total TVL declined.",
-      "url": "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
-      "token": "$MORPHO"
+      "headline": "$ETH BN254 Use Is Just 0.17% in One-Week Scan",
+      "summary": "A one-week $ETH sample found only 415 transactions touched the BN254 pairing check, with 35 contracts calling it directly.",
+      "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+      "token": "$ETH"
     },
     {
-      "headline": "$ENA's USDe Supply Booms on Avalanche and Base",
-      "summary": "Ethena's USDe circulation jumped 171% on Avalanche and 339% on Base over 30 days, with lending contracts holding large balances on both networks.",
-      "url": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
-      "token": "$ENA"
+      "headline": "$BTC Ends 2026 With Second Straight Annual Loss",
+      "summary": "$BTC fell 43.6% in 2026 on Coinbase, ending near $49,310 and sitting 47.2% below its 2024 close.",
+      "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+      "token": "$BTC"
     },
     {
-      "headline": "$RAIL Users Urged to Exit by Ethereum's Justin Drake",
-      "summary": "Justin Drake is now telling RAILGUN and Privacy Pools users to withdraw funds, escalating a Dec. 6 advisory — without publishing proof of a break.",
-      "url": "https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit",
-      "token": "$RAIL"
+      "headline": "$RIVER AI Drops 2.66T-Parameter Base Model",
+      "summary": "River AI released River-1-Base for commercial use under its own license, with a 5.32TB download before memory loading.",
+      "url": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+      "token": "$RIVER"
     }
   ]
 }
