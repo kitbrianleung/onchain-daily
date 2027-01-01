@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "most_held": [
     {
       "name": "STONK",
       "symbol": "STONK",
       "label": "STONK",
       "full": "STONK",
-      "mcap": 54185694.48356591,
-      "pct": 14.6739
+      "mcap": 49074552.38867326,
+      "pct": -5.5104
     },
     {
       "name": "Cate",
       "symbol": "CATE",
       "label": "CATE",
       "full": "Cate",
-      "mcap": 16365110.899030557,
-      "pct": -2.3093
+      "mcap": 15778666.398230795,
+      "pct": -6.4269
     },
     {
       "name": "Artificial Inu",
       "symbol": "AI",
       "label": "AI",
       "full": "Artificial Inu (AI)",
-      "mcap": 28452035.09138246,
-      "pct": 14.5522
+      "mcap": 28899596.26962426,
+      "pct": -4.4492
     },
     {
       "name": "Anonymous Cat",
       "symbol": "ZCAT",
       "label": "ZCAT",
       "full": "Anonymous Cat (ZCAT)",
-      "mcap": 26749988.84284507,
-      "pct": 41.3971
+      "mcap": 29168927.564417575,
+      "pct": 16.1168
     },
     {
       "name": "Pons",
       "symbol": "PONS",
       "label": "PONS",
       "full": "Pons",
-      "mcap": 81468834.06849578,
-      "pct": 0.5617
-    },
-    {
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "label": "USELESS",
-      "full": "Useless Coin (USELESS)",
-      "mcap": 112281691.10567184,
-      "pct": 4.7532
+      "mcap": 75774816.80497023,
+      "pct": -3.5672
     },
     {
       "name": "Super Inu",
       "symbol": "SI",
       "label": "SI",
       "full": "Super Inu (SI)",
-      "mcap": 10177448.67898473,
-      "pct": 4.5337
+      "mcap": 9534498.179809581,
+      "pct": -13.1813
+    },
+    {
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "label": "USELESS",
+      "full": "Useless Coin (USELESS)",
+      "mcap": 102845981.75827649,
+      "pct": -12.9103
     }
   ],
   "trending": [
-    {
-      "name": "rat-sdk",
-      "symbol": "RAT",
-      "label": "RAT",
-      "full": "rat-sdk (RAT)",
-      "mcap": 204507.9313344098,
-      "pct": 2616.8968
-    },
     {
       "name": "Pope Leo XIV Dog",
       "symbol": "Max",
       "label": "Max",
       "full": "Pope Leo XIV Dog (Max)",
-      "mcap": 3025652.177528018,
-      "pct": 74.9276
+      "mcap": 2932120.704549343,
+      "pct": -23.9997
     },
     {
-      "name": "Peanut the Squirrel",
-      "symbol": "Pnut",
-      "label": "Pnut",
-      "full": "Peanut the Squirrel (Pnut)",
-      "mcap": 2706064.994769633,
-      "pct": -41.666
+      "name": "Self Aware Meme",
+      "symbol": "SAM",
+      "label": "SAM",
+      "full": "Self Aware Meme (SAM)",
+      "mcap": 449344.3930571075,
+      "pct": 181.7807
     },
     {
-      "name": "Market Maker",
-      "symbol": "MM",
-      "label": "MM",
-      "full": "Market Maker (MM)",
-      "mcap": 190685.3650925574,
-      "pct": 8505.8336
+      "name": "",
+      "symbol": "",
+      "label": "?",
+      "full": "?",
+      "mcap": 753287.0207270583,
+      "pct": -27.1122
     },
     {
-      "name": "three.ws",
-      "symbol": "three",
-      "label": "three",
-      "full": "three.ws (three)",
-      "mcap": 1155502.854655585,
-      "pct": 73.325
+      "name": "leanboy",
+      "symbol": "LEANBOY",
+      "label": "LEANBOY",
+      "full": "leanboy",
+      "mcap": 585225.768290747,
+      "pct": 36089.1632
     },
     {
-      "name": "AI News Network",
-      "symbol": "AINN",
-      "label": "AINN",
-      "full": "AI News Network (AINN)",
-      "mcap": 600298.6422930127,
-      "pct": 37159.9079
+      "name": "Opium Bird",
+      "symbol": "OpiumBird",
+      "label": "OpiumBird",
+      "full": "Opium Bird (OpiumBird)",
+      "mcap": 403819.4531785334,
+      "pct": -8.6519
     },
     {
-      "name": "Live Until 2027",
-      "symbol": "2027",
-      "label": "2027",
-      "full": "Live Until 2027 (2027)",
-      "mcap": 865350.6677930328,
-      "pct": -57.5582
+      "name": "",
+      "symbol": "GMC",
+      "label": "GMC",
+      "full": " (GMC)",
+      "mcap": 738625.9985805367,
+      "pct": 55.1103
+    },
+    {
+      "name": "AgenC",
+      "symbol": "AgenC",
+      "label": "AgenC",
+      "full": "AgenC",
+      "mcap": 1782020.267620731,
+      "pct": 7.4855
     }
   ],
-  "story_image": "fomo/2026-12-31-story.jpg",
-  "post_image": "fomo/2026-12-31-post.jpg"
+  "story_image": "fomo/2027-01-01-story.jpg",
+  "post_image": "fomo/2027-01-01-post.jpg"
 }
