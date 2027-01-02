@@ -1,10 +1,5 @@
 {
  "used_urls": [
-  "https://thedefiant.io/news/defi/pump-fun-adds-pre-ipo-tokens-to-its-launch-pairings",
-  "https://thedefiant.io/news/defi/lighter-launches-btc-and-eth-binary-options-on-core",
-  "https://thedefiant.io/news/markets/strk-sinks-38-in-a-week-as-starknet-rally-reverses",
-  "https://thedefiant.io/news/security/thorchain-keeps-zec-swaps-halted-after-bug-triggers-vault-slash",
-  "https://thedefiant.io/news/tokens/maple-s-syrup-slides-24-in-a-week-underperforming-bitcoin-and-ether",
   "https://thedefiant.io/news/tokens/papertrade-keeps-paper-non-transferable-citing-perp-attack-risks",
   "https://thedefiant.io/news/defi/frax-announces-six-currency-fx-lineup-on-aerodrome",
   "https://thedefiant.io/news/security/thorchain-targets-rujira-restart-with-v3-21-exploit-fix",
@@ -599,6 +594,11 @@
   "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
   "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
   "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
-  "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt"
+  "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+  "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+  "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+  "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+  "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+  "https://www.theblock.co/news/defi"
  ]
 }
