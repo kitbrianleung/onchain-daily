@@ -125,3 +125,12 @@ Known weaknesses to fix as we go:
    collabs on explainer Reels where the project benefits.
 4. No Highlights yet. Once franchises have 3+ posts each, pin the best
    and build Highlights per franchise if the tooling allows.
+
+## Approval-card budget
+
+Instagram write actions are Ask-or-Decline only; there is no global
+Allow, and the owner should not be clicking through batches of cards.
+So: no routine following (only projects we cover/collab with, max
+2/week, inside scheduled runs), replies batched into the scheduled
+runs, and publishes kept to the two daily slots. Every card the owner
+sees should be for something that actually moves the account.
