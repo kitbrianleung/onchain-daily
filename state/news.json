@@ -2,34 +2,34 @@
   "date": "02 JAN 2027",
   "items": [
     {
-      "headline": "Polymarket Hit by Deposit & Withdrawal Outages",
-      "summary": "Polymarket reported disruptions to $SOL and $CASH deposits on Solana, plus deposits from Tron and HyperEVM, while it worked on a fix.",
-      "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
-      "token": "Polymarket"
+      "headline": "$ENS v2 Now Handles New .eth Registrations",
+      "summary": "ENSv2 is live for new .eth registrations on Ethereum, with migration optional for reserved names and a 28-day renewal grace period. A fresh Web3 identity upgrade drawing attention to $ENS.",
+      "url": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+      "token": "$ENS"
     },
     {
-      "headline": "$TON Targets March for Post-Quantum Upgrade",
-      "summary": "TON Core plans a post-quantum consensus upgrade, with testnet rollout Feb. 28 and a March 31 mainnet target pending validator approval.",
-      "url": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
-      "token": "$TON"
+      "headline": "$ZEC Shielded Share More Than Doubles",
+      "summary": "ZecBlock data puts the year-end shielded transaction share near 49%, even as ZEC held in shielded pools slipped. Privacy usage for $ZEC keeps climbing despite market chop.",
+      "url": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+      "token": "$ZEC"
     },
     {
-      "headline": "$NEAR to Deprecate Smart Contract Crypto Functions",
-      "summary": "$NEAR plans to warn developers using BN254 or BLS12-381 functions via an SDK patch, though no onchain disable date is set yet.",
-      "url": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
-      "token": "$NEAR"
+      "headline": "Alby Shuts Systems After Breach, $BTC Funds Eyed",
+      "summary": "Bitcoin wallet provider Alby said it shut down systems after a breach affecting hosted Alby Hubs, without confirming whether user $BTC was taken. A fresh security scare for Lightning users.",
+      "url": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+      "token": "$BTC"
     },
     {
-      "headline": "$AAVE DAO Sets Support Rules for Forks",
-      "summary": "$AAVE DAO adopted new support rules: Horizon keeps full backing, while forks modifying code or violating licenses lose default security patches.",
-      "url": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
-      "token": "$AAVE"
+      "headline": "Zcash Grant Drama Swirls Around $ZEC Security Poll",
+      "summary": "ZODL founder Josh Swihart alleged pressure tied to a Zcash security poll after a $950,000 grant rejection, though he offered no evidence of a link. Governance tension is heating up around $ZEC.",
+      "url": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+      "token": "$ZEC"
     },
     {
-      "headline": "Kalshi Fined $120K a Day for Contempt",
-      "summary": "A Washington judge fined Kalshi $120,000 daily for contempt, with fines potentially halved if compliance is approved by Jan. 19.",
-      "url": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
-      "token": "Kalshi"
+      "headline": "How Liquid Funds Traded the 2026 $ETH Bear Market",
+      "summary": "A look back at how crypto VC shifted in 2026 and how liquid funds navigated the bear market across majors like $ETH. Useful context for positioning into the new year.",
+      "url": "https://www.theblock.co/news/defi",
+      "token": "$ETH"
     }
   ]
 }
