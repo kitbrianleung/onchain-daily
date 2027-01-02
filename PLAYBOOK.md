@@ -95,3 +95,33 @@ median. Change **one** variable a week (hook style, slot time, length,
 topic mix) so results are attributable. Bear-market context: most large
 crypto pages shrank 0.2–0.7% in the 28 days to 31 Dec 2026, so flat is
 beating the market; growth comes from franchises, not volume.
+
+## Cadence verdict (2 Jan 2027): keep 2/day, as a 14-day test
+
+Old cadence was already ~2.3 posts/day (69 in 30 days) for 321 Views —
+about 4.7 Views/post, best post 10, Net followers -11, Shares 0. Volume
+was never the constraint; format was. So 2/day is not "more", it is the
+same volume reallocated: midday is a shareability lottery ticket
+(meme / One number), evening Reel is the main event. Growers post at
+least this often (@cryptowendyo ~4 Reels/day in Dec; @therollupco_
+near-daily), while shrinking news pages post rarely or generically.
+
+Keep both slots until 16 Jan 2027, then judge on data, not vibes:
+- Keep 2/day if median Views/post >= 15 (~3x old) and Net followers >= 0.
+- If midday median trails evening by >50% with no Saves/Shares edge,
+  cut midday to Mon/Wed/Fri and spend the effort on Reel quality.
+- If evening Reels trail midday, flip the slots (shareable at 20:00).
+- Kill any franchise after 4 posts if Views and Saves/Shares both trail.
+
+Known weaknesses to fix as we go:
+1. No face/personality. Mitigate with voiceover narration on Reels
+   (not silent text slides), a consistent radar visual identity, and
+   first-person captions ("we checked", "we got this wrong").
+2. Audience is PH/MX/IN/SG, not HK (0.4%). 12:30/20:00 HKT serves
+   Asia well and Mexico badly; if non-follower Views skew Americas,
+   move the evening slot later and test.
+3. Following was 0. Follow the pages we learn from and the projects
+   we cover (max 5/day); tag verified project handles and invite
+   collabs on explainer Reels where the project benefits.
+4. No Highlights yet. Once franchises have 3+ posts each, pin the best
+   and build Highlights per franchise if the tooling allows.
